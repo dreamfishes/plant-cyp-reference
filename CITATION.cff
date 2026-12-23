@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: Please cite this repository, and the sources of the names you use (reference/reference.tsv).
+title: Named plant cytochrome P450 sequences, and how well their family names transfer
+type: dataset
+authors:
+  - family-names: Zhang
+    given-names: Fangyuan
+    affiliation: Xizang Agriculture and Animal Husbandry University; Southwest University
+  - family-names: Liao
+    given-names: Zhihua
+    affiliation: Southwest University
+  - family-names: Lan
+    given-names: Xiaozhong
+    affiliation: Xizang Agriculture and Animal Husbandry University
+repository-code: https://github.com/dreamfishes/plant-cyp-reference
+license:
+  - MIT
+  - CC-BY-4.0

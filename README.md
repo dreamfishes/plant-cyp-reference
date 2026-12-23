@@ -58,5 +58,5 @@ For 5 of its 8 failures, two published sources disagree about the name. More on 
 ## Licence, citation, errors
 
 Code: MIT (`LICENSE`). Tables, figures, trees and documents by the authors: CC BY 4.0 (`LICENSE-DATA.txt`). Sequences and names keep the terms of
-their source. The citation of the paper will be added on publication; please also cite the sources of the names you use, listed in
+their source. To cite this repository, see `CITATION.cff`; the citation of the paper will be added on publication; please also cite the sources of the names you use, listed in
 `reference/reference.tsv`. To report an error, open an issue; for a wrong name or species label, give the identifier and the source that shows the right one.

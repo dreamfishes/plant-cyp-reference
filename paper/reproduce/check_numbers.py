@@ -345,6 +345,14 @@ def load():
                 v = [r['right'] == '1' for r in rows if r['method'] == m and r['input'] == inp and r['known'] == '1']
                 if v:
                     put(f'{f}.{m}.{inp}', pct(v), gs, f'gold_{f}, {m}, {inp}, known: right=1', PRE)
+        for m in ('M1', 'M2'):
+            v = [r for r in rows if r['method'] == m and r['input'] == 'full']
+            put(f'{f}.{m}.all', pct(r['right'] == '1' for r in v), gs, f'gold_{f}, {m}, full, all queries: right=1', PRE)
+            if m == 'M1':
+                bad = [r for r in v if r['right'] != '1']
+                put(f'{f}.M1.bad', len(bad), gs, f'gold_{f}, M1, full: right=0', EXP)
+                put(f'{f}.M1.gone', sum(r['own_known'] != '1' for r in bad), gs, f'gold_{f}, M1, full: right=0 and no Arabidopsis record of the family', EXP)
+                put(f'{f}.M1.credited', pct(r['right'] == '1' or r['truth'] in lostfam for r in v), gs, f'gold_{f}, M1, full, credited with CYP711, 718, 720, 721', EXP)
     put('march.frag.n', sum(r['method'] == 'M2' and r['input'] == 'start' and r['known'] == '1' for r in G['marchantia']), gs, 'Marchantia start fragments, known', DAT)
     for f in 'gymnosperm fern liverwort lycophyte moss hornwort'.split():
         rows = [r for r in rd(f'{FO}/group_{f}/calls.tsv') if r['input'] == 'full']

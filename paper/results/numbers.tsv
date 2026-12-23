@@ -14,8 +14,8 @@ Abstract		88.7%	results/test_run/folds/order_*/calls.tsv	M4, known: mean over 11
 Abstract		93.3%	results/test_run/folds/order_*/calls.tsv	M2, known: pooled right=1	prespecified	M2.known.micro	93.2773	ok
 Abstract		94.7%	results/test_run/folds/order_*/calls.tsv	M3, known: pooled right=1	prespecified	M3.known.micro	94.6954	ok
 Abstract		92.3%	results/test_run/folds/order_*/calls.tsv	M4, known: pooled right=1	prespecified	M4.known.micro	92.3319	ok
-Abstract		107	results/test_run/folds/order_*/calls.tsv	M2, CYP736 called CYP750 or the reverse	exploratory	M2.pair	107	ok
 Abstract		128	results/test_run/folds/order_*/calls.tsv	M2, known: right=0 with a family called	exploratory	M2.wrong	128	ok
+Abstract		107	results/test_run/folds/order_*/calls.tsv	M2, CYP736 called CYP750 or the reverse	exploratory	M2.pair	107	ok
 Abstract		3,176	results/reference_files/open_copies.tsv	status open_exact	descriptive (dataset or design)	rf.public	3176	ok
 Abstract		4,603	figures/fig1c.tsv	step=strict_reference	descriptive (dataset or design)	n.strict	4603	ok
 A reference and test set covering the main groups of land plants		6,221	data/named_records/records.tsv	row count	descriptive (dataset or design)	n.records	6221	ok
@@ -51,6 +51,24 @@ Reference content has the largest effect		969	results/test_run/folds/order_*/cal
 Reference content has the largest effect		65	results/test_run/folds/order_*/calls.tsv	queries of CYP711, 718, 720, 721 (Arabidopsis record removed by the name filter)	exploratory	M1.filtered	65	ok
 Reference content has the largest effect		58	results/test_run/folds/order_*/calls.tsv	of those, CYP720	exploratory	M1.filtered720	58	ok
 Reference content has the largest effect		43.8	results/test_run/folds/order_*/calls.tsv	M2 minus M1 end to end if M1 is credited with all of them	exploratory	M2M1.credited	43.796	ok
+Reference content has the largest effect		89.8%	results/test_run/folds/gold_*/calls.tsv	gold_wheat, M1, full, all queries: right=1	prespecified	wheat.M1.all	89.7698	ok
+Reference content has the largest effect		90.0%	results/test_run/folds/gold_*/calls.tsv	gold_maize, M1, full, all queries: right=1	prespecified	maize.M1.all	90.0398	ok
+Reference content has the largest effect		88.6%	results/test_run/folds/gold_*/calls.tsv	gold_citrus, M1, full, all queries: right=1	prespecified	citrus.M1.all	88.5609	ok
+Reference content has the largest effect		100%	results/test_run/folds/gold_*/calls.tsv	gold_wheat, M2, full, all queries: right=1	prespecified	wheat.M2.all	100	ok
+Reference content has the largest effect		100%	results/test_run/folds/gold_*/calls.tsv	gold_maize, M2, full, all queries: right=1	prespecified	maize.M2.all	100	ok
+Reference content has the largest effect		99.3%	results/test_run/folds/gold_*/calls.tsv	gold_citrus, M2, full, all queries: right=1	prespecified	citrus.M2.all	99.262	ok
+Reference content has the largest effect		33.3%	results/test_run/folds/gold_*/calls.tsv	gold_marchantia, M1, full, all queries: right=1	prespecified	marchantia.M1.all	33.3333	ok
+Reference content has the largest effect		90.4%	results/test_run/folds/gold_*/calls.tsv	gold_marchantia, M2, full, all queries: right=1	prespecified	marchantia.M2.all	90.3509	ok
+Reference content has the largest effect		95.2%	results/test_run/folds/gold_*/calls.tsv	gold_wheat_order, M2, full, all queries: right=1	prespecified	wheat_order.M2.all	95.2259	ok
+Reference content has the largest effect		98.4%	results/test_run/folds/gold_*/calls.tsv	gold_maize_order, M2, full, all queries: right=1	prespecified	maize_order.M2.all	98.4064	ok
+Reference content has the largest effect		116	results/test_run/folds/gold_*/calls.tsv	gold_wheat, M1, full: right=0 and no Arabidopsis record of the family	exploratory	wheat.M1.gone	116	ok
+Reference content has the largest effect		120	results/test_run/folds/gold_*/calls.tsv	gold_wheat, M1, full: right=0	exploratory	wheat.M1.bad	120	ok
+Reference content has the largest effect		25	results/test_run/folds/gold_*/calls.tsv	gold_maize, M1, full: right=0 and no Arabidopsis record of the family	exploratory	maize.M1.gone	25	ok
+Reference content has the largest effect		29	results/test_run/folds/gold_*/calls.tsv	gold_citrus, M1, full: right=0 and no Arabidopsis record of the family	exploratory	citrus.M1.gone	29	ok
+Reference content has the largest effect		31	results/test_run/folds/gold_*/calls.tsv	gold_citrus, M1, full: right=0	exploratory	citrus.M1.bad	31	ok
+Reference content has the largest effect		91.4%	results/test_run/folds/gold_*/calls.tsv	gold_wheat, M1, full, credited with CYP711, 718, 720, 721	exploratory	wheat.M1.credited	91.3896	ok
+Reference content has the largest effect		91.6%	results/test_run/folds/gold_*/calls.tsv	gold_maize, M1, full, credited with CYP711, 718, 720, 721	exploratory	maize.M1.credited	91.6335	ok
+Reference content has the largest effect		91.1%	results/test_run/folds/gold_*/calls.tsv	gold_citrus, M1, full, credited with CYP711, 718, 720, 721	exploratory	citrus.M1.credited	91.1439	ok
 Reference content has the largest effect		1,822	figures/fig2c.tsv	micro n_queries	descriptive (dataset or design)	cov.n	1822	ok
 Reference content has the largest effect		94.3%	figures/fig2c.tsv	macro accuracy_all_species	prespecified	cov.all.macro	94.2635	ok
 Reference content has the largest effect		65.5%	figures/fig2c.tsv	macro accuracy_one_species	prespecified	cov.one.macro	65.5408	ok
@@ -209,8 +227,8 @@ More complex methods did not show higher overall accuracy when the family was re
 More complex methods did not show higher overall accuracy when the family was represented		427	results/test_run/folds/group_fern/calls.tsv	queries	descriptive (dataset or design)	grp.fern.n	427	ok
 More complex methods did not show higher overall accuracy when the family was represented		176	results/test_run/folds/group_liverwort/calls.tsv	known queries	descriptive (dataset or design)	grp.liverwort.K	176	ok
 More complex methods did not show higher overall accuracy when the family was represented		397	results/test_run/folds/group_liverwort/calls.tsv	queries	descriptive (dataset or design)	grp.liverwort.n	397	ok
-More complex methods did not show higher overall accuracy when the family was represented		1,323	results/test_run/folds/group_gymnosperm/calls.tsv	queries	descriptive (dataset or design)	grp.gymnosperm.n	1323	ok
-More complex methods did not show higher overall accuracy when the family was represented		1,065	results/test_run/folds/group_gymnosperm/calls.tsv	known queries	descriptive (dataset or design)	grp.gymnosperm.K	1065	ok
+More complex methods did not show higher overall accuracy when the family was represented		1323	results/test_run/folds/group_gymnosperm/calls.tsv	queries	descriptive (dataset or design)	grp.gymnosperm.n	1323	ok
+More complex methods did not show higher overall accuracy when the family was represented		1065	results/test_run/folds/group_gymnosperm/calls.tsv	known queries	descriptive (dataset or design)	grp.gymnosperm.K	1065	ok
 More complex methods did not show higher overall accuracy when the family was represented		89.0	results/test_run/folds/group_gymnosperm/calls.tsv	M2 known	prespecified	grp.gymnosperm.M2	89.0141	ok
 More complex methods did not show higher overall accuracy when the family was represented		76.3	results/test_run/folds/group_gymnosperm/calls.tsv	M3 known	prespecified	grp.gymnosperm.M3	76.338	ok
 More complex methods did not show higher overall accuracy when the family was represented		80.6	results/test_run/folds/group_gymnosperm/calls.tsv	M4 known	prespecified	grp.gymnosperm.M4	80.5634	ok
@@ -464,14 +482,6 @@ Figure legends		88	figures/fig4b.tsv	group or unreliable label: 736gym	explorato
 Figure legends		29	figures/fig4b.tsv	outgroup without unreliable labels	exploratory	tax.outok	29	ok
 Figure legends		3	figures/fig4b.tsv	CYP736F and CYP736G	exploratory	tax.fg	3	ok
 Figure legends		3	figures/fig4b.tsv	CYP71 without unreliable labels	exploratory	tax.71ok	3	ok
-Figure legends		100	results/local_trees/analysis.txt	regex \n   Q\+750: n=\d+ clade SH-aLRT ([\d.]+) UFBoot ([\d.]+)	exploratory	S1.Q750.alrt	100	ok
-Figure legends		100	results/local_trees/analysis.txt	regex \n   Q\+750: n=\d+ clade SH-aLRT ([\d.]+) UFBoot ([\d.]+)	exploratory	S1.Q750.uf	100	ok
-Figure legends		99.7	results/local_trees/analysis.txt	regex \n   Q\+750: n=\d+ clade SH-aLRT ([\d.]+) UFBoot ([\d.]+)	exploratory	S2.Q750.alrt	99.7	ok
-Figure legends		100	results/local_trees/analysis.txt	regex \n   Q\+750: n=\d+ clade SH-aLRT ([\d.]+) UFBoot ([\d.]+)	exploratory	S2.Q750.uf	100	ok
-Figure legends		0.159	results/local_trees/A_topology_tests.tsv	S1 pre-specified H3	exploratory	AU.S1.H3	0.159	ok
-Figure legends		0.032	results/local_trees/A_topology_tests.tsv	S2 pre-specified H3	exploratory	AU.S2.H3	0.0322	ok
-Figure legends		0.002	results/local_trees/A_strict_topology_tests.tsv	S1 pre-specified H3	exploratory	st.AU.S1.H3	0.00182	ok
-Figure legends		0.043	results/local_trees/A_strict_topology_tests.tsv	S2 pre-specified H3	exploratory	st.AU.S2.H3	0.0425	ok
 Figure legends		67	figures/fig4c.tsv	queries of group other 736	exploratory	c.other	67	ok
 Figure legends		88	figures/fig4b.tsv	group or unreliable label: 736gym	exploratory	tax.736gym	88	ok
 Figure legends		21	figures/fig4b.tsv	736_gym from Ginkgo	exploratory	c.ginkgo	21	ok
