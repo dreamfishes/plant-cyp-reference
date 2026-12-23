@@ -1,0 +1,61 @@
+input	fold	method	mode	family	code	n	same	no_clan	scored	minimum	median	maximum
+full	order_Polypodiales.all	M1		CYP709	ok	1	1	0	1	325.0	325.0	325.0
+full	order_Polypodiales.all	M1		CYP71	ok	3	3	0	3	298.0	308.0	309.0
+full	order_Polypodiales.all	M1		CYP734	ok	3	3	0	3	327.0	334.0	339.0
+full	order_Polypodiales.all	M1		CYP75	ok	14	14	0	14	259.0	301.0	347.0
+full	order_Polypodiales.all	M1		CYP76	ok	3	3	0	3	256.0	297.0	300.0
+full	order_Polypodiales.all	M1		CYP77	ok	1	1	0	1	318.0	318.0	318.0
+full	order_Polypodiales.all	M1		CYP86	ok	1	1	0	1	340.0	340.0	340.0
+full	order_Polypodiales.all	M1		CYP87	ok	3	3	0	3	331.0	332.0	333.0
+full	order_Polypodiales.all	M1		CYP88	ok	3	3	0	3	281.0	285.0	311.0
+full	order_Polypodiales.all	M1		CYP94	ok	3	3	0	3	322.0	353.0	358.0
+full	order_Polypodiales.all	M2		CYP729	ok	2	2	0	2	383.0	399.5	416.0
+full	order_Polypodiales.all	M2		CYP7333	ok	1	1	0	1	332.0	332.0	332.0
+full	order_Polypodiales.all	M2		CYP7338	ok	2	2	0	2	369.0	377.0	385.0
+full	order_Polypodiales.all	M2		CYP736	ok	8	8	0	8	294.0	330.0	374.0
+full	order_Polypodiales.all	M2		CYP75	ok	1	1	0	1	366.0	366.0	366.0
+full	order_Polypodiales.all	M2		CYP750	ok	4	4	0	4	338.0	363.0	387.0
+full	order_Polypodiales.all	M2		CYP77	ok	1	1	0	1	363.0	363.0	363.0
+full	order_Polypodiales.all	M2		CYP87	ok	3	3	0	3	348.0	359.0	375.0
+full	order_Polypodiales.all	M2		CYP88	ok	1	1	0	1	311.0	311.0	311.0
+full	order_Polypodiales.all	M2		CYP92	ok	1	1	0	1	358.0	358.0	358.0
+full	order_Polypodiales.all	M2		CYP94	ok	4	4	0	4	424.0	426.5	431.0
+full	order_Polypodiales.all	M2		CYP977	ok	4	4	0	4	391.0	402.5	413.0
+full	order_Polypodiales.all	M2		CYP993	ok	2	2	0	2	333.0	350.0	367.0
+full	order_Polypodiales.all	M2		CYP996	ok	1	1	0	1	319.0	319.0	319.0
+full	order_Polypodiales.all	M2_40			below40	15	15	0	15	294.0	345.0	404.0
+full	order_Polypodiales.all	M2_40		CYP729	ok	2	2	0	2	383.0	399.5	416.0
+full	order_Polypodiales.all	M2_40		CYP7338	ok	2	2	0	2	369.0	377.0	385.0
+full	order_Polypodiales.all	M2_40		CYP736	ok	3	3	0	3	332.0	333.0	374.0
+full	order_Polypodiales.all	M2_40		CYP750	ok	3	3	0	3	338.0	381.0	387.0
+full	order_Polypodiales.all	M2_40		CYP87	ok	1	1	0	1	375.0	375.0	375.0
+full	order_Polypodiales.all	M2_40		CYP92	ok	1	1	0	1	358.0	358.0	358.0
+full	order_Polypodiales.all	M2_40		CYP94	ok	4	4	0	4	424.0	426.5	431.0
+full	order_Polypodiales.all	M2_40		CYP977	ok	2	2	0	2	401.0	407.0	413.0
+full	order_Polypodiales.all	M2_40		CYP993	ok	1	1	0	1	367.0	367.0	367.0
+full	order_Polypodiales.all	M2_40		CYP996	ok	1	1	0	1	319.0	319.0	319.0
+full	order_Polypodiales.all	M3		CYP71	ok	8	8	0	8	451.4	474.75	527.6
+full	order_Polypodiales.all	M3		CYP729	ok	2	2	0	2	502.8	521.05	539.3
+full	order_Polypodiales.all	M3		CYP7331	ok	1	1	0	1	511.0	511.0	511.0
+full	order_Polypodiales.all	M3		CYP736	ok	3	3	0	3	472.9	484.9	518.8
+full	order_Polypodiales.all	M3		CYP750	ok	3	3	0	3	427.6	444.2	452.6
+full	order_Polypodiales.all	M3		CYP76	ok	1	1	0	1	469.0	469.0	469.0
+full	order_Polypodiales.all	M3		CYP77	ok	1	1	0	1	498.4	498.4	498.4
+full	order_Polypodiales.all	M3		CYP828	ok	3	3	0	3	456.0	456.4	479.7
+full	order_Polypodiales.all	M3		CYP88	ok	1	1	0	1	484.9	484.9	484.9
+full	order_Polypodiales.all	M3		CYP90	ok	3	3	0	3	439.8	494.6	517.3
+full	order_Polypodiales.all	M3		CYP94	ok	4	4	0	4	539.2	557.2	571.5
+full	order_Polypodiales.all	M3		CYP977	ok	4	4	0	4	519.8	528.1500000000001	540.2
+full	order_Polypodiales.all	M3		CYP981	ok	1	1	0	1	492.4	492.4	492.4
+full	order_Polypodiales.all	M4	tree		low_lwr	5	5	0	5	0.0	0.0	0.5852023645
+full	order_Polypodiales.all	M4	tree	CYP7013	ok	12	12	0	12	1.0	1.0	1.0
+full	order_Polypodiales.all	M4	tree	CYP7015	ok	2	2	0	2	1.0	1.0	1.0
+full	order_Polypodiales.all	M4	tree	CYP7028	ok	1	1	0	1	0.9972694537	0.9972694537	0.9972694537
+full	order_Polypodiales.all	M4	tree	CYP729	ok	2	2	0	2	1.0	1.0	1.0
+full	order_Polypodiales.all	M4	tree	CYP7336	ok	2	2	0	2	1.0	1.0	1.0
+full	order_Polypodiales.all	M4	tree	CYP7337	ok	2	2	0	2	1.0	1.0	1.0
+full	order_Polypodiales.all	M4	tree	CYP87	ok	1	1	0	1	0.9865291305	0.9865291305	0.9865291305
+full	order_Polypodiales.all	M4	tree	CYP88	ok	1	1	0	1	1.0	1.0	1.0
+full	order_Polypodiales.all	M4	tree	CYP94	ok	2	2	0	2	1.0	1.0	1.0
+full	order_Polypodiales.all	M4	tree	CYP977	ok	4	4	0	4	1.0	1.0	1.0
+full	order_Polypodiales.all	M4	tree	CYP994	ok	1	1	0	1	1.0	1.0	1.0

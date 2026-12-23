@@ -1,0 +1,35 @@
+input	fold	method	mode	family	code	n	same	no_clan	scored	minimum	median	maximum
+end	gold_marchantia.all	M2		CYP868	ok	1	0	0	1	179.0	179.0	179.0
+end	gold_marchantia.all	M2		CYP875	ok	1	1	0	1	132.0	132.0	132.0
+end	gold_marchantia.all	M2_40		CYP868	ok	1	0	0	1	179.0	179.0	179.0
+end	gold_marchantia.all	M2_40		CYP875	ok	1	1	0	1	132.0	132.0	132.0
+end	gold_marchantia.all	M3		CYP868	ok	1	0	0	1	180.4	180.4	180.4
+end	gold_marchantia.all	M3		CYP875	ok	1	1	0	1	151.3	151.3	151.3
+end	gold_marchantia.all	M4	tree		low_lwr	1	1	0	1	0.0	0.0	0.0
+end	gold_marchantia.all	M4	tree	CYP868	ok	1	0	0	1	1.0	1.0	1.0
+full	gold_marchantia.all	M1		CYP703	ok	1	1	0	1	310.0	310.0	310.0
+full	gold_marchantia.all	M1		CYP734	ok	1	0	0	1	186.0	186.0	186.0
+full	gold_marchantia.all	M2		CYP828	ok	1	1	0	1	367.0	367.0	367.0
+full	gold_marchantia.all	M2		CYP868	ok	1	0	0	1	909.0	909.0	909.0
+full	gold_marchantia.all	M2_40		CYP828	ok	1	1	0	1	367.0	367.0	367.0
+full	gold_marchantia.all	M2_40		CYP868	ok	1	0	0	1	909.0	909.0	909.0
+full	gold_marchantia.all	M3		CYP828	ok	1	1	0	1	499.4	499.4	499.4
+full	gold_marchantia.all	M3		CYP868	ok	1	0	0	1	831.8	831.8	831.8
+full	gold_marchantia.all	M4	tree	CYP828	ok	1	1	0	1	1.0	1.0	1.0
+full	gold_marchantia.all	M4	tree	CYP868	ok	1	0	0	1	1.0	1.0	1.0
+mid	gold_marchantia.all	M2		CYP868	ok	1	0	0	1	216.0	216.0	216.0
+mid	gold_marchantia.all	M2		CYP981	ok	1	1	0	1	83.6	83.6	83.6
+mid	gold_marchantia.all	M2_40		CYP868	ok	1	0	0	1	216.0	216.0	216.0
+mid	gold_marchantia.all	M2_40		CYP981	ok	1	1	0	1	83.6	83.6	83.6
+mid	gold_marchantia.all	M3		CYP703	ok	1	1	0	1	84.4	84.4	84.4
+mid	gold_marchantia.all	M3		CYP868	ok	1	0	0	1	218.7	218.7	218.7
+mid	gold_marchantia.all	M4	tree	CYP701	ok	1	1	0	1	1.0	1.0	1.0
+mid	gold_marchantia.all	M4	tree	CYP868	ok	1	0	0	1	0.9999999999	0.9999999999	0.9999999999
+start	gold_marchantia.all	M2		CYP736	ok	1	1	0	1	105.0	105.0	105.0
+start	gold_marchantia.all	M2		CYP868	ok	1	0	0	1	194.0	194.0	194.0
+start	gold_marchantia.all	M2_40		CYP736	ok	1	1	0	1	105.0	105.0	105.0
+start	gold_marchantia.all	M2_40		CYP868	ok	1	0	0	1	194.0	194.0	194.0
+start	gold_marchantia.all	M3		CYP761	ok	1	1	0	1	114.9	114.9	114.9
+start	gold_marchantia.all	M3		CYP868	ok	1	0	0	1	172.3	172.3	172.3
+start	gold_marchantia.all	M4	tree	CYP868	ok	1	0	0	1	1.0000000000999998	1.0000000000999998	1.0000000000999998
+start	gold_marchantia.all	M4	tree	CYP921	ok	1	1	0	1	1.0	1.0	1.0

@@ -1,0 +1,6 @@
+input	fold	method	ok	empty_ref	no_hit	no_second	below40	outside_tree	low_lwr	no_placement	tool_error	ties
+full	group_lycophyte	M1	84	0	0	0	0	0	0	0	0	0
+full	group_lycophyte	M2	84	0	0	0	0	0	0	0	0	6
+full	group_lycophyte	M2_40	42	0	0	0	42	0	0	0	0	6
+full	group_lycophyte	M3	84	0	0	0	0	0	0	0	0	0
+full	group_lycophyte	M4	54	0	0	0	0	1	29	0	0	0

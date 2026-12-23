@@ -1,0 +1,53 @@
+query_set	method	order	hits	n	accuracy
+Family present in reference	M1	Ginkgoales	151	279	0.541219
+Family present in reference	M1	Araucariales	22	53	0.415094
+Family present in reference	M1	Cupressales	218	547	0.398537
+Family present in reference	M1	Pinales	219	392	0.558673
+Family present in reference	M1	Polypodiales	59	146	0.40411
+Family present in reference	M1	Salviniales	98	137	0.715328
+Family present in reference	M1	Lycopodiales	12	29	0.413793
+Family present in reference	M1	Jungermanniales	69	148	0.466216
+Family present in reference	M1	Porellales	18	51	0.352941
+Family present in reference	M1	Ptilidiales	8	33	0.242424
+Family present in reference	M1	Marchantiales	39	89	0.438202
+Family present in reference	M1	macro		11	0.449685
+Family present in reference	M1	micro	913	1904	0.479517
+Family present in reference	M2	Ginkgoales	257	279	0.921147
+Family present in reference	M2	Araucariales	53	53	1
+Family present in reference	M2	Cupressales	493	547	0.90128
+Family present in reference	M2	Pinales	355	392	0.905612
+Family present in reference	M2	Polypodiales	145	146	0.993151
+Family present in reference	M2	Salviniales	137	137	1
+Family present in reference	M2	Lycopodiales	20	29	0.689655
+Family present in reference	M2	Jungermanniales	145	148	0.97973
+Family present in reference	M2	Porellales	51	51	1
+Family present in reference	M2	Ptilidiales	33	33	1
+Family present in reference	M2	Marchantiales	87	89	0.977528
+Family present in reference	M2	macro		11	0.942555
+Family present in reference	M2	micro	1776	1904	0.932773
+End to end, all queries	M1	Ginkgoales	151	281	0.537367
+End to end, all queries	M1	Araucariales	22	53	0.415094
+End to end, all queries	M1	Cupressales	218	548	0.39781
+End to end, all queries	M1	Pinales	219	393	0.557252
+End to end, all queries	M1	Polypodiales	59	181	0.325967
+End to end, all queries	M1	Salviniales	98	182	0.538462
+End to end, all queries	M1	Lycopodiales	12	52	0.230769
+End to end, all queries	M1	Jungermanniales	69	155	0.445161
+End to end, all queries	M1	Porellales	18	51	0.352941
+End to end, all queries	M1	Ptilidiales	8	33	0.242424
+End to end, all queries	M1	Marchantiales	39	105	0.371429
+End to end, all queries	M1	macro		11	0.401334
+End to end, all queries	M1	micro	913	2034	0.448869
+End to end, all queries	M2	Ginkgoales	257	281	0.914591
+End to end, all queries	M2	Araucariales	53	53	1
+End to end, all queries	M2	Cupressales	493	548	0.899635
+End to end, all queries	M2	Pinales	355	393	0.903308
+End to end, all queries	M2	Polypodiales	145	181	0.801105
+End to end, all queries	M2	Salviniales	137	182	0.752747
+End to end, all queries	M2	Lycopodiales	20	52	0.384615
+End to end, all queries	M2	Jungermanniales	145	155	0.935484
+End to end, all queries	M2	Porellales	51	51	1
+End to end, all queries	M2	Ptilidiales	33	33	1
+End to end, all queries	M2	Marchantiales	87	105	0.828571
+End to end, all queries	M2	macro		11	0.856369
+End to end, all queries	M2	micro	1776	2034	0.873156

@@ -1,0 +1,59 @@
+input	fold	method	mode	family	code	n	same	no_clan	scored	minimum	median	maximum
+end	gold_wheat_order.all	M2		CYP71	ok	27	27	0	27	124.0	140.0	149.0
+end	gold_wheat_order.all	M2		CYP77	ok	1	1	0	1	96.3	96.3	96.3
+end	gold_wheat_order.all	M2		CYP89	ok	22	22	0	22	74.3	107.0	120.0
+end	gold_wheat_order.all	M2_40		CYP71	ok	27	27	0	27	124.0	140.0	149.0
+end	gold_wheat_order.all	M2_40		CYP77	ok	1	1	0	1	96.3	96.3	96.3
+end	gold_wheat_order.all	M2_40		CYP89	ok	22	22	0	22	74.3	107.0	120.0
+end	gold_wheat_order.all	M3		CYP71	ok	27	27	0	27	129.2	154.7	168.8
+end	gold_wheat_order.all	M3		CYP77	ok	6	6	0	6	79.2	101.6	115.4
+end	gold_wheat_order.all	M3		CYP89	ok	17	17	0	17	66.3	116.2	126.7
+end	gold_wheat_order.all	M4	tree		low_lwr	3	3	0	3	0.0	0.5346079733	0.5346079733
+end	gold_wheat_order.all	M4	tree	CYP7026	ok	1	1	0	1	0.9999999971	0.9999999971	0.9999999971
+end	gold_wheat_order.all	M4	tree	CYP71	ok	27	27	0	27	0.9992054804	1.0	1.0
+end	gold_wheat_order.all	M4	tree	CYP77	ok	6	6	0	6	0.9661789931	0.9998993031000001	1.0
+end	gold_wheat_order.all	M4	tree	CYP89	ok	13	13	0	13	0.9999997545	1.0	1.0
+full	gold_wheat_order.all	M1		CYP71	ok	27	27	0	27	281.0	337.0	356.0
+full	gold_wheat_order.all	M1		CYP89	ok	23	23	0	23	152.0	236.0	271.0
+full	gold_wheat_order.all	M2		CYP71	ok	27	27	0	27	402.0	451.0	484.0
+full	gold_wheat_order.all	M2		CYP89	ok	23	23	0	23	161.0	246.0	272.0
+full	gold_wheat_order.all	M2_40			below40	23	23	0	23	161.0	246.0	272.0
+full	gold_wheat_order.all	M2_40		CYP71	ok	27	27	0	27	402.0	451.0	484.0
+full	gold_wheat_order.all	M3		CYP71	ok	27	27	0	27	473.9	581.2	611.3
+full	gold_wheat_order.all	M3		CYP77	ok	3	3	0	3	291.1	291.8	292.6
+full	gold_wheat_order.all	M3		CYP89	ok	20	20	0	20	177.6	308.79999999999995	340.9
+full	gold_wheat_order.all	M4	tree	CYP71	ok	27	27	0	27	1.0	1.0	1.0
+full	gold_wheat_order.all	M4	tree	CYP752	ok	1	1	0	1	1.0	1.0	1.0
+full	gold_wheat_order.all	M4	tree	CYP77	ok	17	17	0	17	0.9999995426	1.0	1.0
+full	gold_wheat_order.all	M4	tree	CYP89	ok	4	4	0	4	0.824232067	0.9996755155	1.0
+full	gold_wheat_order.all	M4	tree	CYP953	ok	1	1	0	1	0.9999999894	0.9999999894	0.9999999894
+mid	gold_wheat_order.all	M2		CYP71	ok	27	27	0	27	72.0	101.0	107.0
+mid	gold_wheat_order.all	M2		CYP77	ok	2	2	0	2	49.3	60.65	72.0
+mid	gold_wheat_order.all	M2		CYP89	ok	21	21	0	21	45.4	71.2	94.7
+mid	gold_wheat_order.all	M2_40			below40	26	26	0	26	45.4	72.0	97.4
+mid	gold_wheat_order.all	M2_40		CYP71	ok	20	20	0	20	90.5	102.0	107.0
+mid	gold_wheat_order.all	M2_40		CYP89	ok	4	4	0	4	71.2	75.65	94.7
+mid	gold_wheat_order.all	M3		CYP71	ok	27	27	0	27	59.6	94.5	113.0
+mid	gold_wheat_order.all	M3		CYP77	ok	13	13	0	13	28.5	65.9	89.0
+mid	gold_wheat_order.all	M3		CYP89	ok	10	10	0	10	35.0	65.75	79.8
+mid	gold_wheat_order.all	M4	tree	CYP71	ok	27	27	0	27	0.9998891203	1.0	1.0000000001
+mid	gold_wheat_order.all	M4	tree	CYP719	ok	2	2	0	2	1.0	1.0	1.0
+mid	gold_wheat_order.all	M4	tree	CYP77	ok	15	15	0	15	1.0	1.0	1.0
+mid	gold_wheat_order.all	M4	tree	CYP821	ok	1	1	0	1	1.0	1.0	1.0
+mid	gold_wheat_order.all	M4	tree	CYP89	ok	5	5	0	5	1.0	1.0	1.0
+start	gold_wheat_order.all	M2		CYP71	ok	27	27	0	27	108.0	142.0	157.0
+start	gold_wheat_order.all	M2		CYP89	ok	23	23	0	23	50.8	62.0	70.5
+start	gold_wheat_order.all	M2_40			below40	15	15	0	15	50.8	62.0	68.9
+start	gold_wheat_order.all	M2_40		CYP71	ok	27	27	0	27	108.0	142.0	157.0
+start	gold_wheat_order.all	M2_40		CYP89	ok	8	8	0	8	51.2	62.15	70.5
+start	gold_wheat_order.all	M3		CYP71	ok	27	27	0	27	120.9	151.8	160.5
+start	gold_wheat_order.all	M3		CYP77	ok	8	8	0	8	41.4	51.85	56.7
+start	gold_wheat_order.all	M3		CYP89	ok	15	15	0	15	33.0	51.9	60.4
+start	gold_wheat_order.all	M4	tree	CYP701	ok	2	2	0	2	1.0	1.0	1.0
+start	gold_wheat_order.all	M4	tree	CYP7035	ok	1	1	0	1	1.0	1.0	1.0
+start	gold_wheat_order.all	M4	tree	CYP7040	ok	2	2	0	2	0.9029831737	0.95149158685	1.0
+start	gold_wheat_order.all	M4	tree	CYP71	ok	26	26	0	26	0.9999946137	1.0	1.0
+start	gold_wheat_order.all	M4	tree	CYP77	ok	3	3	0	3	1.0	1.0	1.0
+start	gold_wheat_order.all	M4	tree	CYP794	ok	1	1	0	1	1.0	1.0	1.0
+start	gold_wheat_order.all	M4	tree	CYP89	ok	10	10	0	10	1.0	1.0	1.0
+start	gold_wheat_order.all	M4	tree	CYP953	ok	5	5	0	5	0.9999472306	1.0	1.0

@@ -1,0 +1,80 @@
+input	fold	method	mode	family	code	n	same	no_clan	scored	minimum	median	maximum
+full	group_gymnosperm.all	M1		CYP706	ok	1	1	0	1	269.0	269.0	269.0
+full	group_gymnosperm.all	M1		CYP71	ok	14	14	0	14	266.0	363.0	403.0
+full	group_gymnosperm.all	M1		CYP716	ok	41	41	0	41	298.0	328.0	364.0
+full	group_gymnosperm.all	M1		CYP722	ok	1	1	0	1	270.0	270.0	270.0
+full	group_gymnosperm.all	M1		CYP75	ok	111	111	0	111	274.0	394.0	421.0
+full	group_gymnosperm.all	M1		CYP77	ok	7	7	0	7	209.0	229.0	296.0
+full	group_gymnosperm.all	M1		CYP81	ok	1	1	0	1	313.0	313.0	313.0
+full	group_gymnosperm.all	M1		CYP82	ok	49	49	0	49	313.0	406.0	470.0
+full	group_gymnosperm.all	M1		CYP85	ok	8	8	0	8	275.0	289.5	304.0
+full	group_gymnosperm.all	M1		CYP86	ok	10	10	0	10	204.0	230.0	310.0
+full	group_gymnosperm.all	M1		CYP90	ok	8	8	0	8	242.0	297.5	340.0
+full	group_gymnosperm.all	M1		CYP93	ok	7	7	0	7	343.0	378.0	395.0
+full	group_gymnosperm.all	M2		CYP71	ok	2	2	0	2	366.0	386.5	407.0
+full	group_gymnosperm.all	M2		CYP716	ok	41	41	0	41	367.0	405.0	434.0
+full	group_gymnosperm.all	M2		CYP719	ok	3	3	0	3	342.0	343.0	345.0
+full	group_gymnosperm.all	M2		CYP733	ok	1	1	0	1	395.0	395.0	395.0
+full	group_gymnosperm.all	M2		CYP7333	ok	64	64	0	64	344.0	433.5	501.0
+full	group_gymnosperm.all	M2		CYP736	ok	52	52	0	52	294.0	430.0	491.0
+full	group_gymnosperm.all	M2		CYP77	ok	1	1	0	1	310.0	310.0	310.0
+full	group_gymnosperm.all	M2		CYP782	ok	1	1	0	1	531.0	531.0	531.0
+full	group_gymnosperm.all	M2		CYP81	ok	50	50	0	50	306.0	455.5	540.0
+full	group_gymnosperm.all	M2		CYP82	ok	4	4	0	4	342.0	393.0	477.0
+full	group_gymnosperm.all	M2		CYP828	ok	1	1	0	1	382.0	382.0	382.0
+full	group_gymnosperm.all	M2		CYP85	ok	6	6	0	6	304.0	316.0	328.0
+full	group_gymnosperm.all	M2		CYP86	ok	10	10	0	10	221.0	235.5	326.0
+full	group_gymnosperm.all	M2		CYP893	ok	3	3	0	3	301.0	306.0	330.0
+full	group_gymnosperm.all	M2		CYP92	ok	1	1	0	1	390.0	390.0	390.0
+full	group_gymnosperm.all	M2		CYP93	ok	1	1	0	1	296.0	296.0	296.0
+full	group_gymnosperm.all	M2		CYP949	ok	10	10	0	10	300.0	347.5	404.0
+full	group_gymnosperm.all	M2		CYP981	ok	7	7	0	7	410.0	423.0	448.0
+full	group_gymnosperm.all	M2_40			below40	37	37	0	37	221.0	309.0	407.0
+full	group_gymnosperm.all	M2_40		CYP71	ok	1	1	0	1	407.0	407.0	407.0
+full	group_gymnosperm.all	M2_40		CYP716	ok	41	41	0	41	367.0	405.0	434.0
+full	group_gymnosperm.all	M2_40		CYP733	ok	1	1	0	1	395.0	395.0	395.0
+full	group_gymnosperm.all	M2_40		CYP7333	ok	62	62	0	62	344.0	434.0	501.0
+full	group_gymnosperm.all	M2_40		CYP736	ok	48	48	0	48	316.0	433.0	491.0
+full	group_gymnosperm.all	M2_40		CYP782	ok	1	1	0	1	531.0	531.0	531.0
+full	group_gymnosperm.all	M2_40		CYP81	ok	48	48	0	48	373.0	456.5	540.0
+full	group_gymnosperm.all	M2_40		CYP82	ok	4	4	0	4	342.0	393.0	477.0
+full	group_gymnosperm.all	M2_40		CYP828	ok	1	1	0	1	382.0	382.0	382.0
+full	group_gymnosperm.all	M2_40		CYP92	ok	1	1	0	1	390.0	390.0	390.0
+full	group_gymnosperm.all	M2_40		CYP949	ok	6	6	0	6	347.0	365.5	404.0
+full	group_gymnosperm.all	M2_40		CYP981	ok	7	7	0	7	410.0	423.0	448.0
+full	group_gymnosperm.all	M3		CYP71	ok	102	102	0	102	415.8	575.3499999999999	658.8
+full	group_gymnosperm.all	M3		CYP716	ok	41	41	0	41	546.0	575.0	608.2
+full	group_gymnosperm.all	M3		CYP733	ok	1	1	0	1	487.5	487.5	487.5
+full	group_gymnosperm.all	M3		CYP7333	ok	21	21	0	21	503.7	609.2	630.9
+full	group_gymnosperm.all	M3		CYP77	ok	5	5	0	5	358.8	387.4	413.9
+full	group_gymnosperm.all	M3		CYP782	ok	1	1	0	1	610.5	610.5	610.5
+full	group_gymnosperm.all	M3		CYP81	ok	10	10	0	10	467.1	541.75	651.2
+full	group_gymnosperm.all	M3		CYP82	ok	44	44	0	44	454.2	598.1500000000001	676.3
+full	group_gymnosperm.all	M3		CYP828	ok	4	4	0	4	451.4	487.6	602.7
+full	group_gymnosperm.all	M3		CYP85	ok	1	1	0	1	370.9	370.9	370.9
+full	group_gymnosperm.all	M3		CYP86	ok	10	10	0	10	267.9	296.9	434.8
+full	group_gymnosperm.all	M3		CYP893	ok	2	2	0	2	355.3	365.3	375.3
+full	group_gymnosperm.all	M3		CYP90	ok	15	15	0	15	371.5	405.2	512.1
+full	group_gymnosperm.all	M3		CYP981	ok	1	1	0	1	605.2	605.2	605.2
+full	group_gymnosperm.all	M4	tree		low_lwr	16	16	0	16	0.0	0.0	0.5338786891
+full	group_gymnosperm.all	M4	tree	CYP7004	ok	15	15	0	15	1.0	1.0	1.0
+full	group_gymnosperm.all	M4	tree	CYP7015	ok	13	13	0	13	1.0	1.0	1.0
+full	group_gymnosperm.all	M4	tree	CYP7016	ok	1	1	0	1	1.0	1.0	1.0
+full	group_gymnosperm.all	M4	tree	CYP7028	ok	3	3	0	3	0.9997573933	0.999928589	0.9999999416
+full	group_gymnosperm.all	M4	tree	CYP7035	ok	9	9	0	9	1.0	1.0	1.0
+full	group_gymnosperm.all	M4	tree	CYP7040	ok	1	1	0	1	1.0	1.0	1.0
+full	group_gymnosperm.all	M4	tree	CYP718	ok	41	41	0	41	1.0	1.0	1.0
+full	group_gymnosperm.all	M4	tree	CYP719	ok	6	6	0	6	1.0	1.0	1.0
+full	group_gymnosperm.all	M4	tree	CYP720	ok	1	1	0	1	0.9467048315	0.9467048315	0.9467048315
+full	group_gymnosperm.all	M4	tree	CYP733	ok	1	1	0	1	0.9932208635	0.9932208635	0.9932208635
+full	group_gymnosperm.all	M4	tree	CYP7337	ok	1	1	0	1	1.0	1.0	1.0
+full	group_gymnosperm.all	M4	tree	CYP736	ok	72	72	0	72	0.9075741136	1.0	1.0
+full	group_gymnosperm.all	M4	tree	CYP755	ok	1	1	0	1	1.0	1.0	1.0
+full	group_gymnosperm.all	M4	tree	CYP782	ok	1	1	0	1	1.0	1.0	1.0
+full	group_gymnosperm.all	M4	tree	CYP81	ok	8	8	0	8	0.9997096392	1.0	1.0
+full	group_gymnosperm.all	M4	tree	CYP82	ok	46	46	0	46	0.9876538324	1.0	1.0
+full	group_gymnosperm.all	M4	tree	CYP84	ok	10	10	0	10	1.0	1.0	1.0
+full	group_gymnosperm.all	M4	tree	CYP85	ok	8	8	0	8	1.0	1.0	1.0
+full	group_gymnosperm.all	M4	tree	CYP875	ok	2	2	0	2	0.9995119295	0.9997559647500001	1.0
+full	group_gymnosperm.all	M4	tree	CYP929	ok	1	1	0	1	1.0	1.0	1.0
+full	group_gymnosperm.all	M4	tree	CYP949	ok	1	1	0	1	0.997543325	0.997543325	0.997543325

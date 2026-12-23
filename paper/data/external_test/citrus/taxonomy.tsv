@@ -1,0 +1,2 @@
+species	resolved	status	taxid	scientific_name	rank	family	order	major_clade	search	response	lineage	source_warnings
+Citrus clementina	1	synonym	85681	Citrus x clementina	species	Rutaceae	Sapindales	rosids	data/raw/exp05/ncbi/search045.json	data/raw/exp05/ncbi/taxa045.xml	cellular organisms; Eukaryota; Viridiplantae; Streptophyta; Streptophytina; Embryophyta; Tracheophyta; Euphyllophyta; Spermatophyta; Magnoliopsida; Mesangiospermae; eudicotyledons; Gunneridae; Pentapetalae; rosids; malvids; Sapindales; Rutaceae; Aurantioideae; Citrus	

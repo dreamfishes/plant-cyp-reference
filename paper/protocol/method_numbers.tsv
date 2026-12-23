@@ -1,0 +1,7 @@
+number_in_paper	number_in_protocol	method
+M1	M1	best blastp hit, Arabidopsis reference
+M2	M2	best blastp hit, multi-species reference
+M3	M4	one profile HMM per family
+M4	M6	placement on a reference tree
+M5	M3	candidate dropped during development
+M6	M5	candidate dropped during development

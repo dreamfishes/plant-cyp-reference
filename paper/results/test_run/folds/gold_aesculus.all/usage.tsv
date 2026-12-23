@@ -1,0 +1,6 @@
+fold	method	seconds	peak_MiB
+gold_aesculus.all	M1	14.283	65.8
+gold_aesculus.all	M2	227.087	498.44
+gold_aesculus.all	M2_40	227.088	498.44
+gold_aesculus.all	M3	673.309	79.62
+gold_aesculus.all	M4	916.988	5173.24

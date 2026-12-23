@@ -1,0 +1,73 @@
+species	reference	method	input	hits	n	accuracy
+Marchantia (A)	species removed	M2	full	103	112	0.919643
+Marchantia (A)	species removed	M2	start	94	111	0.846847
+Marchantia (A)	species removed	M2	mid	103	111	0.927928
+Marchantia (A)	species removed	M2	end	102	111	0.918919
+Marchantia (A)	species removed	M3	full	102	112	0.910714
+Marchantia (A)	species removed	M3	start	101	111	0.90991
+Marchantia (A)	species removed	M3	mid	99	111	0.891892
+Marchantia (A)	species removed	M3	end	101	111	0.90991
+Marchantia (A)	species removed	M4	full	103	112	0.919643
+Marchantia (A)	species removed	M4	start	102	111	0.918919
+Marchantia (A)	species removed	M4	mid	100	111	0.900901
+Marchantia (A)	species removed	M4	end	103	111	0.927928
+Marchantia (A)	same order removed	M2	full	93	102	0.911765
+Marchantia (A)	same order removed	M2	start	67	101	0.663366
+Marchantia (A)	same order removed	M2	mid	66	101	0.653465
+Marchantia (A)	same order removed	M2	end	60	101	0.594059
+Marchantia (A)	same order removed	M3	full	57	102	0.558824
+Marchantia (A)	same order removed	M3	start	60	101	0.594059
+Marchantia (A)	same order removed	M3	mid	60	101	0.594059
+Marchantia (A)	same order removed	M3	end	50	101	0.49505
+Marchantia (A)	same order removed	M4	full	66	102	0.647059
+Marchantia (A)	same order removed	M4	start	60	101	0.594059
+Marchantia (A)	same order removed	M4	mid	59	101	0.584158
+Marchantia (A)	same order removed	M4	end	74	101	0.732673
+Wheat (B)	species removed	M2	full	1173	1173	1
+Wheat (B)	species removed	M2	start	1173	1173	1
+Wheat (B)	species removed	M2	mid	1173	1173	1
+Wheat (B)	species removed	M2	end	1172	1173	0.999147
+Wheat (B)	species removed	M3	full	1173	1173	1
+Wheat (B)	species removed	M3	start	1166	1173	0.994032
+Wheat (B)	species removed	M3	mid	1154	1173	0.983802
+Wheat (B)	species removed	M3	end	1172	1173	0.999147
+Wheat (B)	species removed	M4	full	1167	1173	0.994885
+Wheat (B)	species removed	M4	start	1172	1173	0.999147
+Wheat (B)	species removed	M4	mid	1170	1173	0.997442
+Wheat (B)	species removed	M4	end	1169	1173	0.99659
+Wheat (B)	same order removed	M2	full	1117	1123	0.994657
+Wheat (B)	same order removed	M2	start	1078	1123	0.959929
+Wheat (B)	same order removed	M2	mid	1047	1123	0.932324
+Wheat (B)	same order removed	M2	end	1079	1123	0.960819
+Wheat (B)	same order removed	M3	full	1123	1123	1
+Wheat (B)	same order removed	M3	start	1077	1123	0.959038
+Wheat (B)	same order removed	M3	mid	1078	1123	0.959929
+Wheat (B)	same order removed	M3	end	1083	1123	0.964381
+Wheat (B)	same order removed	M4	full	970	1123	0.863758
+Wheat (B)	same order removed	M4	start	880	1123	0.783615
+Wheat (B)	same order removed	M4	mid	870	1123	0.774711
+Wheat (B)	same order removed	M4	end	881	1123	0.784506
+Maize (B)	species removed	M2	full	251	251	1
+Maize (B)	species removed	M2	start	251	251	1
+Maize (B)	species removed	M2	mid	251	251	1
+Maize (B)	species removed	M2	end	251	251	1
+Maize (B)	species removed	M3	full	251	251	1
+Maize (B)	species removed	M3	start	251	251	1
+Maize (B)	species removed	M3	mid	248	251	0.988048
+Maize (B)	species removed	M3	end	251	251	1
+Maize (B)	species removed	M4	full	250	251	0.996016
+Maize (B)	species removed	M4	start	250	251	0.996016
+Maize (B)	species removed	M4	mid	250	251	0.996016
+Maize (B)	species removed	M4	end	251	251	1
+Maize (B)	same order removed	M2	full	247	247	1
+Maize (B)	same order removed	M2	start	235	247	0.951417
+Maize (B)	same order removed	M2	mid	230	247	0.931174
+Maize (B)	same order removed	M2	end	244	247	0.987854
+Maize (B)	same order removed	M3	full	247	247	1
+Maize (B)	same order removed	M3	start	229	247	0.927126
+Maize (B)	same order removed	M3	mid	243	247	0.983806
+Maize (B)	same order removed	M3	end	240	247	0.97166
+Maize (B)	same order removed	M4	full	225	247	0.910931
+Maize (B)	same order removed	M4	start	197	247	0.797571
+Maize (B)	same order removed	M4	mid	199	247	0.805668
+Maize (B)	same order removed	M4	end	198	247	0.801619

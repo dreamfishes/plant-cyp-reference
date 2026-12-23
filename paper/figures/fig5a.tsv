@@ -1,0 +1,7 @@
+averaging	method	accuracy_as_named	accuracy_merged	n
+Mean of orders	M2	0.942555	0.966281	11
+Mean of orders	M3	0.920767	0.932256	11
+Mean of orders	M4	0.886737	0.893971	11
+Pooled	M2	0.932773	0.988971	1904
+Pooled	M3	0.946954	0.972164	1904
+Pooled	M4	0.923319	0.940126	1904

@@ -1,0 +1,8 @@
+species	table	column	protein	version	rows	ids	exact	gene_tag_matches	length_matches	full_named_genes_ge400	length_mismatch
+Triticum aestivum	data/raw/exp06/pmc/7052972/12870_2020_2288_MOESM1_ESM.xlsx	S1 C	data/raw/exp06/pmc/7052972/Triticum_aestivum.TGACv1.pep.all.fa.gz	paper	1292	1292	1292	1292	1292	1173	
+Zea mays	data/raw/exp06/pmc/7052972/12870_2020_2288_MOESM2_ESM.xlsx	S2 D	data/raw/exp06/pmc/7052972/Zea_mays.AGPv4.pep.all.fa.gz	paper	270	270	270	270	269	251	E52 Zm00001d024515_P001 434 vs 427
+Aesculus chinensis	data/raw/exp06/pmc/10576086/41467_2023_42253_MOESM5_ESM.xlsx	Data 2 A	data/raw/exp06/sources/Aesch.pep	alternative_only	162	162	0				
+Conyza bonariensis	data/raw/exp06/pmc/12008746/evaf065_supplementary_data.zip	S6 D	data/raw/exp06/sources/EbonIWGC.pep	alternative_only	518	518	0				
+Conyza sumatrensis	data/raw/exp06/pmc/12008746/evaf065_supplementary_data.zip	S6 B		unavailable	585	585					
+Aegilops tauschii	data/raw/exp06/sources/Table S1.xlsx	S1 tab8 I	data/raw/exp06/sources/aet.faa.gz	alternative_only	571	571	0				
+Medicago truncatula	data/raw/exp06/pmc/8467197/ijms-22-09957-s001.zip	PDF S1 Gene ID	data/raw/exp06/sources/Mt4.0.pep.fa.gz	alternative_only	444	444	0	0			

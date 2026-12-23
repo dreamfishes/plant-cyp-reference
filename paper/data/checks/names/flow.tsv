@@ -1,0 +1,9 @@
+taxon_group	records	short	pfam_fail	incomplete_name	family_absent	subfamily_absent	internal_stop	nonstd_gt1pct	pseudogene	clan_conflict	foreign_species	unresolved_taxon	different_names	duplicate	eligible
+angiosperm	1926	0	1	5	2	13	41	9	0	0	0	0	2	0	1853
+fern	488	0	0	0	1	2	0	6	0	0	0	133	3	1	342
+gymnosperm	1807	0	0	0	0	9	0	42	0	0	0	23	27	140	1566
+hornwort	49	0	0	0	0	0	0	0	0	0	0	0	0	1	48
+liverwort	906	0	0	0	0	11	0	0	0	5	0	62	0	131	697
+lycophyte	350	0	0	0	5	3	4	0	0	0	0	12	14	5	307
+moss	695	0	0	0	0	2	0	1	0	0	0	21	0	44	627
+all	6221	0	1	5	8	40	45	58	0	5	0	251	46	322	5440

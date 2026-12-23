@@ -1,0 +1,6 @@
+input	fold	method	ok	empty_ref	no_hit	no_second	below40	outside_tree	low_lwr	no_placement	tool_error	ties
+full	group_moss.all	M1	181	0	0	0	0	0	0	0	0	2
+full	group_moss.all	M2	181	0	0	0	0	0	0	0	0	11
+full	group_moss.all	M2_40	148	0	0	0	33	0	0	0	0	11
+full	group_moss.all	M3	181	0	0	0	0	0	0	0	0	0
+full	group_moss.all	M4	110	0	0	0	0	45	26	0	0	4

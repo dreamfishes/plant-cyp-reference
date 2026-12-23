@@ -1,0 +1,129 @@
+input	fold	method	mode	family	code	n	same	no_clan	scored	minimum	median	maximum
+full	group_liverwort	M1		CYP703	ok	9	9	0	9	262.0	306.0	360.0
+full	group_liverwort	M1		CYP706	ok	3	3	0	3	256.0	284.0	318.0
+full	group_liverwort	M1		CYP707	ok	19	19	0	19	214.0	246.0	302.0
+full	group_liverwort	M1		CYP709	ok	14	14	0	14	180.0	272.0	391.0
+full	group_liverwort	M1		CYP71	ok	2	2	0	2	288.0	323.5	359.0
+full	group_liverwort	M1		CYP716	ok	3	3	0	3	195.0	223.0	240.0
+full	group_liverwort	M1		CYP72	ok	10	10	0	10	164.0	267.0	306.0
+full	group_liverwort	M1		CYP734	ok	7	6	0	7	88.6	181.0	259.0
+full	group_liverwort	M1		CYP75	ok	118	118	0	118	200.0	334.0	402.0
+full	group_liverwort	M1		CYP76	ok	5	5	0	5	177.0	193.0	335.0
+full	group_liverwort	M1		CYP77	ok	7	7	0	7	228.0	301.0	330.0
+full	group_liverwort	M1		CYP83	ok	2	2	0	2	297.0	300.5	304.0
+full	group_liverwort	M1		CYP84	ok	1	1	0	1	303.0	303.0	303.0
+full	group_liverwort	M1		CYP88	ok	3	3	0	3	229.0	311.0	316.0
+full	group_liverwort	M1		CYP89	ok	1	1	0	1	207.0	207.0	207.0
+full	group_liverwort	M1		CYP90	ok	1	1	0	1	275.0	275.0	275.0
+full	group_liverwort	M1		CYP93	ok	1	1	0	1	279.0	279.0	279.0
+full	group_liverwort	M1		CYP98	ok	15	15	0	15	189.0	295.0	367.0
+full	group_liverwort	M2		CYP703	ok	1	1	0	1	296.0	296.0	296.0
+full	group_liverwort	M2		CYP707	ok	16	16	0	16	238.0	284.0	317.0
+full	group_liverwort	M2		CYP716	ok	3	3	0	3	302.0	308.0	316.0
+full	group_liverwort	M2		CYP727	ok	1	1	0	1	505.0	505.0	505.0
+full	group_liverwort	M2		CYP729	ok	2	2	0	2	359.0	371.5	384.0
+full	group_liverwort	M2		CYP73	ok	5	5	0	5	203.0	219.0	227.0
+full	group_liverwort	M2		CYP733	ok	1	1	0	1	220.0	220.0	220.0
+full	group_liverwort	M2		CYP7333	ok	40	40	0	40	307.0	410.0	470.0
+full	group_liverwort	M2		CYP735	ok	12	12	0	12	291.0	356.0	474.0
+full	group_liverwort	M2		CYP736	ok	26	26	0	26	250.0	387.0	474.0
+full	group_liverwort	M2		CYP75	ok	12	12	0	12	315.0	395.5	442.0
+full	group_liverwort	M2		CYP750	ok	3	3	0	3	279.0	326.0	410.0
+full	group_liverwort	M2		CYP76	ok	1	1	0	1	293.0	293.0	293.0
+full	group_liverwort	M2		CYP761	ok	1	1	0	1	398.0	398.0	398.0
+full	group_liverwort	M2		CYP77	ok	7	7	0	7	278.0	334.0	354.0
+full	group_liverwort	M2		CYP779	ok	2	2	0	2	336.0	341.0	346.0
+full	group_liverwort	M2		CYP781	ok	2	2	0	2	313.0	321.5	330.0
+full	group_liverwort	M2		CYP782	ok	24	24	0	24	233.0	318.5	404.0
+full	group_liverwort	M2		CYP790	ok	1	1	0	1	247.0	247.0	247.0
+full	group_liverwort	M2		CYP797	ok	4	4	0	4	305.0	340.0	404.0
+full	group_liverwort	M2		CYP865	ok	1	1	0	1	208.0	208.0	208.0
+full	group_liverwort	M2		CYP866	ok	11	11	0	11	187.0	223.0	326.0
+full	group_liverwort	M2		CYP88	ok	1	1	0	1	276.0	276.0	276.0
+full	group_liverwort	M2		CYP90	ok	2	2	0	2	261.0	289.0	317.0
+full	group_liverwort	M2		CYP912	ok	1	1	0	1	337.0	337.0	337.0
+full	group_liverwort	M2		CYP92	ok	6	6	0	6	290.0	375.5	463.0
+full	group_liverwort	M2		CYP923	ok	2	2	0	2	389.0	392.0	395.0
+full	group_liverwort	M2		CYP93	ok	1	1	0	1	412.0	412.0	412.0
+full	group_liverwort	M2		CYP947	ok	1	1	0	1	357.0	357.0	357.0
+full	group_liverwort	M2		CYP967	ok	5	5	0	5	350.0	421.0	467.0
+full	group_liverwort	M2		CYP968	ok	1	1	0	1	303.0	303.0	303.0
+full	group_liverwort	M2		CYP970	ok	6	6	0	6	308.0	330.0	370.0
+full	group_liverwort	M2		CYP971	ok	6	6	0	6	327.0	386.5	424.0
+full	group_liverwort	M2		CYP98	ok	1	1	0	1	314.0	314.0	314.0
+full	group_liverwort	M2		CYP981	ok	8	8	0	8	355.0	428.5	461.0
+full	group_liverwort	M2		CYP983	ok	1	1	0	1	273.0	273.0	273.0
+full	group_liverwort	M2		CYP990	ok	3	3	0	3	280.0	323.0	349.0
+full	group_liverwort	M2_40			below40	126	126	0	126	187.0	313.0	382.0
+full	group_liverwort	M2_40		CYP727	ok	1	1	0	1	505.0	505.0	505.0
+full	group_liverwort	M2_40		CYP729	ok	1	1	0	1	384.0	384.0	384.0
+full	group_liverwort	M2_40		CYP7333	ok	34	34	0	34	363.0	414.0	470.0
+full	group_liverwort	M2_40		CYP735	ok	3	3	0	3	364.0	453.0	474.0
+full	group_liverwort	M2_40		CYP736	ok	17	17	0	17	347.0	423.0	474.0
+full	group_liverwort	M2_40		CYP75	ok	6	6	0	6	416.0	427.0	442.0
+full	group_liverwort	M2_40		CYP750	ok	2	2	0	2	326.0	368.0	410.0
+full	group_liverwort	M2_40		CYP761	ok	1	1	0	1	398.0	398.0	398.0
+full	group_liverwort	M2_40		CYP77	ok	1	1	0	1	354.0	354.0	354.0
+full	group_liverwort	M2_40		CYP779	ok	1	1	0	1	336.0	336.0	336.0
+full	group_liverwort	M2_40		CYP782	ok	2	2	0	2	394.0	399.0	404.0
+full	group_liverwort	M2_40		CYP797	ok	3	3	0	3	314.0	366.0	404.0
+full	group_liverwort	M2_40		CYP92	ok	3	3	0	3	401.0	406.0	463.0
+full	group_liverwort	M2_40		CYP923	ok	2	2	0	2	389.0	392.0	395.0
+full	group_liverwort	M2_40		CYP93	ok	1	1	0	1	412.0	412.0	412.0
+full	group_liverwort	M2_40		CYP967	ok	4	4	0	4	407.0	431.5	467.0
+full	group_liverwort	M2_40		CYP970	ok	1	1	0	1	370.0	370.0	370.0
+full	group_liverwort	M2_40		CYP971	ok	5	5	0	5	355.0	388.0	424.0
+full	group_liverwort	M2_40		CYP981	ok	7	7	0	7	355.0	450.0	461.0
+full	group_liverwort	M3		CYP703	ok	9	9	0	9	367.4	462.3	578.6
+full	group_liverwort	M3		CYP707	ok	18	18	0	18	314.9	377.4	469.2
+full	group_liverwort	M3		CYP709	ok	2	2	0	2	263.4	315.2	367.0
+full	group_liverwort	M3		CYP71	ok	1	1	0	1	452.3	452.3	452.3
+full	group_liverwort	M3		CYP716	ok	3	3	0	3	412.0	431.7	439.8
+full	group_liverwort	M3		CYP727	ok	1	1	0	1	622.3	622.3	622.3
+full	group_liverwort	M3		CYP729	ok	3	3	0	3	366.7	486.6	512.1
+full	group_liverwort	M3		CYP7333	ok	14	14	0	14	446.5	574.85	621.4
+full	group_liverwort	M3		CYP735	ok	11	11	0	11	408.1	442.0	620.9
+full	group_liverwort	M3		CYP736	ok	47	47	0	47	421.1	541.1	598.1
+full	group_liverwort	M3		CYP75	ok	3	3	0	3	451.5	478.3	560.4
+full	group_liverwort	M3		CYP750	ok	1	1	0	1	323.1	323.1	323.1
+full	group_liverwort	M3		CYP76	ok	5	5	0	5	249.5	280.5	281.7
+full	group_liverwort	M3		CYP761	ok	59	59	0	59	339.0	449.3	564.7
+full	group_liverwort	M3		CYP77	ok	8	8	0	8	350.1	470.20000000000005	490.9
+full	group_liverwort	M3		CYP779	ok	3	3	0	3	404.3	412.2	463.5
+full	group_liverwort	M3		CYP782	ok	3	3	0	3	476.3	493.5	510.2
+full	group_liverwort	M3		CYP866	ok	12	12	0	12	216.0	263.9	447.4
+full	group_liverwort	M3		CYP867	ok	1	1	0	1	486.6	486.6	486.6
+full	group_liverwort	M3		CYP90	ok	1	1	0	1	435.3	435.3	435.3
+full	group_liverwort	M3		CYP912	ok	1	1	0	1	483.4	483.4	483.4
+full	group_liverwort	M3		CYP947	ok	1	1	0	1	459.2	459.2	459.2
+full	group_liverwort	M3		CYP968	ok	2	2	0	2	359.9	392.65	425.4
+full	group_liverwort	M3		CYP970	ok	1	1	0	1	467.4	467.4	467.4
+full	group_liverwort	M3		CYP981	ok	11	11	0	11	300.9	547.7	589.4
+full	group_liverwort	M4	tree		low_lwr	57	57	0	57	0.0	0.0	0.0
+full	group_liverwort	M4	tree	CYP7008	ok	3	3	0	3	1.0	1.0	1.0
+full	group_liverwort	M4	tree	CYP7015	ok	2	2	0	2	1.0	1.0	1.0
+full	group_liverwort	M4	tree	CYP7026	ok	3	3	0	3	1.0	1.0	1.0
+full	group_liverwort	M4	tree	CYP7031	ok	5	5	0	5	1.0	1.0	1.0
+full	group_liverwort	M4	tree	CYP7035	ok	45	45	0	45	1.0	1.0	1.0
+full	group_liverwort	M4	tree	CYP7040	ok	2	2	0	2	1.0	1.0	1.0
+full	group_liverwort	M4	tree	CYP73	ok	1	1	0	1	1.0	1.0	1.0
+full	group_liverwort	M4	tree	CYP7332	ok	8	8	0	8	1.0	1.0	1.0
+full	group_liverwort	M4	tree	CYP7333	ok	2	2	0	2	1.0	1.0	1.0
+full	group_liverwort	M4	tree	CYP752	ok	3	3	0	3	1.0	1.0	1.0
+full	group_liverwort	M4	tree	CYP755	ok	7	7	0	7	0.9866331596	1.0	1.0
+full	group_liverwort	M4	tree	CYP756	ok	1	1	0	1	1.0	1.0	1.0
+full	group_liverwort	M4	tree	CYP762	ok	3	3	0	3	0.9924071284	0.9942893227	0.9992281106
+full	group_liverwort	M4	tree	CYP774	ok	8	8	0	8	0.9977385526	0.9999979975	1.0
+full	group_liverwort	M4	tree	CYP778	ok	2	2	0	2	1.0	1.0	1.0
+full	group_liverwort	M4	tree	CYP787	ok	1	1	0	1	1.0	1.0	1.0
+full	group_liverwort	M4	tree	CYP794	ok	1	1	0	1	1.0	1.0	1.0
+full	group_liverwort	M4	tree	CYP910	ok	16	16	0	16	0.9987569794	1.0	1.0
+full	group_liverwort	M4	tree	CYP912	ok	9	9	0	9	0.9996417179	1.0	1.0
+full	group_liverwort	M4	tree	CYP923	ok	11	11	0	11	0.9996227598	1.0	1.0
+full	group_liverwort	M4	tree	CYP947	ok	1	1	0	1	1.0	1.0	1.0
+full	group_liverwort	M4	tree	CYP953	ok	2	2	0	2	0.9999999999	0.99999999995	1.0
+full	group_liverwort	M4	tree	CYP965	ok	2	2	0	2	1.0	1.0	1.0
+full	group_liverwort	M4	tree	CYP967	ok	1	1	0	1	1.0	1.0	1.0
+full	group_liverwort	M4	tree	CYP968	ok	2	2	0	2	1.0	1.0	1.0
+full	group_liverwort	M4	tree	CYP970	ok	19	19	0	19	1.0	1.0	1.0
+full	group_liverwort	M4	tree	CYP971	ok	4	4	0	4	1.0	1.0	1.0

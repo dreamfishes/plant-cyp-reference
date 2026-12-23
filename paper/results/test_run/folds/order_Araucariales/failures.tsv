@@ -1,0 +1,6 @@
+input	fold	method	ok	empty_ref	no_hit	no_second	below40	outside_tree	low_lwr	no_placement	tool_error	ties
+full	order_Araucariales	M1	53	0	0	0	0	0	0	0	0	4
+full	order_Araucariales	M2	53	0	0	0	0	0	0	0	0	1
+full	order_Araucariales	M2_40	53	0	0	0	0	0	0	0	0	1
+full	order_Araucariales	M3	53	0	0	0	0	0	0	0	0	0
+full	order_Araucariales	M4	53	0	0	0	0	0	0	0	0	0

@@ -1,0 +1,6 @@
+input	fold	method	n	K	U	coverage	clan_hits	clan_acc	hits	end_acc	known_acc	known_errors	own_K	own_acc	fallback_hits	fallback_clan_hits
+full	order_Ptilidiales	M1	33	33	0	1.0	33	1.0	8	0.24242424242424243	0.24242424242424243	25	8	1.0	8	33
+full	order_Ptilidiales	M2	33	33	0	1.0	33	1.0	33	1.0	1.0	0	33	1.0	33	33
+full	order_Ptilidiales	M2_40	33	33	0	1.0	33	1.0	33	1.0	1.0	0	33	1.0	33	33
+full	order_Ptilidiales	M3	33	33	0	1.0	33	1.0	33	1.0	1.0	0	33	1.0	33	33
+full	order_Ptilidiales	M4	33	33	0	1.0	33	1.0	33	1.0	1.0	0	33	1.0	33	33

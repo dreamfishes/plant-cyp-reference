@@ -1,0 +1,6 @@
+input	fold	method	n	K	U	coverage	clan_hits	clan_acc	hits	end_acc	known_acc	known_errors	own_K	own_acc	fallback_hits	fallback_clan_hits
+full	order_Araucariales.all	M1	53	53	0	1.0	53	1.0	22	0.41509433962264153	0.41509433962264153	31	28	0.7857142857142857	22	53
+full	order_Araucariales.all	M2	53	53	0	1.0	53	1.0	53	1.0	1.0	0	53	1.0	53	53
+full	order_Araucariales.all	M2_40	53	53	0	1.0	53	1.0	53	1.0	1.0	0	53	1.0	53	53
+full	order_Araucariales.all	M3	53	53	0	1.0	53	1.0	53	1.0	1.0	0	53	1.0	53	53
+full	order_Araucariales.all	M4	53	53	0	1.0	53	1.0	53	1.0	1.0	0	53	1.0	53	53

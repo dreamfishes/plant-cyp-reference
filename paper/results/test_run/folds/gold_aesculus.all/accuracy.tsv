@@ -1,0 +1,6 @@
+input	fold	method	n	K	U	coverage	clan_hits	clan_acc	hits	end_acc	known_acc	known_errors	own_K	own_acc	fallback_hits	fallback_clan_hits
+full	gold_aesculus.all	M1	154	154	0	1.0	151	0.9805194805194806	140	0.9090909090909091	0.9090909090909091	14	140	1.0	140	151
+full	gold_aesculus.all	M2	154	154	0	1.0	154	1.0	154	1.0	1.0	0	154	1.0	154	154
+full	gold_aesculus.all	M2_40	154	154	0	1.0	154	1.0	153	0.9935064935064936	0.9935064935064936	1	154	0.9935064935064936	153	154
+full	gold_aesculus.all	M3	154	154	0	1.0	154	1.0	154	1.0	1.0	0	154	1.0	154	154
+full	gold_aesculus.all	M4	154	154	0	1.0	154	1.0	154	1.0	1.0	0	154	1.0	154	154

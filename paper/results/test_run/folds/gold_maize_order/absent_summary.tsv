@@ -1,0 +1,21 @@
+input	fold	method	mode	family	code	n	same	no_clan	scored	minimum	median	maximum
+end	gold_maize_order	M2		CYP71	ok	4	4	0	4	122.0	139.5	140.0
+end	gold_maize_order	M2_40		CYP71	ok	4	4	0	4	122.0	139.5	140.0
+end	gold_maize_order	M3		CYP71	ok	4	4	0	4	124.1	153.6	161.0
+end	gold_maize_order	M4	tree	CYP71	ok	2	2	0	2	0.9999999524	0.9999999762	1.0
+end	gold_maize_order	M4	tree	CYP736	ok	2	2	0	2	1.0	1.0	1.0
+full	gold_maize_order	M1		CYP71	ok	4	4	0	4	308.0	322.5	343.0
+full	gold_maize_order	M2		CYP71	ok	4	4	0	4	426.0	437.5	456.0
+full	gold_maize_order	M2_40		CYP71	ok	4	4	0	4	426.0	437.5	456.0
+full	gold_maize_order	M3		CYP71	ok	4	4	0	4	533.4	561.8499999999999	591.6
+full	gold_maize_order	M4	tree	CYP71	ok	4	4	0	4	1.0	1.0	1.0
+mid	gold_maize_order	M2		CYP71	ok	4	4	0	4	92.4	98.45	126.0
+mid	gold_maize_order	M2_40			below40	1	1	0	1	92.4	92.4	92.4
+mid	gold_maize_order	M2_40		CYP71	ok	3	3	0	3	95.9	101.0	126.0
+mid	gold_maize_order	M3		CYP71	ok	4	4	0	4	86.7	100.3	130.5
+mid	gold_maize_order	M4	tree		low_lwr	1	1	0	1	0.0	0.0	0.0
+mid	gold_maize_order	M4	tree	CYP71	ok	3	3	0	3	1.0	1.0	1.0
+start	gold_maize_order	M2		CYP71	ok	4	4	0	4	107.0	147.5	160.0
+start	gold_maize_order	M2_40		CYP71	ok	4	4	0	4	107.0	147.5	160.0
+start	gold_maize_order	M3		CYP71	ok	4	4	0	4	109.7	143.3	151.7
+start	gold_maize_order	M4	tree	CYP71	ok	4	4	0	4	1.0	1.0	1.0

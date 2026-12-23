@@ -1,0 +1,62 @@
+input	fold	method	mode	family	code	n	same	no_clan	scored	minimum	median	maximum
+full	group_lycophyte	M1		CYP707	ok	6	6	0	6	247.0	257.0	265.0
+full	group_lycophyte	M1		CYP709	ok	1	1	0	1	351.0	351.0	351.0
+full	group_lycophyte	M1		CYP72	ok	7	7	0	7	263.0	341.0	367.0
+full	group_lycophyte	M1		CYP724	ok	1	1	0	1	305.0	305.0	305.0
+full	group_lycophyte	M1		CYP734	ok	1	1	0	1	322.0	322.0	322.0
+full	group_lycophyte	M1		CYP75	ok	23	23	0	23	217.0	312.0	398.0
+full	group_lycophyte	M1		CYP77	ok	1	1	0	1	206.0	206.0	206.0
+full	group_lycophyte	M1		CYP90	ok	4	4	0	4	280.0	289.5	402.0
+full	group_lycophyte	M1		CYP98	ok	1	1	0	1	267.0	267.0	267.0
+full	group_lycophyte	M2		CYP715	ok	2	2	0	2	326.0	332.0	338.0
+full	group_lycophyte	M2		CYP72	ok	1	1	0	1	410.0	410.0	410.0
+full	group_lycophyte	M2		CYP724	ok	2	2	0	2	311.0	321.5	332.0
+full	group_lycophyte	M2		CYP7333	ok	2	2	0	2	409.0	437.0	465.0
+full	group_lycophyte	M2		CYP736	ok	6	6	0	6	283.0	340.5	404.0
+full	group_lycophyte	M2		CYP75	ok	1	1	0	1	349.0	349.0	349.0
+full	group_lycophyte	M2		CYP77	ok	2	2	0	2	216.0	246.0	276.0
+full	group_lycophyte	M2		CYP782	ok	9	9	0	9	281.0	343.0	395.0
+full	group_lycophyte	M2		CYP823	ok	1	1	0	1	310.0	310.0	310.0
+full	group_lycophyte	M2		CYP866	ok	4	4	0	4	367.0	385.0	412.0
+full	group_lycophyte	M2		CYP87	ok	1	1	0	1	316.0	316.0	316.0
+full	group_lycophyte	M2		CYP90	ok	2	2	0	2	305.0	378.0	451.0
+full	group_lycophyte	M2		CYP92	ok	2	2	0	2	243.0	354.0	465.0
+full	group_lycophyte	M2		CYP920	ok	6	6	0	6	298.0	308.0	327.0
+full	group_lycophyte	M2		CYP971	ok	2	2	0	2	368.0	373.0	378.0
+full	group_lycophyte	M2		CYP990	ok	2	2	0	2	387.0	392.5	398.0
+full	group_lycophyte	M2_40			below40	32	32	0	32	216.0	326.5	400.0
+full	group_lycophyte	M2_40		CYP72	ok	1	1	0	1	410.0	410.0	410.0
+full	group_lycophyte	M2_40		CYP7333	ok	2	2	0	2	409.0	437.0	465.0
+full	group_lycophyte	M2_40		CYP736	ok	2	2	0	2	348.0	376.0	404.0
+full	group_lycophyte	M2_40		CYP782	ok	2	2	0	2	377.0	386.0	395.0
+full	group_lycophyte	M2_40		CYP866	ok	2	2	0	2	367.0	389.5	412.0
+full	group_lycophyte	M2_40		CYP90	ok	1	1	0	1	451.0	451.0	451.0
+full	group_lycophyte	M2_40		CYP92	ok	1	1	0	1	465.0	465.0	465.0
+full	group_lycophyte	M2_40		CYP920	ok	1	1	0	1	323.0	323.0	323.0
+full	group_lycophyte	M2_40		CYP990	ok	1	1	0	1	398.0	398.0	398.0
+full	group_lycophyte	M3		CYP707	ok	5	5	0	5	375.8	392.3	412.7
+full	group_lycophyte	M3		CYP71	ok	1	1	0	1	311.7	311.7	311.7
+full	group_lycophyte	M3		CYP716	ok	1	1	0	1	393.4	393.4	393.4
+full	group_lycophyte	M3		CYP735	ok	2	2	0	2	406.4	416.15	425.9
+full	group_lycophyte	M3		CYP736	ok	8	8	0	8	393.6	433.15	572.6
+full	group_lycophyte	M3		CYP761	ok	1	1	0	1	519.3	519.3	519.3
+full	group_lycophyte	M3		CYP77	ok	2	2	0	2	290.2	331.7	373.2
+full	group_lycophyte	M3		CYP823	ok	7	7	0	7	352.4	438.3	484.4
+full	group_lycophyte	M3		CYP828	ok	5	5	0	5	520.3	523.9	600.8
+full	group_lycophyte	M3		CYP866	ok	4	4	0	4	480.7	541.1500000000001	550.0
+full	group_lycophyte	M3		CYP90	ok	5	5	0	5	439.8	444.2	577.0
+full	group_lycophyte	M3		CYP981	ok	1	1	0	1	380.7	380.7	380.7
+full	group_lycophyte	M3		CYP990	ok	3	3	0	3	508.0	528.1	552.6
+full	group_lycophyte	M4	tree		low_lwr	19	19	0	19	0.0	0.0	0.0016432865
+full	group_lycophyte	M4	tree	CYP7002	ok	1	1	0	1	1.0	1.0	1.0
+full	group_lycophyte	M4	tree	CYP7008	ok	2	2	0	2	1.0	1.0	1.0
+full	group_lycophyte	M4	tree	CYP7016	ok	3	3	0	3	0.9999772539	1.0	1.0
+full	group_lycophyte	M4	tree	CYP752	ok	1	1	0	1	1.0	1.0	1.0
+full	group_lycophyte	M4	tree	CYP756	ok	1	1	0	1	1.0	1.0	1.0
+full	group_lycophyte	M4	tree	CYP759	ok	1	1	0	1	1.0	1.0	1.0
+full	group_lycophyte	M4	tree	CYP78	ok	1	1	0	1	0.9567786483	0.9567786483	0.9567786483
+full	group_lycophyte	M4	tree	CYP828	ok	1	1	0	1	0.9998200363	0.9998200363	0.9998200363
+full	group_lycophyte	M4	tree	CYP901	ok	2	2	0	2	1.0	1.0	1.0
+full	group_lycophyte	M4	tree	CYP920	ok	6	6	0	6	1.0	1.0	1.0
+full	group_lycophyte	M4	tree	CYP921	ok	1	1	0	1	0.999999991	0.999999991	0.999999991
+full	group_lycophyte	M4	tree	CYP970	ok	6	6	0	6	1.0	1.0	1.0

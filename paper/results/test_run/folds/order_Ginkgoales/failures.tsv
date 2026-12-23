@@ -1,0 +1,6 @@
+input	fold	method	ok	empty_ref	no_hit	no_second	below40	outside_tree	low_lwr	no_placement	tool_error	ties
+full	order_Ginkgoales	M1	281	0	0	0	0	0	0	0	0	5
+full	order_Ginkgoales	M2	281	0	0	0	0	0	0	0	0	12
+full	order_Ginkgoales	M2_40	281	0	0	0	0	0	0	0	0	12
+full	order_Ginkgoales	M3	281	0	0	0	0	0	0	0	0	0
+full	order_Ginkgoales	M4	247	0	0	0	0	13	21	0	0	0

@@ -1,0 +1,6 @@
+method	input	ok	empty_ref	no_hit	no_second	below40	outside_tree	low_lwr	no_placement	tool_error	ties
+M1	full	427	0	0	0	0	0	0	0	0	16
+M2	full	427	0	0	0	0	0	0	0	0	33
+M2_40	full	320	0	0	0	107	0	0	0	0	33
+M3	full	427	0	0	0	0	0	0	0	0	0
+M4	full	325	0	0	0	0	33	69	0	0	3

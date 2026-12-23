@@ -1,0 +1,6 @@
+input	fold	method	mode	family	code	n	same	no_clan	scored	minimum	median	maximum
+full	order_Pinales	M1		CYP75	ok	1	1	0	1	328.0	328.0	328.0
+full	order_Pinales	M2		CYP782	ok	1	1	0	1	665.0	665.0	665.0
+full	order_Pinales	M2_40		CYP782	ok	1	1	0	1	665.0	665.0	665.0
+full	order_Pinales	M3		CYP782	ok	1	1	0	1	750.9	750.9	750.9
+full	order_Pinales	M4	tree	CYP782	ok	1	1	0	1	1.0	1.0	1.0

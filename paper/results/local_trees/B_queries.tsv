@@ -1,0 +1,25 @@
+order	query	name	unlabelled_lwr	top_mixed_lwr	families_below_branch	verdict	reason	sh_alrt	ufboot
+Ginkgoales	H9_506	CYP86K30	0.8501277027999999	0.8199	CYP86:24,CYP951:9	true paraphyly	supported branch holds the intruders and part of CYP86	100.0	100.0
+Ginkgoales	H9_690	CYP86AM1	1.0	1.0000	CYP86:24,CYP951:9	true paraphyly	supported branch holds the intruders and part of CYP86	100.0	100.0
+Ginkgoales	H9_691	CYP86AM2	1.0	1.0000	CYP86:24,CYP951:9	true paraphyly	supported branch holds the intruders and part of CYP86	100.0	100.0
+Ginkgoales	H9_692	CYP86AM3	1.0	1.0000	CYP86:24,CYP951:9	true paraphyly	supported branch holds the intruders and part of CYP86	100.0	100.0
+Ginkgoales	H9_694	CYP86AM5	0.9999999267	1.0000	CYP86:24,CYP951:9	true paraphyly	supported branch holds the intruders and part of CYP86	100.0	100.0
+Ginkgoales	H9_695	CYP86AM6	1.0	1.0000	CYP86:24,CYP951:9	true paraphyly	supported branch holds the intruders and part of CYP86	100.0	100.0
+Ginkgoales	H9_697	CYP86AM8	1.0	1.0000	CYP86:24,CYP951:9	true paraphyly	supported branch holds the intruders and part of CYP86	100.0	100.0
+Ginkgoales	H9_698	CYP86AM9	0.9993984025	0.9977	CYP86:53,CYP951:9	true paraphyly	supported branch holds the intruders and part of CYP86	100.0	100.0
+Pinales	H9_476	CYP86K1	1.0	1.0000	CYP86:9,CYP951:9	true paraphyly	supported branch holds the intruders and part of CYP86	91.9	100.0
+Pinales	H9_477	CYP86K2	1.0	1.0000	CYP86:9,CYP951:9	true paraphyly	supported branch holds the intruders and part of CYP86	91.9	100.0
+Pinales	H9_478	CYP86K3	1.0	1.0000	CYP86:9,CYP951:9	true paraphyly	supported branch holds the intruders and part of CYP86	91.9	100.0
+Pinales	H9_479	CYP86K4	1.0	1.0000	CYP86:9,CYP951:9	true paraphyly	supported branch holds the intruders and part of CYP86	91.9	100.0
+Pinales	H9_480	CYP86K5	1.0	1.0000	CYP86:9,CYP951:9	true paraphyly	supported branch holds the intruders and part of CYP86	91.9	100.0
+Pinales	H9_483	CYP86K7	0.7001300538	0.7001	CYP86:9,CYP951:9	true paraphyly	supported branch holds the intruders and part of CYP86	91.9	100.0
+Pinales	H9_484	CYP86K7	0.9022975993	0.9023	CYP86:9,CYP951:9	true paraphyly	supported branch holds the intruders and part of CYP86	91.9	100.0
+Pinales	H9_485	CYP86K8	0.2862043377	0.2862	CYP86:9,CYP951:9	true paraphyly	supported branch holds the intruders and part of CYP86	91.9	100.0
+Pinales	H9_489	CYP86K12	0.7819513123	0.7820	CYP86:9,CYP951:9	true paraphyly	supported branch holds the intruders and part of CYP86	91.9	100.0
+Salviniales	H8_103	CYP86AP7	1.0	1.0000	CYP86:175,CYP94:154,CYP704:126,CYP96:76,CYP951:9,CYP984:2,CYP988:2,CYP957:1	unresolved	root branch: outside the whole clan, not caused by CYP86 non-monophyly		
+Salviniales	H8_104	CYP86AP8	1.0	1.0000	CYP86:175,CYP94:154,CYP704:126,CYP96:76,CYP951:9,CYP984:2,CYP988:2,CYP957:1	unresolved	root branch: outside the whole clan, not caused by CYP86 non-monophyly		
+Salviniales	H8_105	CYP86AP9	1.0	1.0000	CYP86:175,CYP94:154,CYP704:126,CYP96:76,CYP951:9,CYP984:2,CYP988:2,CYP957:1	unresolved	root branch: outside the whole clan, not caused by CYP86 non-monophyly		
+Salviniales	H8_106	CYP86AP10	1.0	1.0000	CYP86:175,CYP94:154,CYP704:126,CYP96:76,CYP951:9,CYP984:2,CYP988:2,CYP957:1	unresolved	root branch: outside the whole clan, not caused by CYP86 non-monophyly		
+Salviniales	H8_94	CYP86AP1	1.0	1.0000	CYP86:175,CYP94:154,CYP704:126,CYP96:76,CYP951:9,CYP984:2,CYP988:2,CYP957:1	unresolved	root branch: outside the whole clan, not caused by CYP86 non-monophyly		
+Salviniales	H8_97	CYP86AP3	1.0	1.0000	CYP86:175,CYP94:154,CYP704:126,CYP96:76,CYP951:9,CYP984:2,CYP988:2,CYP957:1	unresolved	root branch: outside the whole clan, not caused by CYP86 non-monophyly		
+Marchantiales	H5_347	CYP86H1	1.0	1.0000	CYP86:183,CYP94:156,CYP704:132,CYP96:76,CYP951:9,CYP984:2,CYP988:2,CYP957:1	unresolved	root branch: outside the whole clan, not caused by CYP86 non-monophyly		

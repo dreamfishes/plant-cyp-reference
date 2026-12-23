@@ -1,0 +1,48 @@
+== S1 model Q.PLANT+I+R7; row 1
+   basis {'750': 124, '736Q': 22} SH-aLRT 100.0 UFBoot 100.0
+   nested: supported splits with all 750 and only part of 736: [({'750': 124, '736Q': 22}, 100.0, 100.0)] | holding a non-Q 736: False
+   736Q: n=22 clade SH-aLRT 96.1 UFBoot 100.0
+   750: n=124 clade SH-aLRT 21.2 UFBoot 69.0
+   Q+750: n=146 clade SH-aLRT 100.0 UFBoot 100.0
+   Q+736 all: n=136 not a clade; smallest clade holding all none
+   Q+736 gym: n=104 not a clade; smallest clade holding all none
+   736 gym+ang: n=114 not a clade; smallest clade holding all none
+   750+other736: n=238 not a clade; smallest clade holding all none
+   ingroup: n=260 not a clade; smallest clade holding all none
+   clades around 736Q, outwards:
+      {'736Q': 22} 96.1 100.0 supported {'CYP736Q': 22}
+      {'750': 124, '736Q': 22} 100.0 100.0 supported {'CYP750A': 50, 'CYP750C': 42, 'CYP736Q': 22, 'CYP750F': 17, 'CYP750B': 6, 'CYP750J': 2, 'CYP750D': 1, 'CYP750G': 1}
+   AU pre-specified ML {'logL': -115529.3657, 'deltaL': 1.132, 'bp-RELL': 0.433, 'p-KH': 0.481, 'p-SH': 0.784, 'p-WKH': 0.481, 'p-WSH': 0.781, 'c-ELW': 0.434, 'p-AU': 0.571}
+   AU pre-specified H1 {'logL': -115528.2337, 'deltaL': 0.0, 'bp-RELL': 0.46, 'p-KH': 0.519, 'p-SH': 1.0, 'p-WKH': 0.519, 'p-WSH': 0.836, 'c-ELW': 0.459, 'p-AU': 1.0}
+   AU pre-specified H2 {'logL': -115595.7583, 'deltaL': 67.525, 'bp-RELL': 0.0003, 'p-KH': 0.0046, 'p-SH': 0.13, 'p-WKH': 0.0046, 'p-WSH': 0.0185, 'c-ELW': 0.000311, 'p-AU': 0.00501}
+   AU pre-specified H2b {'logL': -115591.056, 'deltaL': 62.822, 'bp-RELL': 0.106, 'p-KH': 0.147, 'p-SH': 0.218, 'p-WKH': 0.147, 'p-WSH': 0.223, 'c-ELW': 0.106, 'p-AU': 0.154}
+   AU pre-specified H3 {'logL': -115588.5686, 'deltaL': 60.335, 'bp-RELL': 0.0006, 'p-KH': 0.0062, 'p-SH': 0.159, 'p-WKH': 0.0062, 'p-WSH': 0.0241, 'c-ELW': 0.000609, 'p-AU': 0.00182}
+   AU post hoc, CYP736F/G free ML {'logL': -115529.3952, 'deltaL': 1.1323, 'bp-RELL': 0.478, 'p-KH': 0.481, 'p-SH': 0.743, 'p-WKH': 0.481, 'p-WSH': 0.742, 'c-ELW': 0.48, 'p-AU': 0.506}
+   AU post hoc, CYP736F/G free H1 {'logL': -115528.2628, 'deltaL': 0.0, 'bp-RELL': 0.519, 'p-KH': 0.519, 'p-SH': 1.0, 'p-WKH': 0.519, 'p-WSH': 0.769, 'c-ELW': 0.517, 'p-AU': 1.0}
+   AU post hoc, CYP736F/G free H2s {'logL': -115595.7679, 'deltaL': 67.505, 'bp-RELL': 0.0002, 'p-KH': 0.0087, 'p-SH': 0.0173, 'p-WKH': 0.0087, 'p-WSH': 0.0233, 'c-ELW': 0.000219, 'p-AU': 0.00132}
+   AU post hoc, CYP736F/G free H2bs {'logL': -115594.1353, 'deltaL': 65.872, 'bp-RELL': 0.0019, 'p-KH': 0.0146, 'p-SH': 0.0239, 'p-WKH': 0.0089, 'p-WSH': 0.0302, 'c-ELW': 0.00186, 'p-AU': 0.00846}
+   AU post hoc, CYP736F/G free H3s {'logL': -115588.5921, 'deltaL': 60.329, 'bp-RELL': 0.0008, 'p-KH': 0.0065, 'p-SH': 0.0182, 'p-WKH': 0.0065, 'p-WSH': 0.0198, 'c-ELW': 0.000792, 'p-AU': 0.00372}
+== S2 model JTT+R8; row 1
+   basis {'750': 124, '736Q': 22} SH-aLRT 99.7 UFBoot 100.0
+   nested: supported splits with all 750 and only part of 736: [({'750': 124, '736Q': 22}, 99.7, 100.0)] | holding a non-Q 736: False
+   736Q: n=22 not a clade; smallest clade holding all ({'750': 124, '736Q': 22}, 99.7, 100.0)
+   750: n=124 clade SH-aLRT 58.0 UFBoot 96.0
+   Q+750: n=146 clade SH-aLRT 99.7 UFBoot 100.0
+   Q+736 all: n=136 not a clade; smallest clade holding all none
+   Q+736 gym: n=104 not a clade; smallest clade holding all none
+   736 gym+ang: n=114 not a clade; smallest clade holding all none
+   750+other736: n=238 not a clade; smallest clade holding all none
+   ingroup: n=260 not a clade; smallest clade holding all none
+   clades around 736Q, outwards:
+      {'750': 124, '736Q': 22} 99.7 100.0 supported {'CYP750A': 50, 'CYP750C': 42, 'CYP736Q': 22, 'CYP750F': 17, 'CYP750B': 6, 'CYP750J': 2, 'CYP750D': 1, 'CYP750G': 1}
+   AU pre-specified ML {'logL': -101001.3393, 'deltaL': 0.45991, 'bp-RELL': 0.486, 'p-KH': 0.492, 'p-SH': 0.702, 'p-WKH': 0.492, 'p-WSH': 0.698, 'c-ELW': 0.487, 'p-AU': 0.545}
+   AU pre-specified H1 {'logL': -101000.8794, 'deltaL': 0.0, 'bp-RELL': 0.497, 'p-KH': 0.508, 'p-SH': 1.0, 'p-WKH': 0.508, 'p-WSH': 0.807, 'c-ELW': 0.496, 'p-AU': 1.0}
+   AU pre-specified H2 {'logL': -101060.7371, 'deltaL': 59.858, 'bp-RELL': 0.0071, 'p-KH': 0.017, 'p-SH': 0.0389, 'p-WKH': 0.017, 'p-WSH': 0.0414, 'c-ELW': 0.0077, 'p-AU': 0.0173}
+   AU pre-specified H2b {'logL': -101047.8737, 'deltaL': 46.994, 'bp-RELL': 0.0087, 'p-KH': 0.0238, 'p-SH': 0.0654, 'p-WKH': 0.0238, 'p-WSH': 0.0645, 'c-ELW': 0.00793, 'p-AU': 0.0309}
+   AU pre-specified H3 {'logL': -101048.5433, 'deltaL': 47.664, 'bp-RELL': 0.001, 'p-KH': 0.0198, 'p-SH': 0.0591, 'p-WKH': 0.0198, 'p-WSH': 0.0722, 'c-ELW': 0.00226, 'p-AU': 0.0425}
+   AU post hoc, CYP736F/G free ML {'logL': -101001.2785, 'deltaL': 0.4626, 'bp-RELL': 0.473, 'p-KH': 0.492, 'p-SH': 0.753, 'p-WKH': 0.492, 'p-WSH': 0.751, 'c-ELW': 0.473, 'p-AU': 0.575}
+   AU post hoc, CYP736F/G free H1 {'logL': -101000.8159, 'deltaL': 0.0, 'bp-RELL': 0.487, 'p-KH': 0.508, 'p-SH': 1.0, 'p-WKH': 0.508, 'p-WSH': 0.79, 'c-ELW': 0.486, 'p-AU': 1.0}
+   AU post hoc, CYP736F/G free H2s {'logL': -101061.9627, 'deltaL': 61.147, 'bp-RELL': 0.0087, 'p-KH': 0.0317, 'p-SH': 0.0469, 'p-WKH': 0.0306, 'p-WSH': 0.0866, 'c-ELW': 0.00893, 'p-AU': 0.0331}
+   AU post hoc, CYP736F/G free H2bs {'logL': -101050.1561, 'deltaL': 49.34, 'bp-RELL': 0.0197, 'p-KH': 0.0551, 'p-SH': 0.0817, 'p-WKH': 0.0551, 'p-WSH': 0.159, 'c-ELW': 0.0201, 'p-AU': 0.0771}
+   AU post hoc, CYP736F/G free H3s {'logL': -101048.435, 'deltaL': 47.619, 'bp-RELL': 0.012, 'p-KH': 0.0367, 'p-SH': 0.0854, 'p-WKH': 0.0367, 'p-WSH': 0.107, 'c-ELW': 0.0125, 'p-AU': 0.0372}
+FINAL row 1 per scheme {'S1': (1, True, False), 'S2': (1, True, False)}

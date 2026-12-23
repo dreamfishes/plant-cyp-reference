@@ -1,0 +1,6 @@
+input	fold	method	ok	empty_ref	no_hit	no_second	below40	outside_tree	low_lwr	no_placement	tool_error	ties
+full	order_Salviniales.all	M1	182	0	0	0	0	0	0	0	0	4
+full	order_Salviniales.all	M2	182	0	0	0	0	0	0	0	0	3
+full	order_Salviniales.all	M2_40	154	0	0	0	28	0	0	0	0	3
+full	order_Salviniales.all	M3	182	0	0	0	0	0	0	0	0	0
+full	order_Salviniales.all	M4	153	0	0	0	0	17	12	0	0	0

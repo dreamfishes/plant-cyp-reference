@@ -1,0 +1,28 @@
+input	fold	method	mode	family	code	n	same	no_clan	scored	minimum	median	maximum
+full	group_hornwort	M1		CYP707	ok	2	2	0	2	237.0	247.5	258.0
+full	group_hornwort	M1		CYP75	ok	9	9	0	9	252.0	352.0	366.0
+full	group_hornwort	M1		CYP98	ok	1	1	0	1	283.0	283.0	283.0
+full	group_hornwort	M2		CYP7005	ok	1	1	0	1	318.0	318.0	318.0
+full	group_hornwort	M2		CYP7029	ok	1	1	0	1	338.0	338.0	338.0
+full	group_hornwort	M2		CYP7333	ok	3	3	0	3	304.0	398.0	423.0
+full	group_hornwort	M2		CYP823	ok	2	2	0	2	325.0	364.0	403.0
+full	group_hornwort	M2		CYP875	ok	1	1	0	1	403.0	403.0	403.0
+full	group_hornwort	M2		CYP967	ok	4	4	0	4	381.0	399.0	406.0
+full	group_hornwort	M2_40			below40	3	3	0	3	304.0	325.0	338.0
+full	group_hornwort	M2_40		CYP7005	ok	1	1	0	1	318.0	318.0	318.0
+full	group_hornwort	M2_40		CYP7333	ok	2	2	0	2	398.0	410.5	423.0
+full	group_hornwort	M2_40		CYP823	ok	1	1	0	1	403.0	403.0	403.0
+full	group_hornwort	M2_40		CYP875	ok	1	1	0	1	403.0	403.0	403.0
+full	group_hornwort	M2_40		CYP967	ok	4	4	0	4	381.0	399.0	406.0
+full	group_hornwort	M3		CYP7005	ok	1	1	0	1	394.2	394.2	394.2
+full	group_hornwort	M3		CYP7029	ok	1	1	0	1	399.5	399.5	399.5
+full	group_hornwort	M3		CYP761	ok	1	1	0	1	507.2	507.2	507.2
+full	group_hornwort	M3		CYP823	ok	1	1	0	1	514.7	514.7	514.7
+full	group_hornwort	M3		CYP828	ok	8	8	0	8	403.2	560.2	568.0
+full	group_hornwort	M4	tree	CYP7005	ok	1	1	0	1	1.0	1.0	1.0
+full	group_hornwort	M4	tree	CYP7013	ok	1	1	0	1	1.0	1.0	1.0
+full	group_hornwort	M4	tree	CYP7029	ok	1	1	0	1	1.0	1.0	1.0
+full	group_hornwort	M4	tree	CYP7035	ok	3	3	0	3	1.0	1.0	1.0
+full	group_hornwort	M4	tree	CYP785	ok	1	1	0	1	1.0	1.0	1.0
+full	group_hornwort	M4	tree	CYP971	ok	4	4	0	4	1.0	1.0	1.0
+full	group_hornwort	M4	tree	CYP995	ok	1	1	0	1	1.0	1.0	1.0

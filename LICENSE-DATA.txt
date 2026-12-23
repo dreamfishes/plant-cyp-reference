@@ -1,0 +1,11 @@
+Copyright (c) 2026 The authors
+
+The tables, figures, trees and documents made by the authors in reference/ and paper/ are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and adapt them for any purpose if you give credit to the authors and say whether you made changes.
+
+This licence does not cover material from others, which stays under the terms of its source: protein sequences
+(those in reference/ included), published P450 names, sequence identifiers and headers, sentences quoted from articles and web pages, and the Pfam
+profile paper/data/raw/PF00067.hmm. The sources are listed in paper/data/raw/MANIFEST.tsv and in Additional file 1.

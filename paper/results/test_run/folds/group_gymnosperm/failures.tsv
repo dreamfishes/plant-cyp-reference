@@ -1,0 +1,6 @@
+input	fold	method	ok	empty_ref	no_hit	no_second	below40	outside_tree	low_lwr	no_placement	tool_error	ties
+full	group_gymnosperm	M1	1323	0	0	0	0	0	0	0	0	34
+full	group_gymnosperm	M2	1323	0	0	0	0	0	0	0	0	81
+full	group_gymnosperm	M2_40	1243	0	0	0	80	0	0	0	0	81
+full	group_gymnosperm	M3	1323	0	0	0	0	0	0	0	0	1
+full	group_gymnosperm	M4	1127	0	0	0	0	53	143	0	0	2

@@ -1,0 +1,27 @@
+kept_species	order	hits	query_draws	accuracy
+Same subfamily kept	Ginkgoales	2230	2299	0.969987
+Same subfamily kept	Araucariales	326	333	0.978979
+Same subfamily kept	Cupressales	3744	3950	0.947848
+Same subfamily kept	Pinales	2741	2770	0.989531
+Same subfamily kept	Polypodiales	814	821	0.991474
+Same subfamily kept	Salviniales	972	978	0.993865
+Same subfamily kept	Lycopodiales	41	57	0.719298
+Same subfamily kept	Jungermanniales	940	959	0.980188
+Same subfamily kept	Porellales	252	263	0.958175
+Same subfamily kept	Ptilidiales	365	371	0.983827
+Same subfamily kept	Marchantiales	428	428	1
+Same subfamily kept	macro		11	0.955743
+Same subfamily kept	micro	12853	13229	0.971578
+Only other subfamilies kept	Ginkgoales	1510	3221	0.468799
+Only other subfamilies kept	Araucariales	198	587	0.337308
+Only other subfamilies kept	Cupressales	2670	6670	0.4003
+Only other subfamilies kept	Pinales	1696	4990	0.33988
+Only other subfamilies kept	Polypodiales	1070	1859	0.575578
+Only other subfamilies kept	Salviniales	1051	1662	0.632371
+Only other subfamilies kept	Lycopodiales	161	463	0.347732
+Only other subfamilies kept	Jungermanniales	1322	1901	0.695423
+Only other subfamilies kept	Porellales	370	637	0.580848
+Only other subfamilies kept	Ptilidiales	143	289	0.49481
+Only other subfamilies kept	Marchantiales	493	932	0.52897
+Only other subfamilies kept	macro		11	0.491093
+Only other subfamilies kept	micro	10684	23211	0.460299

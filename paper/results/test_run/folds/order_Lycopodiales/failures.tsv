@@ -1,0 +1,6 @@
+input	fold	method	ok	empty_ref	no_hit	no_second	below40	outside_tree	low_lwr	no_placement	tool_error	ties
+full	order_Lycopodiales	M1	52	0	0	0	0	0	0	0	0	0
+full	order_Lycopodiales	M2	52	0	0	0	0	0	0	0	0	3
+full	order_Lycopodiales	M2_40	32	0	0	0	20	0	0	0	0	3
+full	order_Lycopodiales	M3	52	0	0	0	0	0	0	0	0	0
+full	order_Lycopodiales	M4	46	0	0	0	0	0	6	0	0	0

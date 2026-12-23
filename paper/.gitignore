@@ -1,0 +1,13 @@
+# Made by the scripts. The rebuilt files hold sequences whose terms of reuse differ by source; do not publish them.
+__pycache__/
+work/
+data/derived/
+data/ref/
+data/raw/*
+!data/raw/MANIFEST.tsv
+!data/raw/PF00067.hmm
+sequences.fa
+Cclementina_*
+cgd.html
+figures/png/
+figures/*.pdf

@@ -1,0 +1,13 @@
+id	name	source	species	other_id	other_name	other_source	identity	aligned	level
+H9_1226	CYP720B49	Hansen_gymnosperm	Ginkgo biloba	UTS77789.1	CYP720B46	Forman	99.8	482	number
+UTS77791.1	CYP725A48	Forman	Ginkgo biloba	H9_1309	CYP725A49	Hansen_gymnosperm	97.8	506	number
+UTS77792.1	CYP725A49	Forman	Ginkgo biloba	H9_1308	CYP725A48	Hansen_gymnosperm	100.0	456	number
+H5_1354	CYP822B2	Hansen_liverwort	Marchantia polymorpha	Mp4g18220.1	CYP822B3	Marchantia genome survey	98.6	434	number
+H5_1497	CYP825A1	Hansen_liverwort	Marchantia polymorpha	Mp5g01150.1	CYP826B1	Marchantia genome survey	97.0	400	family
+H5_1860	CYP829F3	Hansen_liverwort	Marchantia polymorpha	Mp7g08050.1	CYP829F5	Marchantia genome survey	97.4	497	number
+H5_420	CYP97A35	Hansen_liverwort	Marchantia polymorpha	Mp4g11500.1	CYP97A1	Marchantia genome survey	99.6	513	number
+H5_557	CYP701D1	Hansen_liverwort	Marchantia polymorpha	Mp3g18320.1	CYP701B1	Marchantia genome survey	97.2	469	subfamily
+H5_636	CYP704K1	Hansen_liverwort	Marchantia polymorpha	Mp6g06780.1	CYP704G1	Marchantia genome survey	99.2	504	subfamily
+H5_889	CYP710A16	Hansen_liverwort	Marchantia polymorpha	Mp1g00490.1	CYP710A1	Marchantia genome survey	99.8	485	number
+H5_982	CYP716AA1	Hansen_liverwort	Marchantia polymorpha	Mp1g01000.1	CYP716A1	Marchantia genome survey	97.8	450	subfamily
+Smo_CYP77C2	CYP77C2	Nelson_Smo	Selaginella moellendorffii	H7_5	CYP77C1v1	Hansen_lycophyte	98.5	477	number

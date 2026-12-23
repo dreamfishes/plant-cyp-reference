@@ -1,0 +1,6 @@
+input	fold	method	ok	empty_ref	no_hit	no_second	below40	outside_tree	low_lwr	no_placement	tool_error	ties
+full	order_Cupressales	M1	548	0	0	0	0	0	0	0	0	13
+full	order_Cupressales	M2	548	0	0	0	0	0	0	0	0	41
+full	order_Cupressales	M2_40	548	0	0	0	0	0	0	0	0	41
+full	order_Cupressales	M3	548	0	0	0	0	0	0	0	0	0
+full	order_Cupressales	M4	519	0	0	0	0	20	9	0	0	2

@@ -1,0 +1,6 @@
+input	fold	method	ok	empty_ref	no_hit	no_second	below40	outside_tree	low_lwr	no_placement	tool_error	ties
+full	order_Polypodiales	M1	181	0	0	0	0	0	0	0	0	10
+full	order_Polypodiales	M2	181	0	0	0	0	0	0	0	0	4
+full	order_Polypodiales	M2_40	166	0	0	0	15	0	0	0	0	4
+full	order_Polypodiales	M3	181	0	0	0	0	0	0	0	0	0
+full	order_Polypodiales	M4	154	0	0	0	0	18	9	0	0	0

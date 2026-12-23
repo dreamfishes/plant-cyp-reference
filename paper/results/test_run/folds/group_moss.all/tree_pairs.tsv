@@ -1,0 +1,137 @@
+fold	input	query	truth	known	m2_family	m2_right	m4_family	m4_code	m4_right
+group_moss.all	full	H4_1002	CYP762	0	CYP707	0	CYP871	ok	0
+group_moss.all	full	H4_1018	CYP766	0	CYP866	0	CYP778	ok	0
+group_moss.all	full	H4_1019	CYP766	0	CYP735	0	CYP778	ok	0
+group_moss.all	full	H4_1020	CYP766	0	CYP866	0	CYP814	ok	0
+group_moss.all	full	H4_1022	CYP766	0	CYP866	0		low_lwr	0
+group_moss.all	full	H4_1023	CYP766	0	CYP866	0	CYP778	ok	0
+group_moss.all	full	H4_1024	CYP766	0	CYP814	0		low_lwr	0
+group_moss.all	full	H4_1025	CYP893	1	CYP987	0	CYP893	ok	1
+group_moss.all	full	H4_1028	CYP961	0	CYP735	0	CYP778	ok	0
+group_moss.all	full	H4_1031	CYP961	0	CYP735	0	CYP814	ok	0
+group_moss.all	full	H4_1035	CYP961	0	CYP866	0	CYP778	ok	0
+group_moss.all	full	H4_1037	CYP961	0	CYP866	0	CYP778	ok	0
+group_moss.all	full	H4_1038	CYP962	0	CYP707	0	CYP707	ok	0
+group_moss.all	full	H4_1039	CYP962	0	CYP707	0	CYP880	ok	0
+group_moss.all	full	H4_1045	CYP964	0	CYP707	0	CYP707	ok	0
+group_moss.all	full	H4_1049	CYP965	0	CYP912	0		low_lwr	0
+group_moss.all	full	H4_1050	CYP965	0	CYP7333	0	CYP7008	ok	0
+group_moss.all	full	H4_1051	CYP966	0	CYP90	0	CYP929	ok	0
+group_moss.all	full	H4_1059	CYP966	0	CYP90	0	CYP929	ok	0
+group_moss.all	full	H4_1061	CYP967	0	CYP828	0	CYP7333	ok	0
+group_moss.all	full	H4_1062	CYP967	0	CYP7333	0	CYP912	ok	0
+group_moss.all	full	H4_1063	CYP968	0	CYP866	0	CYP778	ok	0
+group_moss.all	full	H4_1064	CYP968	0	CYP735	0		low_lwr	0
+group_moss.all	full	H4_1065	CYP968	0	CYP735	0	CYP814	ok	0
+group_moss.all	full	H4_1066	CYP968	0	CYP866	0		low_lwr	0
+group_moss.all	full	H4_1067	CYP969	0	CYP707	0	CYP707	ok	0
+group_moss.all	full	H4_1068	CYP970	0	CYP782	0		low_lwr	0
+group_moss.all	full	H4_1069	CYP970	0	CYP823	0	CYP921	ok	0
+group_moss.all	full	H4_1070	CYP971	0	CYP92	0	CYP7008	ok	0
+group_moss.all	full	H4_1071	CYP972	0	CYP733	0		low_lwr	0
+group_moss.all	full	H4_1073	CYP972	0	CYP733	0		low_lwr	0
+group_moss.all	full	H4_113	CYP73	1	CYP73	1	CYP73	ok	1
+group_moss.all	full	H4_114	CYP73	1	CYP73	1	CYP73	ok	1
+group_moss.all	full	H4_115	CYP73	1	CYP73	1	CYP73	ok	1
+group_moss.all	full	H4_116	CYP73	1	CYP73	1	CYP73	ok	1
+group_moss.all	full	H4_117	CYP73	1	CYP73	1	CYP73	ok	1
+group_moss.all	full	H4_120	CYP73	1	CYP73	1	CYP73	ok	1
+group_moss.all	full	H4_121	CYP73	1	CYP73	1	CYP73	ok	1
+group_moss.all	full	H4_122	CYP73	1	CYP73	1	CYP73	ok	1
+group_moss.all	full	H4_123	CYP73	1	CYP73	1	CYP73	ok	1
+group_moss.all	full	H4_124	CYP73	1	CYP73	1	CYP73	ok	1
+group_moss.all	full	H4_125	CYP73	1	CYP73	1	CYP73	ok	1
+group_moss.all	full	H4_126	CYP73	1	CYP73	1	CYP73	ok	1
+group_moss.all	full	H4_127	CYP73	1	CYP73	1	CYP73	ok	1
+group_moss.all	full	H4_320	CYP78	1	CYP78	1	CYP78	ok	1
+group_moss.all	full	H4_323	CYP78	1	CYP78	1	CYP78	ok	1
+group_moss.all	full	H4_324	CYP78	1	CYP78	1	CYP78	ok	1
+group_moss.all	full	H4_325	CYP78	1	CYP78	1	CYP78	ok	1
+group_moss.all	full	H4_366	CYP78	1	CYP78	1	CYP78	ok	1
+group_moss.all	full	H4_367	CYP78	1	CYP78	1	CYP78	ok	1
+group_moss.all	full	H4_368	CYP78	1	CYP78	1	CYP78	ok	1
+group_moss.all	full	H4_369	CYP78	1	CYP78	1	CYP78	ok	1
+group_moss.all	full	H4_423	CYP86	1	CYP86	1	CYP86	ok	1
+group_moss.all	full	H4_424	CYP86	1	CYP86	1		low_lwr	0
+group_moss.all	full	H4_434	CYP86	1	CYP86	1	CYP86	ok	1
+group_moss.all	full	H4_439	CYP86	1	CYP86	1	CYP86	ok	1
+group_moss.all	full	H4_440	CYP86	1	CYP86	1	CYP86	ok	1
+group_moss.all	full	H4_441	CYP86	1	CYP86	1		low_lwr	0
+group_moss.all	full	H4_442	CYP86	1	CYP86	1		low_lwr	0
+group_moss.all	full	H4_445	CYP86	1	CYP86	1		low_lwr	0
+group_moss.all	full	H4_446	CYP86	1	CYP86	1	CYP86	ok	1
+group_moss.all	full	H4_447	CYP86	1	CYP86	1		low_lwr	0
+group_moss.all	full	H4_448	CYP86	1	CYP86	1	CYP86	ok	1
+group_moss.all	full	H4_449	CYP86	1	CYP86	1	CYP86	ok	1
+group_moss.all	full	H4_451	CYP86	1	CYP86	1		low_lwr	0
+group_moss.all	full	H4_467	CYP94	1	CYP94	1	CYP94	ok	1
+group_moss.all	full	H4_468	CYP94	1	CYP94	1		low_lwr	0
+group_moss.all	full	H4_470	CYP94	1	CYP94	1		low_lwr	0
+group_moss.all	full	H4_653	CYP703	1	CYP703	1	CYP703	ok	1
+group_moss.all	full	H4_654	CYP703	1	CYP703	1	CYP703	ok	1
+group_moss.all	full	H4_706	CYP703	1	CYP703	1	CYP79	ok	0
+group_moss.all	full	H4_710	CYP703	1	CYP703	1	CYP79	ok	0
+group_moss.all	full	H4_711	CYP703	1	CYP703	1	CYP703	ok	1
+group_moss.all	full	H4_713	CYP703	1	CYP703	1	CYP79	ok	0
+group_moss.all	full	H4_715	CYP703	1	CYP703	1	CYP79	ok	0
+group_moss.all	full	H4_718	CYP703	1	CYP703	1	CYP79	ok	0
+group_moss.all	full	H4_72	CYP73	1	CYP73	1	CYP73	ok	1
+group_moss.all	full	H4_733	CYP704	1	CYP704	1	CYP704	ok	1
+group_moss.all	full	H4_739	CYP704	1	CYP704	1	CYP704	ok	1
+group_moss.all	full	H4_740	CYP704	1	CYP704	1	CYP704	ok	1
+group_moss.all	full	H4_742	CYP704	1	CYP704	1	CYP704	ok	1
+group_moss.all	full	H4_744	CYP704	1	CYP704	1		low_lwr	0
+group_moss.all	full	H4_745	CYP704	1	CYP704	1		low_lwr	0
+group_moss.all	full	H4_746	CYP704	1	CYP704	1	CYP704	ok	1
+group_moss.all	full	H4_747	CYP704	1	CYP704	1	CYP704	ok	1
+group_moss.all	full	H4_810	CYP716	1	CYP716	1		low_lwr	0
+group_moss.all	full	H4_811	CYP716	1	CYP716	1		low_lwr	0
+group_moss.all	full	H4_812	CYP716	1	CYP716	1		low_lwr	0
+group_moss.all	full	H4_814	CYP716	1	CYP716	1		low_lwr	0
+group_moss.all	full	H4_815	CYP716	1	CYP716	1		low_lwr	0
+group_moss.all	full	H4_817	CYP716	1	CYP716	1		low_lwr	0
+group_moss.all	full	H4_819	CYP716	1	CYP716	1		low_lwr	0
+group_moss.all	full	H4_821	CYP716	1	CYP716	1	CYP716	ok	1
+group_moss.all	full	H4_887	CYP751	0	CYP727	0		low_lwr	0
+group_moss.all	full	H4_893	CYP753	0	CYP987	0	CYP893	ok	0
+group_moss.all	full	H4_894	CYP753	0	CYP987	0	CYP893	ok	0
+group_moss.all	full	H4_897	CYP753	0	CYP893	0	CYP893	ok	0
+group_moss.all	full	H4_908	CYP754	0	CYP959	0	CYP7035	ok	0
+group_moss.all	full	H4_910	CYP755	0	CYP736	0	CYP7035	ok	0
+group_moss.all	full	H4_911	CYP755	0	CYP736	0	CYP7035	ok	0
+group_moss.all	full	H4_917	CYP756	0	CYP782	0	CYP7035	ok	0
+group_moss.all	full	H4_928	CYP758	0	CYP7333	0	CYP7035	ok	0
+group_moss.all	full	H4_938	CYP758	0	CYP828	0	CYP828	ok	0
+group_moss.all	full	H4_939	CYP758	0	CYP736	0	CYP7035	ok	0
+group_moss.all	full	H4_946	CYP758	0	CYP7333	0	CYP7035	ok	0
+group_moss.all	full	H4_947	CYP758	0	CYP875	0	CYP828	ok	0
+group_moss.all	full	H4_948	CYP758	0	CYP7333	0	CYP7035	ok	0
+group_moss.all	full	H4_949	CYP758	0	CYP875	0	CYP828	ok	0
+group_moss.all	full	H4_950	CYP758	0	CYP875	0	CYP7035	ok	0
+group_moss.all	full	H4_951	CYP758	0	CYP875	0	CYP912	ok	0
+group_moss.all	full	H4_952	CYP758	0	CYP828	0	CYP7015	ok	0
+group_moss.all	full	H4_953	CYP758	0	CYP75	0	CYP7035	ok	0
+group_moss.all	full	H4_954	CYP758	0	CYP875	0	CYP7035	ok	0
+group_moss.all	full	H4_963	CYP760	0	CYP959	0	CYP959	ok	0
+group_moss.all	full	H4_964	CYP760	0	CYP959	0	CYP959	ok	0
+group_moss.all	full	H4_965	CYP760	0	CYP959	0	CYP959	ok	0
+group_moss.all	full	H4_980	CYP761	0	CYP981	0	CYP7334	ok	0
+group_moss.all	full	H4_981	CYP761	0	CYP7333	0	CYP828	ok	0
+group_moss.all	full	H4_982	CYP761	0	CYP7333	0	CYP7333	ok	0
+group_moss.all	full	H4_983	CYP761	0	CYP75	0	CYP978	ok	0
+group_moss.all	full	H4_984	CYP761	0	CYP981	0	CYP829	ok	0
+group_moss.all	full	H4_985	CYP761	0	CYP736	0	CYP978	ok	0
+group_moss.all	full	H4_986	CYP761	0	CYP736	0	CYP7008	ok	0
+group_moss.all	full	H4_987	CYP761	0	CYP981	0	CYP7004	ok	0
+group_moss.all	full	H4_988	CYP761	0	CYP7333	0	CYP7035	ok	0
+group_moss.all	full	H4_989	CYP761	0	CYP7333	0	CYP7332	ok	0
+group_moss.all	full	H4_990	CYP761	0	CYP7333	0	CYP7031	ok	0
+group_moss.all	full	H4_991	CYP761	0	CYP7333	0	CYP7332	ok	0
+group_moss.all	full	H4_992	CYP761	0	CYP92	0	CYP912	ok	0
+group_moss.all	full	H4_993	CYP761	0	CYP867	0	CYP794	ok	0
+group_moss.all	full	H4_994	CYP761	0	CYP92	0	CYP875	ok	0
+group_moss.all	full	H4_995	CYP761	0	CYP7333	0	CYP7333	ok	0
+group_moss.all	full	H4_996	CYP761	0	CYP7333	0	CYP828	ok	0
+group_moss.all	full	H4_997	CYP761	0	CYP736	0	CYP7008	ok	0
+group_moss.all	full	H4_998	CYP761	0	CYP7333	0	CYP7004	ok	0
+group_moss.all	full	H4_999	CYP761	0	CYP736	0	CYP7035	ok	0

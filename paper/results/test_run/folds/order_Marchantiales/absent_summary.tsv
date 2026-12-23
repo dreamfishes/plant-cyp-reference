@@ -1,0 +1,34 @@
+input	fold	method	mode	family	code	n	same	no_clan	scored	minimum	median	maximum
+full	order_Marchantiales	M1		CYP707	ok	7	7	0	7	219.0	244.0	288.0
+full	order_Marchantiales	M1		CYP716	ok	3	3	0	3	195.0	223.0	240.0
+full	order_Marchantiales	M1		CYP734	ok	1	0	0	1	88.6	88.6	88.6
+full	order_Marchantiales	M1		CYP75	ok	1	1	0	1	293.0	293.0	293.0
+full	order_Marchantiales	M1		CYP77	ok	2	2	0	2	228.0	259.5	291.0
+full	order_Marchantiales	M1		CYP89	ok	1	1	0	1	207.0	207.0	207.0
+full	order_Marchantiales	M1		CYP90	ok	1	1	0	1	275.0	275.0	275.0
+full	order_Marchantiales	M2		CYP707	ok	5	5	0	5	238.0	259.0	302.0
+full	order_Marchantiales	M2		CYP716	ok	3	3	0	3	342.0	367.0	378.0
+full	order_Marchantiales	M2		CYP727	ok	1	1	0	1	505.0	505.0	505.0
+full	order_Marchantiales	M2		CYP876	ok	1	1	0	1	287.0	287.0	287.0
+full	order_Marchantiales	M2		CYP895	ok	2	2	0	2	291.0	307.0	323.0
+full	order_Marchantiales	M2		CYP90	ok	1	1	0	1	317.0	317.0	317.0
+full	order_Marchantiales	M2		CYP947	ok	1	1	0	1	357.0	357.0	357.0
+full	order_Marchantiales	M2		CYP971	ok	1	1	0	1	327.0	327.0	327.0
+full	order_Marchantiales	M2		CYP983	ok	1	1	0	1	273.0	273.0	273.0
+full	order_Marchantiales	M2_40			below40	13	13	0	13	238.0	291.0	357.0
+full	order_Marchantiales	M2_40		CYP716	ok	2	2	0	2	367.0	372.5	378.0
+full	order_Marchantiales	M2_40		CYP727	ok	1	1	0	1	505.0	505.0	505.0
+full	order_Marchantiales	M3		CYP707	ok	6	6	0	6	351.8	384.35	423.6
+full	order_Marchantiales	M3		CYP716	ok	3	3	0	3	447.9	467.6	472.7
+full	order_Marchantiales	M3		CYP727	ok	1	1	0	1	622.3	622.3	622.3
+full	order_Marchantiales	M3		CYP77	ok	3	3	0	3	358.2	395.6	456.8
+full	order_Marchantiales	M3		CYP825	ok	1	1	0	1	432.0	432.0	432.0
+full	order_Marchantiales	M3		CYP90	ok	1	1	0	1	435.3	435.3	435.3
+full	order_Marchantiales	M3		CYP947	ok	1	1	0	1	459.2	459.2	459.2
+full	order_Marchantiales	M4	tree		low_lwr	3	3	0	3	0.0	0.0	0.0
+full	order_Marchantiales	M4	tree	CYP7026	ok	3	3	0	3	1.0	1.0	1.0
+full	order_Marchantiales	M4	tree	CYP707	ok	1	1	0	1	0.9859807166	0.9859807166	0.9859807166
+full	order_Marchantiales	M4	tree	CYP716	ok	3	3	0	3	1.0	1.0	1.0
+full	order_Marchantiales	M4	tree	CYP871	ok	1	1	0	1	0.9999999998	0.9999999998	0.9999999998
+full	order_Marchantiales	M4	tree	CYP876	ok	4	4	0	4	0.9994613836	1.0	1.0
+full	order_Marchantiales	M4	tree	CYP947	ok	1	1	0	1	1.0	1.0	1.0

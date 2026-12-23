@@ -1,0 +1,1271 @@
+fold	input	query	truth	known	m2_family	m2_right	m4_family	m4_code	m4_right
+group_gymnosperm	full	ATG29894.1	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	ATG29895.1	CYP76	1	CYP76	1		low_lwr	0
+group_gymnosperm	full	ATG29896.1	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	ATG29897.1	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	ATG29898.1	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	ATG29899.1	CYP728	1	CYP728	1	CYP728	ok	1
+group_gymnosperm	full	ATG29900.1	CYP728	1	CYP728	1	CYP728	ok	1
+group_gymnosperm	full	ATG29901.1	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	ATG29902.1	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	ATG29903.1	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	ATG29905.1	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	ATG29906.1	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	ATG29907.1	CYP866	1	CYP990	0	CYP721	ok	0
+group_gymnosperm	full	ATG29908.1	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	ATG29909.1	CYP750	0	CYP736	0		low_lwr	0
+group_gymnosperm	full	ATG29910.1	CYP750	0	CYP736	0		low_lwr	0
+group_gymnosperm	full	ATG29911.1	CYP728	1	CYP728	1	CYP728	ok	1
+group_gymnosperm	full	ATG29912.1	CYP77	1	CYP77	1		low_lwr	0
+group_gymnosperm	full	ATG29913.1	CYP77	1	CYP77	1		low_lwr	0
+group_gymnosperm	full	ATG29914.1	CYP703	1	CYP703	1	CYP703	ok	1
+group_gymnosperm	full	ATG29915.1	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	ATG29916.1	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	ATG29917.1	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	ATG29918.1	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	ATG29919.1	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	ATG29920.1	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	ATG29921.1	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	ATG29922.1	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	ATG29924.1	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	ATG29925.1	CYP728	1	CYP728	1	CYP728	ok	1
+group_gymnosperm	full	ATG29926.1	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	ATG29928.1	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	ATG29929.1	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	ATG29930.1	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	ATG29931.1	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	ATG29932.1	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	ATG29933.1	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	ATG29934.1	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	ATG29935.1	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	ATG29936.1	CYP782	1	CYP782	1	CYP782	ok	1
+group_gymnosperm	full	ATG29937.1	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	ATG29938.1	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	ATG29939.1	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	ATG29940.1	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	ATG29941.1	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	ATG29942.1	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	ATG29943.1	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	ATG29944.1	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	ATG29946.1	CYP77	1	CYP77	1		low_lwr	0
+group_gymnosperm	full	ATG29947.1	CYP90	1	CYP90	1	CYP90	ok	1
+group_gymnosperm	full	ATG29949.1	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	ATG29951.1	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	ATG29952.1	CYP728	1	CYP728	1	CYP728	ok	1
+group_gymnosperm	full	ATG29953.1	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	ATG29954.1	CYP866	1	CYP734	0	CYP749	ok	0
+group_gymnosperm	full	ATG29955.1	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	ATG29956.1	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	ATG29957.1	CYP867	0	CYP81	0		low_lwr	0
+group_gymnosperm	full	ATG29958.1	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	ATG29959.1	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	ATG29960.1	CYP729	1	CYP729	1	CYP729	ok	1
+group_gymnosperm	full	ATG29961.1	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	ATG29962.1	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	ATG29963.1	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	ATG29964.1	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	ATG29965.1	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	ATG29967.1	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	ATG29968.1	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	ATG29969.1	CYP73	1	CYP73	1	CYP73	ok	1
+group_gymnosperm	full	ATG29970.1	CYP73	1	CYP73	1	CYP73	ok	1
+group_gymnosperm	full	ATG29973.1	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	ATG29974.1	CYP76	1	CYP76	1		low_lwr	0
+group_gymnosperm	full	ATG29975.1	CYP77	1	CYP77	1		low_lwr	0
+group_gymnosperm	full	ATG29976.1	CYP77	1	CYP77	1		low_lwr	0
+group_gymnosperm	full	ATG29977.1	CYP86	1	CYP86	1	CYP96	ok	0
+group_gymnosperm	full	ATG29978.1	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	ATG29979.1	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	ATG29980.1	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	ATG29981.1	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	ATG29982.1	CYP701	1	CYP701	1	CYP701	ok	1
+group_gymnosperm	full	ATG29983.1	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	ATG29984.1	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	ATG29985.1	CYP718	1	CYP718	1	CYP718	ok	1
+group_gymnosperm	full	ATG29986.1	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	ATG29987.1	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	ATG29988.1	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	ATG29989.1	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	ATG29990.1	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	ATG29991.1	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	ATG29992.1	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	ATG29993.1	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	ATG29994.1	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	ATG29995.1	CYP750	0	CYP7333	0	CYP84	ok	0
+group_gymnosperm	full	ATG29996.1	CYP750	0	CYP736	0		low_lwr	0
+group_gymnosperm	full	ATG29997.1	CYP750	0	CYP736	0		low_lwr	0
+group_gymnosperm	full	ATG29998.1	CYP864	1	CYP734	0	CYP864	ok	1
+group_gymnosperm	full	ATG29999.1	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	ATG30000.1	CYP866	1	CYP990	0	CYP721	ok	0
+group_gymnosperm	full	ATG30001.1	CYP866	1	CYP72	0	CYP749	ok	0
+group_gymnosperm	full	ATG30002.1	CYP866	1	CYP990	0	CYP749	ok	0
+group_gymnosperm	full	ATG30003.1	CYP867	0	CYP81	0		low_lwr	0
+group_gymnosperm	full	ATG30004.1	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	ATG30005.1	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_10	CYP73	1	CYP73	1	CYP73	ok	1
+group_gymnosperm	full	H9_100	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_1000	CYP715	1	CYP735	0	CYP715	ok	1
+group_gymnosperm	full	H9_1003	CYP715	1	CYP715	1		low_lwr	0
+group_gymnosperm	full	H9_1004	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_1009	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_1013	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_1014	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_1015	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_1017	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_1019	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_102	CYP75	1	CYP7333	0	CYP910	ok	0
+group_gymnosperm	full	H9_1021	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_1022	CYP715	1	CYP715	1		low_lwr	0
+group_gymnosperm	full	H9_1023	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_1030	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_1031	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_1033	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_1035	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_1036	CYP715	1	CYP714	0	CYP714	ok	0
+group_gymnosperm	full	H9_1039	CYP715	1	CYP714	0	CYP714	ok	0
+group_gymnosperm	full	H9_1041	CYP715	1	CYP714	0	CYP715	ok	1
+group_gymnosperm	full	H9_1042	CYP715	1	CYP714	0	CYP714	ok	0
+group_gymnosperm	full	H9_1048	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_1050	CYP715	1	CYP715	1		low_lwr	0
+group_gymnosperm	full	H9_1052	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_107	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1077	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_1078	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_1079	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_1082	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_1084	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_1086	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_109	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1091	CYP715	1	CYP714	0	CYP714	ok	0
+group_gymnosperm	full	H9_1092	CYP715	1	CYP714	0	CYP714	ok	0
+group_gymnosperm	full	H9_1093	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1097	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1098	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_11	CYP73	1	CYP73	1	CYP73	ok	1
+group_gymnosperm	full	H9_110	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1101	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1104	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1107	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1111	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1112	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1113	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1114	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1117	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1118	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1119	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_112	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1120	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1124	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1125	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1127	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1128	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1129	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_113	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1130	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1131	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1132	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1133	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1134	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1135	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1136	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1137	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1138	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_114	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1140	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1144	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1147	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1149	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1150	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1151	CYP716	1	CYP716	1	CYP716	ok	1
+group_gymnosperm	full	H9_1157	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1158	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1159	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1160	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1161	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1162	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1163	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1165	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1166	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1168	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_117	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1172	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1173	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1174	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1177	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_118	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1180	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1181	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1182	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1183	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1184	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1185	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1188	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1190	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1193	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1194	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1195	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1196	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1197	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1198	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1199	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_12	CYP73	1	CYP73	1	CYP73	ok	1
+group_gymnosperm	full	H9_120	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1201	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1208	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1209	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_121	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1210	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1211	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1212	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1214	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1215	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1216	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1217	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1218	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1219	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_122	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1221	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1222	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1223	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1224	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1225	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1226	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1228	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1229	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_123	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1236	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_124	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1240	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1245	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1246	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	H9_1250	CYP722	1	CYP722	1	CYP722	ok	1
+group_gymnosperm	full	H9_1253	CYP722	1	CYP722	1	CYP722	ok	1
+group_gymnosperm	full	H9_1255	CYP722	1	CYP722	1	CYP722	ok	1
+group_gymnosperm	full	H9_1256	CYP724	1	CYP724	1	CYP724	ok	1
+group_gymnosperm	full	H9_1257	CYP724	1	CYP724	1	CYP724	ok	1
+group_gymnosperm	full	H9_1258	CYP724	1	CYP724	1	CYP724	ok	1
+group_gymnosperm	full	H9_126	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1260	CYP724	1	CYP724	1	CYP724	ok	1
+group_gymnosperm	full	H9_1261	CYP724	1	CYP724	1	CYP724	ok	1
+group_gymnosperm	full	H9_1263	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_1264	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_1266	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_1267	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_1269	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_127	CYP76	1	CYP76	1		low_lwr	0
+group_gymnosperm	full	H9_1271	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_1272	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_1273	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_1274	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_1275	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_1276	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_1277	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_1278	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_128	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_129	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1294	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_1295	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_1296	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_1297	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_1298	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_1299	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_13	CYP73	1	CYP73	1	CYP73	ok	1
+group_gymnosperm	full	H9_130	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1300	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_1301	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_1306	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_131	CYP76	1	CYP76	1		low_lwr	0
+group_gymnosperm	full	H9_1314	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_1316	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_1319	CYP727	1	CYP727	1	CYP727	ok	1
+group_gymnosperm	full	H9_132	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1320	CYP727	1	CYP727	1	CYP727	ok	1
+group_gymnosperm	full	H9_1321	CYP727	1	CYP727	1	CYP727	ok	1
+group_gymnosperm	full	H9_1322	CYP727	1	CYP727	1	CYP727	ok	1
+group_gymnosperm	full	H9_1323	CYP728	1	CYP728	1	CYP728	ok	1
+group_gymnosperm	full	H9_1327	CYP728	1	CYP728	1	CYP728	ok	1
+group_gymnosperm	full	H9_133	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1331	CYP728	1	CYP728	1	CYP728	ok	1
+group_gymnosperm	full	H9_1336	CYP728	1	CYP728	1	CYP728	ok	1
+group_gymnosperm	full	H9_1337	CYP728	1	CYP728	1	CYP728	ok	1
+group_gymnosperm	full	H9_1338	CYP728	1	CYP728	1	CYP728	ok	1
+group_gymnosperm	full	H9_1339	CYP728	1	CYP728	1	CYP728	ok	1
+group_gymnosperm	full	H9_134	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1340	CYP728	1	CYP728	1	CYP728	ok	1
+group_gymnosperm	full	H9_1343	CYP728	1	CYP728	1	CYP728	ok	1
+group_gymnosperm	full	H9_1344	CYP728	1	CYP728	1	CYP728	ok	1
+group_gymnosperm	full	H9_135	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1355	CYP728	1	CYP728	1	CYP728	ok	1
+group_gymnosperm	full	H9_1357	CYP728	1	CYP728	1	CYP728	ok	1
+group_gymnosperm	full	H9_136	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1361	CYP728	1	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_1364	CYP728	1	CYP728	1	CYP728	ok	1
+group_gymnosperm	full	H9_1365	CYP728	1	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	H9_137	CYP76	1	CYP76	1		low_lwr	0
+group_gymnosperm	full	H9_1370	CYP729	1	CYP729	1	CYP729	ok	1
+group_gymnosperm	full	H9_1371	CYP729	1	CYP729	1	CYP729	ok	1
+group_gymnosperm	full	H9_1372	CYP729	1	CYP729	1	CYP729	ok	1
+group_gymnosperm	full	H9_1373	CYP729	1	CYP729	1	CYP729	ok	1
+group_gymnosperm	full	H9_1374	CYP729	1	CYP729	1	CYP729	ok	1
+group_gymnosperm	full	H9_1375	CYP729	1	CYP729	1	CYP729	ok	1
+group_gymnosperm	full	H9_1376	CYP729	1	CYP729	1	CYP729	ok	1
+group_gymnosperm	full	H9_1377	CYP729	1	CYP729	1	CYP729	ok	1
+group_gymnosperm	full	H9_1378	CYP729	1	CYP729	1	CYP729	ok	1
+group_gymnosperm	full	H9_138	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1380	CYP729	1	CYP729	1	CYP729	ok	1
+group_gymnosperm	full	H9_1381	CYP729	1	CYP729	1	CYP729	ok	1
+group_gymnosperm	full	H9_1382	CYP729	1	CYP729	1	CYP729	ok	1
+group_gymnosperm	full	H9_139	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1396	CYP729	1	CYP729	1	CYP729	ok	1
+group_gymnosperm	full	H9_1397	CYP729	1	CYP729	1	CYP729	ok	1
+group_gymnosperm	full	H9_1398	CYP729	1	CYP729	1	CYP729	ok	1
+group_gymnosperm	full	H9_1399	CYP729	1	CYP729	1	CYP729	ok	1
+group_gymnosperm	full	H9_14	CYP73	1	CYP73	1	CYP73	ok	1
+group_gymnosperm	full	H9_1403	CYP729	1	CYP729	1	CYP729	ok	1
+group_gymnosperm	full	H9_1408	CYP734	1	CYP734	1	CYP734	ok	1
+group_gymnosperm	full	H9_1409	CYP734	1	CYP734	1	CYP734	ok	1
+group_gymnosperm	full	H9_1410	CYP734	1	CYP734	1	CYP734	ok	1
+group_gymnosperm	full	H9_1413	CYP735	1	CYP735	1	CYP735	ok	1
+group_gymnosperm	full	H9_1414	CYP735	1	CYP735	1	CYP735	ok	1
+group_gymnosperm	full	H9_1415	CYP735	1	CYP735	1	CYP735	ok	1
+group_gymnosperm	full	H9_1416	CYP735	1	CYP735	1	CYP735	ok	1
+group_gymnosperm	full	H9_1418	CYP735	1	CYP735	1	CYP735	ok	1
+group_gymnosperm	full	H9_1419	CYP735	1	CYP735	1	CYP735	ok	1
+group_gymnosperm	full	H9_142	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1421	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_1422	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_1423	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_1424	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_1426	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_1428	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_143	CYP76	1	CYP76	1		low_lwr	0
+group_gymnosperm	full	H9_1430	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_1431	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_1432	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_1435	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_1436	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_1437	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_1438	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_1439	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_144	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1440	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_1441	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_1442	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_1445	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_1446	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_1447	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_145	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_146	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1468	CYP735	1	CYP735	1	CYP735	ok	1
+group_gymnosperm	full	H9_147	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1470	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_1471	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_1472	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_1473	CYP735	1	CYP735	1		low_lwr	0
+group_gymnosperm	full	H9_148	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_149	CYP76	1	CYP76	1		low_lwr	0
+group_gymnosperm	full	H9_1492	CYP735	1	CYP735	1	CYP778	ok	0
+group_gymnosperm	full	H9_1494	CYP735	1	CYP735	1	CYP778	ok	0
+group_gymnosperm	full	H9_1496	CYP736	1	CYP736	1	CYP84	ok	0
+group_gymnosperm	full	H9_1499	CYP736	1	CYP736	1	CYP84	ok	0
+group_gymnosperm	full	H9_15	CYP73	1	CYP73	1	CYP73	ok	1
+group_gymnosperm	full	H9_150	CYP76	1	CYP76	1		low_lwr	0
+group_gymnosperm	full	H9_1500	CYP736	1	CYP736	1	CYP84	ok	0
+group_gymnosperm	full	H9_1501	CYP736	1	CYP736	1	CYP84	ok	0
+group_gymnosperm	full	H9_1502	CYP736	1	CYP736	1	CYP84	ok	0
+group_gymnosperm	full	H9_1503	CYP736	1	CYP736	1	CYP84	ok	0
+group_gymnosperm	full	H9_1504	CYP736	1	CYP736	1	CYP84	ok	0
+group_gymnosperm	full	H9_1505	CYP736	1	CYP736	1	CYP84	ok	0
+group_gymnosperm	full	H9_1508	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1509	CYP736	1	CYP736	1		low_lwr	0
+group_gymnosperm	full	H9_1510	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1511	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1512	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1513	CYP736	1	CYP736	1		low_lwr	0
+group_gymnosperm	full	H9_1514	CYP736	1	CYP736	1	CYP84	ok	0
+group_gymnosperm	full	H9_1515	CYP736	1	CYP7333	0		low_lwr	0
+group_gymnosperm	full	H9_1516	CYP736	1	CYP736	1		low_lwr	0
+group_gymnosperm	full	H9_1517	CYP736	1	CYP736	1		low_lwr	0
+group_gymnosperm	full	H9_1518	CYP736	1	CYP736	1	CYP84	ok	0
+group_gymnosperm	full	H9_152	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1520	CYP736	1	CYP736	1	CYP84	ok	0
+group_gymnosperm	full	H9_1522	CYP736	1	CYP736	1	CYP84	ok	0
+group_gymnosperm	full	H9_1525	CYP736	1	CYP736	1	CYP84	ok	0
+group_gymnosperm	full	H9_1526	CYP736	1	CYP93	0	CYP736	ok	1
+group_gymnosperm	full	H9_1527	CYP736	1	CYP736	1		low_lwr	0
+group_gymnosperm	full	H9_1528	CYP736	1	CYP736	1		low_lwr	0
+group_gymnosperm	full	H9_1529	CYP736	1	CYP736	1		low_lwr	0
+group_gymnosperm	full	H9_1530	CYP736	1	CYP736	1		low_lwr	0
+group_gymnosperm	full	H9_1531	CYP736	1	CYP736	1		low_lwr	0
+group_gymnosperm	full	H9_1534	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1535	CYP736	1	CYP736	1	CYP84	ok	0
+group_gymnosperm	full	H9_1536	CYP736	1	CYP736	1	CYP84	ok	0
+group_gymnosperm	full	H9_1537	CYP736	1	CYP736	1	CYP84	ok	0
+group_gymnosperm	full	H9_1539	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_154	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1540	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1541	CYP736	1	CYP736	1		low_lwr	0
+group_gymnosperm	full	H9_1542	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1543	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1544	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1545	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1546	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1548	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_155	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1552	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1553	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1554	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1556	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1557	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1558	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1559	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1560	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1562	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1563	CYP736	1	CYP736	1		low_lwr	0
+group_gymnosperm	full	H9_1564	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1565	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1566	CYP736	1	CYP736	1		low_lwr	0
+group_gymnosperm	full	H9_1569	CYP736	1	CYP736	1		low_lwr	0
+group_gymnosperm	full	H9_1572	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1573	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1575	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_158	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1586	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_159	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1590	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1592	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1595	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1597	CYP736	1	CYP981	0	CYP736	ok	1
+group_gymnosperm	full	H9_1598	CYP736	1	CYP981	0		low_lwr	0
+group_gymnosperm	full	H9_160	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_162	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1623	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1625	CYP736	1	CYP7333	0	CYP736	ok	1
+group_gymnosperm	full	H9_1626	CYP736	1	CYP7333	0	CYP736	ok	1
+group_gymnosperm	full	H9_163	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1634	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1635	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1636	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1637	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1639	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_164	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1647	CYP736	1	CYP71	0	CYP7015	ok	0
+group_gymnosperm	full	H9_1648	CYP736	1	CYP736	1	CYP78	ok	0
+group_gymnosperm	full	H9_1649	CYP736	1	CYP7333	0	CYP910	ok	0
+group_gymnosperm	full	H9_165	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1657	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_166	CYP76	1	CYP76	1		low_lwr	0
+group_gymnosperm	full	H9_167	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1671	CYP736	1	CYP7333	0	CYP736	ok	1
+group_gymnosperm	full	H9_1672	CYP736	1	CYP736	1		low_lwr	0
+group_gymnosperm	full	H9_1673	CYP736	1	CYP7333	0	CYP736	ok	1
+group_gymnosperm	full	H9_1674	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1675	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1676	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1678	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1679	CYP736	1	CYP736	1		low_lwr	0
+group_gymnosperm	full	H9_1680	CYP736	1	CYP7333	0	CYP736	ok	1
+group_gymnosperm	full	H9_1681	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1682	CYP736	1	CYP7333	0	CYP736	ok	1
+group_gymnosperm	full	H9_1685	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1686	CYP736	1	CYP7333	0	CYP736	ok	1
+group_gymnosperm	full	H9_1687	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1688	CYP736	1	CYP7333	0		low_lwr	0
+group_gymnosperm	full	H9_1689	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_169	CYP76	1	CYP76	1		low_lwr	0
+group_gymnosperm	full	H9_1690	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1693	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1697	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1700	CYP736	1	CYP736	1	CYP736	ok	1
+group_gymnosperm	full	H9_1701	CYP736	1	CYP7333	0	CYP736	ok	1
+group_gymnosperm	full	H9_1702	CYP736	1	CYP736	1		low_lwr	0
+group_gymnosperm	full	H9_1703	CYP750	0	CYP736	0	CYP910	ok	0
+group_gymnosperm	full	H9_1704	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1705	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1706	CYP750	0	CYP81	0	CYP736	ok	0
+group_gymnosperm	full	H9_1708	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1709	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1710	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1713	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1714	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1715	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1716	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1721	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1722	CYP750	0	CYP93	0		low_lwr	0
+group_gymnosperm	full	H9_1724	CYP750	0	CYP981	0	CYP736	ok	0
+group_gymnosperm	full	H9_1725	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1731	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1732	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1734	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1736	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1737	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1738	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1739	CYP750	0	CYP736	0		low_lwr	0
+group_gymnosperm	full	H9_174	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1740	CYP750	0	CYP736	0	CYP7008	ok	0
+group_gymnosperm	full	H9_1741	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1742	CYP750	0	CYP981	0	CYP736	ok	0
+group_gymnosperm	full	H9_1743	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1744	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1745	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1746	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1747	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1748	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_175	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1750	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1751	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1752	CYP750	0	CYP736	0	CYP910	ok	0
+group_gymnosperm	full	H9_1753	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1754	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1755	CYP750	0	CYP7333	0	CYP910	ok	0
+group_gymnosperm	full	H9_1757	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1759	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_176	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1760	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1761	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1762	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1763	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1764	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1765	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1767	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1768	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1769	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_177	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1771	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1772	CYP750	0	CYP736	0	CYP910	ok	0
+group_gymnosperm	full	H9_1778	CYP750	0	CYP981	0	CYP736	ok	0
+group_gymnosperm	full	H9_178	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1780	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1781	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1782	CYP750	0	CYP981	0	CYP736	ok	0
+group_gymnosperm	full	H9_1783	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1784	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1786	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1788	CYP750	0	CYP71	0	CYP736	ok	0
+group_gymnosperm	full	H9_1789	CYP750	0	CYP736	0		low_lwr	0
+group_gymnosperm	full	H9_179	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1790	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1794	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1796	CYP750	0	CYP736	0		low_lwr	0
+group_gymnosperm	full	H9_1799	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_18	CYP73	1	CYP73	1	CYP73	ok	1
+group_gymnosperm	full	H9_180	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1800	CYP750	0	CYP7333	0	CYP84	ok	0
+group_gymnosperm	full	H9_1816	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1818	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1819	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1821	CYP750	0	CYP736	0	CYP84	ok	0
+group_gymnosperm	full	H9_1822	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1823	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1824	CYP750	0	CYP736	0	CYP910	ok	0
+group_gymnosperm	full	H9_1825	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1828	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1829	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1830	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1831	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1832	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1833	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1834	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1835	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_184	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1844	CYP750	0	CYP736	0	CYP7015	ok	0
+group_gymnosperm	full	H9_1846	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1847	CYP750	0	CYP92	0	CYP910	ok	0
+group_gymnosperm	full	H9_1848	CYP750	0	CYP981	0	CYP736	ok	0
+group_gymnosperm	full	H9_1849	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_185	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1851	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1855	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1856	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1857	CYP750	0	CYP7333	0	CYP910	ok	0
+group_gymnosperm	full	H9_1858	CYP750	0	CYP7333	0	CYP910	ok	0
+group_gymnosperm	full	H9_1859	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1860	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1861	CYP750	0	CYP981	0	CYP736	ok	0
+group_gymnosperm	full	H9_1862	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1863	CYP750	0	CYP981	0	CYP910	ok	0
+group_gymnosperm	full	H9_1864	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1865	CYP750	0	CYP7333	0	CYP736	ok	0
+group_gymnosperm	full	H9_1866	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_188	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1880	CYP750	0	CYP736	0	CYP755	ok	0
+group_gymnosperm	full	H9_1882	CYP750	0	CYP736	0	CYP736	ok	0
+group_gymnosperm	full	H9_1884	CYP750	0	CYP7333	0	CYP84	ok	0
+group_gymnosperm	full	H9_1887	CYP750	0	CYP828	0	CYP84	ok	0
+group_gymnosperm	full	H9_1892	CYP750	0	CYP71	0	CYP7015	ok	0
+group_gymnosperm	full	H9_1899	CYP750	0	CYP736	0	CYP755	ok	0
+group_gymnosperm	full	H9_19	CYP73	1	CYP73	1	CYP73	ok	1
+group_gymnosperm	full	H9_190	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1900	CYP750	0	CYP736	0		low_lwr	0
+group_gymnosperm	full	H9_1904	CYP750	0	CYP736	0		low_lwr	0
+group_gymnosperm	full	H9_1910	CYP765	1	CYP765	1	CYP765	ok	1
+group_gymnosperm	full	H9_1917	CYP765	1	CYP765	1	CYP765	ok	1
+group_gymnosperm	full	H9_1918	CYP765	1	CYP765	1	CYP765	ok	1
+group_gymnosperm	full	H9_1919	CYP765	1	CYP765	1	CYP765	ok	1
+group_gymnosperm	full	H9_1926	CYP782	1	CYP782	1	CYP782	ok	1
+group_gymnosperm	full	H9_1930	CYP782	1	CYP782	1	CYP782	ok	1
+group_gymnosperm	full	H9_1935	CYP782	1	CYP782	1	CYP782	ok	1
+group_gymnosperm	full	H9_1936	CYP782	1	CYP782	1	CYP782	ok	1
+group_gymnosperm	full	H9_1937	CYP782	1	CYP782	1	CYP782	ok	1
+group_gymnosperm	full	H9_1943	CYP782	1	CYP782	1	CYP782	ok	1
+group_gymnosperm	full	H9_1944	CYP782	1	CYP782	1	CYP782	ok	1
+group_gymnosperm	full	H9_1946	CYP782	1	CYP782	1	CYP782	ok	1
+group_gymnosperm	full	H9_1947	CYP782	1	CYP782	1	CYP782	ok	1
+group_gymnosperm	full	H9_1964	CYP782	1	CYP782	1	CYP782	ok	1
+group_gymnosperm	full	H9_1977	CYP782	1	CYP782	1	CYP782	ok	1
+group_gymnosperm	full	H9_1978	CYP782	1	CYP782	1	CYP782	ok	1
+group_gymnosperm	full	H9_1979	CYP782	1	CYP782	1	CYP782	ok	1
+group_gymnosperm	full	H9_1985	CYP798	0	CYP949	0	CYP7028	ok	0
+group_gymnosperm	full	H9_1987	CYP798	0	CYP949	0	CYP7028	ok	0
+group_gymnosperm	full	H9_1988	CYP798	0	CYP949	0	CYP7028	ok	0
+group_gymnosperm	full	H9_199	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_1993	CYP798	0	CYP949	0	CYP7028	ok	0
+group_gymnosperm	full	H9_1996	CYP798	0	CYP949	0		low_lwr	0
+group_gymnosperm	full	H9_1997	CYP798	0	CYP949	0	CYP7016	ok	0
+group_gymnosperm	full	H9_1998	CYP798	0	CYP949	0	CYP949	ok	0
+group_gymnosperm	full	H9_1999	CYP798	0	CYP949	0		low_lwr	0
+group_gymnosperm	full	H9_20	CYP73	1	CYP73	1	CYP73	ok	1
+group_gymnosperm	full	H9_200	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2000	CYP805	0	CYP893	0	CYP719	ok	0
+group_gymnosperm	full	H9_2001	CYP805	0	CYP893	0	CYP719	ok	0
+group_gymnosperm	full	H9_2002	CYP805	0	CYP719	0	CYP719	ok	0
+group_gymnosperm	full	H9_2003	CYP805	0	CYP719	0	CYP719	ok	0
+group_gymnosperm	full	H9_2004	CYP805	0	CYP719	0	CYP719	ok	0
+group_gymnosperm	full	H9_2005	CYP805	0	CYP893	0	CYP719	ok	0
+group_gymnosperm	full	H9_2006	CYP837	0	CYP782	0	CYP782	ok	0
+group_gymnosperm	full	H9_2008	CYP864	1	CYP734	0	CYP864	ok	1
+group_gymnosperm	full	H9_2009	CYP864	1	CYP734	0	CYP864	ok	1
+group_gymnosperm	full	H9_201	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2010	CYP864	1	CYP721	0	CYP864	ok	1
+group_gymnosperm	full	H9_2011	CYP864	1	CYP734	0	CYP864	ok	1
+group_gymnosperm	full	H9_2012	CYP864	1	CYP734	0	CYP864	ok	1
+group_gymnosperm	full	H9_2014	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	H9_2015	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	H9_2016	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	H9_2017	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	H9_2018	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	H9_2019	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	H9_202	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2020	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	H9_2021	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	H9_2022	CYP866	1	CYP72	0	CYP721	ok	0
+group_gymnosperm	full	H9_2023	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	H9_2025	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	H9_2027	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	H9_2028	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	H9_2029	CYP866	1	CYP990	0	CYP721	ok	0
+group_gymnosperm	full	H9_203	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2031	CYP866	1	CYP721	0	CYP749	ok	0
+group_gymnosperm	full	H9_2036	CYP866	1	CYP734	0	CYP721	ok	0
+group_gymnosperm	full	H9_2037	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	H9_2038	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	H9_2039	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	H9_204	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2040	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	H9_2041	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	H9_2042	CYP866	1	CYP721	0		low_lwr	0
+group_gymnosperm	full	H9_2043	CYP866	1	CYP721	0	CYP749	ok	0
+group_gymnosperm	full	H9_2044	CYP866	1	CYP721	0	CYP749	ok	0
+group_gymnosperm	full	H9_2045	CYP866	1	CYP721	0	CYP749	ok	0
+group_gymnosperm	full	H9_2046	CYP866	1	CYP721	0	CYP749	ok	0
+group_gymnosperm	full	H9_2047	CYP866	1	CYP721	0	CYP749	ok	0
+group_gymnosperm	full	H9_2048	CYP866	1	CYP734	0	CYP864	ok	0
+group_gymnosperm	full	H9_2049	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	H9_205	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2051	CYP866	1	CYP734	0	CYP721	ok	0
+group_gymnosperm	full	H9_2052	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	H9_2057	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	H9_2058	CYP866	1	CYP721	0	CYP721	ok	0
+group_gymnosperm	full	H9_206	CYP76	1	CYP76	1		low_lwr	0
+group_gymnosperm	full	H9_2067	CYP866	1	CYP749	0	CYP749	ok	0
+group_gymnosperm	full	H9_2068	CYP866	1	CYP72	0	CYP749	ok	0
+group_gymnosperm	full	H9_207	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2076	CYP866	1	CYP990	0	CYP749	ok	0
+group_gymnosperm	full	H9_2077	CYP866	1	CYP990	0	CYP749	ok	0
+group_gymnosperm	full	H9_2079	CYP866	1	CYP72	0	CYP749	ok	0
+group_gymnosperm	full	H9_208	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2080	CYP866	1	CYP721	0	CYP749	ok	0
+group_gymnosperm	full	H9_2081	CYP866	1	CYP990	0	CYP749	ok	0
+group_gymnosperm	full	H9_2082	CYP866	1	CYP990	0	CYP749	ok	0
+group_gymnosperm	full	H9_2083	CYP866	1	CYP990	0	CYP749	ok	0
+group_gymnosperm	full	H9_2084	CYP866	1	CYP72	0	CYP749	ok	0
+group_gymnosperm	full	H9_2085	CYP866	1	CYP72	0	CYP749	ok	0
+group_gymnosperm	full	H9_2089	CYP866	1	CYP7019	0	CYP749	ok	0
+group_gymnosperm	full	H9_209	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2090	CYP866	1	CYP72	0	CYP749	ok	0
+group_gymnosperm	full	H9_2091	CYP866	1	CYP72	0	CYP749	ok	0
+group_gymnosperm	full	H9_2093	CYP866	1	CYP7019	0	CYP749	ok	0
+group_gymnosperm	full	H9_2096	CYP866	1	CYP72	0	CYP749	ok	0
+group_gymnosperm	full	H9_2097	CYP866	1	CYP72	0	CYP749	ok	0
+group_gymnosperm	full	H9_2098	CYP866	1	CYP72	0		low_lwr	0
+group_gymnosperm	full	H9_2099	CYP866	1	CYP72	0		low_lwr	0
+group_gymnosperm	full	H9_21	CYP73	1	CYP73	1	CYP73	ok	1
+group_gymnosperm	full	H9_2100	CYP866	1	CYP72	0		low_lwr	0
+group_gymnosperm	full	H9_2101	CYP866	1	CYP72	0		low_lwr	0
+group_gymnosperm	full	H9_2102	CYP866	1	CYP72	0	CYP749	ok	0
+group_gymnosperm	full	H9_2103	CYP866	1	CYP72	0	CYP749	ok	0
+group_gymnosperm	full	H9_2104	CYP866	1	CYP7019	0	CYP749	ok	0
+group_gymnosperm	full	H9_2111	CYP866	1	CYP734	0	CYP734	ok	0
+group_gymnosperm	full	H9_2112	CYP866	1	CYP734	0	CYP734	ok	0
+group_gymnosperm	full	H9_2113	CYP866	1	CYP734	0	CYP734	ok	0
+group_gymnosperm	full	H9_2114	CYP866	1	CYP734	0		low_lwr	0
+group_gymnosperm	full	H9_2117	CYP867	0	CYP81	0		low_lwr	0
+group_gymnosperm	full	H9_2119	CYP867	0	CYP81	0		low_lwr	0
+group_gymnosperm	full	H9_212	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2120	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	H9_2121	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	H9_2122	CYP867	0	CYP81	0		low_lwr	0
+group_gymnosperm	full	H9_2123	CYP867	0	CYP81	0		low_lwr	0
+group_gymnosperm	full	H9_2124	CYP867	0	CYP81	0		low_lwr	0
+group_gymnosperm	full	H9_2125	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	H9_2126	CYP867	0	CYP81	0		low_lwr	0
+group_gymnosperm	full	H9_2129	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	H9_213	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2132	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	H9_2133	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	H9_214	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2140	CYP867	0	CYP81	0		low_lwr	0
+group_gymnosperm	full	H9_2145	CYP867	0	CYP82	0	CYP82	ok	0
+group_gymnosperm	full	H9_2146	CYP867	0	CYP82	0	CYP82	ok	0
+group_gymnosperm	full	H9_215	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_216	CYP76	1	CYP76	1		low_lwr	0
+group_gymnosperm	full	H9_2160	CYP867	0	CYP81	0	CYP81	ok	0
+group_gymnosperm	full	H9_2161	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	H9_2166	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	H9_217	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_218	CYP76	1	CYP76	1		low_lwr	0
+group_gymnosperm	full	H9_2183	CYP867	0	CYP81	0		low_lwr	0
+group_gymnosperm	full	H9_2184	CYP867	0	CYP82	0	CYP81	ok	0
+group_gymnosperm	full	H9_2186	CYP867	0	CYP81	0		low_lwr	0
+group_gymnosperm	full	H9_2187	CYP867	0	CYP81	0	CYP81	ok	0
+group_gymnosperm	full	H9_2188	CYP867	0	CYP81	0		low_lwr	0
+group_gymnosperm	full	H9_2189	CYP867	0	CYP81	0		low_lwr	0
+group_gymnosperm	full	H9_219	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2190	CYP867	0	CYP82	0	CYP82	ok	0
+group_gymnosperm	full	H9_2191	CYP867	0	CYP81	0	CYP81	ok	0
+group_gymnosperm	full	H9_2193	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	H9_2194	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	H9_2195	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	H9_2197	CYP867	0	CYP81	0	CYP81	ok	0
+group_gymnosperm	full	H9_2198	CYP867	0	CYP81	0	CYP81	ok	0
+group_gymnosperm	full	H9_2199	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	H9_22	CYP73	1	CYP73	1	CYP73	ok	1
+group_gymnosperm	full	H9_2200	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	H9_2201	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	H9_2203	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	H9_2206	CYP867	0	CYP81	0		low_lwr	0
+group_gymnosperm	full	H9_221	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2218	CYP867	0	CYP81	0		low_lwr	0
+group_gymnosperm	full	H9_2219	CYP867	0	CYP81	0	CYP81	ok	0
+group_gymnosperm	full	H9_222	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2223	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	H9_2226	CYP867	0	CYP81	0		low_lwr	0
+group_gymnosperm	full	H9_2227	CYP867	0	CYP81	0		low_lwr	0
+group_gymnosperm	full	H9_2228	CYP867	0	CYP81	0		low_lwr	0
+group_gymnosperm	full	H9_2229	CYP867	0	CYP81	0		low_lwr	0
+group_gymnosperm	full	H9_223	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2230	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	H9_2231	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	H9_2232	CYP867	0	CYP81	0		low_lwr	0
+group_gymnosperm	full	H9_2233	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	H9_2235	CYP867	0	CYP81	0		low_lwr	0
+group_gymnosperm	full	H9_2237	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	H9_2238	CYP867	0	CYP81	0	CYP82	ok	0
+group_gymnosperm	full	H9_224	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_225	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_226	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_227	CYP76	1	CYP76	1		low_lwr	0
+group_gymnosperm	full	H9_229	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2290	CYP867	0	CYP7333	0		low_lwr	0
+group_gymnosperm	full	H9_2291	CYP867	0	CYP7333	0		low_lwr	0
+group_gymnosperm	full	H9_2292	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2294	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2298	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2299	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_23	CYP73	1	CYP73	1	CYP73	ok	1
+group_gymnosperm	full	H9_230	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2306	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2307	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_231	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2310	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2313	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2316	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2318	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2319	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_232	CYP76	1	CYP76	1		low_lwr	0
+group_gymnosperm	full	H9_2320	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2324	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2327	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2328	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2329	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_233	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2330	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2337	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_234	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2342	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2345	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2346	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2349	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_235	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2351	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2353	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2354	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2355	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2356	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2357	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2358	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_236	CYP76	1	CYP76	1		low_lwr	0
+group_gymnosperm	full	H9_2360	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2361	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2363	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2365	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2366	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2367	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2368	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2369	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2371	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2376	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2382	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2384	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2387	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2388	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2391	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2392	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2393	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2395	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2396	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2398	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2399	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_24	CYP73	1	CYP73	1	CYP73	ok	1
+group_gymnosperm	full	H9_2400	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2401	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2402	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2403	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_241	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2422	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2423	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2424	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2425	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2426	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2427	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2428	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_244	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_245	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2452	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2454	CYP947	1	CYP947	1	CYP947	ok	1
+group_gymnosperm	full	H9_2455	CYP948	0	CYP85	0	CYP85	ok	0
+group_gymnosperm	full	H9_246	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_2464	CYP948	0	CYP85	0	CYP85	ok	0
+group_gymnosperm	full	H9_2465	CYP948	0	CYP85	0	CYP85	ok	0
+group_gymnosperm	full	H9_2466	CYP948	0	CYP949	0	CYP85	ok	0
+group_gymnosperm	full	H9_2467	CYP948	0	CYP85	0	CYP85	ok	0
+group_gymnosperm	full	H9_2469	CYP948	0	CYP85	0	CYP85	ok	0
+group_gymnosperm	full	H9_2475	CYP948	0	CYP85	0	CYP85	ok	0
+group_gymnosperm	full	H9_2479	CYP948	0	CYP949	0	CYP85	ok	0
+group_gymnosperm	full	H9_248	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_25	CYP73	1	CYP73	1	CYP73	ok	1
+group_gymnosperm	full	H9_2501	CYP950	0	CYP733	0	CYP972	ok	0
+group_gymnosperm	full	H9_2504	CYP951	0	CYP86	0	CYP96	ok	0
+group_gymnosperm	full	H9_2505	CYP951	0	CYP86	0		low_lwr	0
+group_gymnosperm	full	H9_2506	CYP951	0	CYP86	0	CYP96	ok	0
+group_gymnosperm	full	H9_2508	CYP951	0	CYP86	0	CYP96	ok	0
+group_gymnosperm	full	H9_2509	CYP951	0	CYP86	0	CYP96	ok	0
+group_gymnosperm	full	H9_2513	CYP951	0	CYP86	0	CYP96	ok	0
+group_gymnosperm	full	H9_2514	CYP951	0	CYP86	0	CYP96	ok	0
+group_gymnosperm	full	H9_2515	CYP951	0	CYP86	0	CYP86	ok	0
+group_gymnosperm	full	H9_2518	CYP951	0	CYP86	0	CYP86	ok	0
+group_gymnosperm	full	H9_2519	CYP952	0	CYP736	0		low_lwr	0
+group_gymnosperm	full	H9_2520	CYP953	0	CYP77	0	CYP7040	ok	0
+group_gymnosperm	full	H9_2527	CYP957	0	CYP86	0		low_lwr	0
+group_gymnosperm	full	H9_2531	CYP959	1	CYP959	1	CYP959	ok	1
+group_gymnosperm	full	H9_2532	CYP959	1	CYP959	1	CYP959	ok	1
+group_gymnosperm	full	H9_2533	CYP959	1	CYP959	1	CYP959	ok	1
+group_gymnosperm	full	H9_2537	CYP7005	1	CYP7005	1	CYP7005	ok	1
+group_gymnosperm	full	H9_2539	CYP7005	1	CYP7005	1	CYP7005	ok	1
+group_gymnosperm	full	H9_2540	CYP7005	1	CYP7005	1	CYP7005	ok	1
+group_gymnosperm	full	H9_2546	CYP7334	0	CYP7333	0		low_lwr	0
+group_gymnosperm	full	H9_2548	CYP7334	0	CYP7333	0		low_lwr	0
+group_gymnosperm	full	H9_256	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_257	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_26	CYP73	1	CYP73	1	CYP73	ok	1
+group_gymnosperm	full	H9_260	CYP76	1	CYP76	1		low_lwr	0
+group_gymnosperm	full	H9_274	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_275	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_276	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_28	CYP73	1	CYP73	1	CYP73	ok	1
+group_gymnosperm	full	H9_280	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_283	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_284	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_289	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_290	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_291	CYP76	1	CYP76	1		low_lwr	0
+group_gymnosperm	full	H9_296	CYP76	1	CYP76	1	CYP76	ok	1
+group_gymnosperm	full	H9_30	CYP73	1	CYP73	1	CYP73	ok	1
+group_gymnosperm	full	H9_302	CYP77	1	CYP77	1	CYP77	ok	1
+group_gymnosperm	full	H9_303	CYP77	1	CYP77	1	CYP77	ok	1
+group_gymnosperm	full	H9_305	CYP77	1	CYP77	1	CYP77	ok	1
+group_gymnosperm	full	H9_306	CYP77	1	CYP77	1	CYP77	ok	1
+group_gymnosperm	full	H9_307	CYP77	1	CYP77	1	CYP77	ok	1
+group_gymnosperm	full	H9_308	CYP77	1	CYP77	1		low_lwr	0
+group_gymnosperm	full	H9_31	CYP73	1	CYP73	1	CYP73	ok	1
+group_gymnosperm	full	H9_311	CYP77	1	CYP77	1		low_lwr	0
+group_gymnosperm	full	H9_312	CYP77	1	CYP77	1		low_lwr	0
+group_gymnosperm	full	H9_313	CYP77	1	CYP89	0		low_lwr	0
+group_gymnosperm	full	H9_314	CYP77	1	CYP77	1		low_lwr	0
+group_gymnosperm	full	H9_316	CYP77	1	CYP89	0		low_lwr	0
+group_gymnosperm	full	H9_319	CYP77	1	CYP77	1		low_lwr	0
+group_gymnosperm	full	H9_320	CYP77	1	CYP77	1		low_lwr	0
+group_gymnosperm	full	H9_321	CYP77	1	CYP89	0		low_lwr	0
+group_gymnosperm	full	H9_322	CYP77	1	CYP89	0		low_lwr	0
+group_gymnosperm	full	H9_323	CYP77	1	CYP77	1		low_lwr	0
+group_gymnosperm	full	H9_324	CYP77	1	CYP77	1		low_lwr	0
+group_gymnosperm	full	H9_325	CYP77	1	CYP77	1		low_lwr	0
+group_gymnosperm	full	H9_326	CYP77	1	CYP77	1		low_lwr	0
+group_gymnosperm	full	H9_327	CYP77	1	CYP89	0		low_lwr	0
+group_gymnosperm	full	H9_329	CYP77	1	CYP89	0		low_lwr	0
+group_gymnosperm	full	H9_341	CYP77	1	CYP77	1		low_lwr	0
+group_gymnosperm	full	H9_348	CYP77	1	CYP77	1		low_lwr	0
+group_gymnosperm	full	H9_349	CYP77	1	CYP89	0		low_lwr	0
+group_gymnosperm	full	H9_350	CYP77	1	CYP89	0		low_lwr	0
+group_gymnosperm	full	H9_351	CYP77	1	CYP89	0	CYP77	ok	1
+group_gymnosperm	full	H9_371	CYP77	1	CYP89	0		low_lwr	0
+group_gymnosperm	full	H9_373	CYP77	1	CYP89	0		low_lwr	0
+group_gymnosperm	full	H9_375	CYP77	1	CYP77	1		low_lwr	0
+group_gymnosperm	full	H9_380	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_381	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_382	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_383	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_384	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_385	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_386	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_387	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_388	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_389	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_390	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_391	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_392	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_398	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_400	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_401	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_402	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_403	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_406	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_407	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_408	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_410	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_413	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_414	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_416	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_417	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_418	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_419	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_421	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_423	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_424	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_425	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_426	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_427	CYP78	1	CYP78	1	CYP78	ok	1
+group_gymnosperm	full	H9_438	CYP79	1	CYP79	1	CYP79	ok	1
+group_gymnosperm	full	H9_439	CYP79	1	CYP79	1	CYP79	ok	1
+group_gymnosperm	full	H9_440	CYP79	1	CYP79	1	CYP79	ok	1
+group_gymnosperm	full	H9_441	CYP79	1	CYP79	1	CYP79	ok	1
+group_gymnosperm	full	H9_442	CYP79	1	CYP79	1	CYP79	ok	1
+group_gymnosperm	full	H9_444	CYP79	1	CYP79	1	CYP79	ok	1
+group_gymnosperm	full	H9_445	CYP79	1	CYP79	1	CYP79	ok	1
+group_gymnosperm	full	H9_446	CYP85	1	CYP85	1	CYP85	ok	1
+group_gymnosperm	full	H9_447	CYP85	1	CYP85	1	CYP85	ok	1
+group_gymnosperm	full	H9_448	CYP85	1	CYP85	1	CYP85	ok	1
+group_gymnosperm	full	H9_449	CYP85	1	CYP85	1	CYP85	ok	1
+group_gymnosperm	full	H9_450	CYP85	1	CYP85	1	CYP85	ok	1
+group_gymnosperm	full	H9_451	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_452	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_453	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_457	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_458	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_459	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_461	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_462	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_463	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_464	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_465	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_466	CYP86	1	CYP86	1	CYP96	ok	0
+group_gymnosperm	full	H9_467	CYP86	1	CYP86	1	CYP96	ok	0
+group_gymnosperm	full	H9_468	CYP86	1	CYP86	1	CYP96	ok	0
+group_gymnosperm	full	H9_469	CYP86	1	CYP86	1	CYP96	ok	0
+group_gymnosperm	full	H9_470	CYP86	1	CYP86	1	CYP96	ok	0
+group_gymnosperm	full	H9_472	CYP86	1	CYP86	1	CYP96	ok	0
+group_gymnosperm	full	H9_473	CYP86	1	CYP86	1	CYP96	ok	0
+group_gymnosperm	full	H9_476	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_477	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_478	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_479	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_480	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_481	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_483	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_484	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_485	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_489	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_492	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_493	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_495	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_496	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_499	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_500	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_503	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_504	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_505	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_506	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_519	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_520	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_521	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_522	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_523	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_527	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_528	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_531	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_532	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_533	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_535	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_541	CYP86	1	CYP86	1	CYP96	ok	0
+group_gymnosperm	full	H9_542	CYP86	1	CYP86	1		low_lwr	0
+group_gymnosperm	full	H9_545	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_546	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_547	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_548	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_549	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_550	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_551	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_552	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_556	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_557	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_563	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_564	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_565	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_568	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_569	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_570	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_577	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_578	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_588	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_589	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_591	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_605	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_607	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_608	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_609	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_610	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_611	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_612	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_621	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_626	CYP86	1	CYP86	1	CYP96	ok	0
+group_gymnosperm	full	H9_629	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_633	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_648	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_650	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_651	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_656	CYP86	1	CYP86	1	CYP96	ok	0
+group_gymnosperm	full	H9_657	CYP86	1	CYP86	1		low_lwr	0
+group_gymnosperm	full	H9_670	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_671	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_673	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_674	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_675	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_676	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_681	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_682	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_684	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_687	CYP86	1	CYP86	1	CYP96	ok	0
+group_gymnosperm	full	H9_688	CYP86	1	CYP86	1	CYP96	ok	0
+group_gymnosperm	full	H9_690	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_691	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_692	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_694	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_695	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_697	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_698	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_699	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_70	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_704	CYP86	1	CYP86	1	CYP86	ok	1
+group_gymnosperm	full	H9_705	CYP87	1	CYP87	1	CYP87	ok	1
+group_gymnosperm	full	H9_706	CYP87	1	CYP87	1	CYP87	ok	1
+group_gymnosperm	full	H9_707	CYP87	1	CYP87	1	CYP87	ok	1
+group_gymnosperm	full	H9_708	CYP87	1	CYP87	1		low_lwr	0
+group_gymnosperm	full	H9_71	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_710	CYP88	1	CYP88	1	CYP88	ok	1
+group_gymnosperm	full	H9_717	CYP88	1	CYP88	1	CYP88	ok	1
+group_gymnosperm	full	H9_718	CYP88	1	CYP88	1	CYP88	ok	1
+group_gymnosperm	full	H9_719	CYP90	1	CYP90	1	CYP90	ok	1
+group_gymnosperm	full	H9_72	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_720	CYP90	1	CYP90	1	CYP90	ok	1
+group_gymnosperm	full	H9_724	CYP90	1	CYP90	1	CYP90	ok	1
+group_gymnosperm	full	H9_725	CYP90	1	CYP90	1	CYP90	ok	1
+group_gymnosperm	full	H9_726	CYP90	1	CYP90	1	CYP90	ok	1
+group_gymnosperm	full	H9_727	CYP90	1	CYP90	1	CYP90	ok	1
+group_gymnosperm	full	H9_728	CYP90	1	CYP90	1	CYP90	ok	1
+group_gymnosperm	full	H9_729	CYP90	1	CYP90	1	CYP90	ok	1
+group_gymnosperm	full	H9_73	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_736	CYP90	1	CYP90	1	CYP90	ok	1
+group_gymnosperm	full	H9_737	CYP90	1	CYP90	1	CYP90	ok	1
+group_gymnosperm	full	H9_738	CYP90	1	CYP90	1	CYP90	ok	1
+group_gymnosperm	full	H9_74	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_740	CYP90	1	CYP90	1	CYP90	ok	1
+group_gymnosperm	full	H9_743	CYP90	1	CYP90	1	CYP90	ok	1
+group_gymnosperm	full	H9_749	CYP92	1	CYP92	1	CYP92	ok	1
+group_gymnosperm	full	H9_75	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_750	CYP92	1	CYP92	1	CYP92	ok	1
+group_gymnosperm	full	H9_751	CYP92	1	CYP92	1	CYP92	ok	1
+group_gymnosperm	full	H9_752	CYP92	1	CYP92	1	CYP92	ok	1
+group_gymnosperm	full	H9_753	CYP92	1	CYP92	1	CYP92	ok	1
+group_gymnosperm	full	H9_754	CYP92	1	CYP92	1	CYP92	ok	1
+group_gymnosperm	full	H9_755	CYP92	1	CYP92	1	CYP92	ok	1
+group_gymnosperm	full	H9_756	CYP92	1	CYP92	1	CYP92	ok	1
+group_gymnosperm	full	H9_757	CYP92	1	CYP92	1	CYP92	ok	1
+group_gymnosperm	full	H9_760	CYP93	1	CYP93	1	CYP93	ok	1
+group_gymnosperm	full	H9_761	CYP93	1	CYP93	1	CYP93	ok	1
+group_gymnosperm	full	H9_762	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_763	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_764	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_765	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_766	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_767	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_769	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_77	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_770	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_776	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_777	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_778	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_780	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_781	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_782	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_783	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_784	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_785	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_786	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_787	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_79	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_790	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_792	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_793	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_798	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_80	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_805	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_806	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_81	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_812	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_813	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_814	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_815	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_816	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_818	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_82	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_820	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_821	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_822	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_823	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_824	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_825	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_826	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_827	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_828	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_829	CYP94	1	CYP94	1	CYP94	ok	1
+group_gymnosperm	full	H9_83	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_847	CYP98	1	CYP98	1	CYP98	ok	1
+group_gymnosperm	full	H9_848	CYP98	1	CYP98	1	CYP98	ok	1
+group_gymnosperm	full	H9_850	CYP98	1	CYP98	1	CYP98	ok	1
+group_gymnosperm	full	H9_852	CYP98	1	CYP98	1	CYP98	ok	1
+group_gymnosperm	full	H9_853	CYP98	1	CYP98	1	CYP98	ok	1
+group_gymnosperm	full	H9_857	CYP701	1	CYP701	1	CYP701	ok	1
+group_gymnosperm	full	H9_859	CYP701	1	CYP701	1	CYP701	ok	1
+group_gymnosperm	full	H9_86	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_860	CYP701	1	CYP701	1	CYP701	ok	1
+group_gymnosperm	full	H9_862	CYP701	1	CYP701	1	CYP701	ok	1
+group_gymnosperm	full	H9_867	CYP701	1	CYP701	1	CYP701	ok	1
+group_gymnosperm	full	H9_872	CYP701	1	CYP701	1	CYP701	ok	1
+group_gymnosperm	full	H9_873	CYP701	1	CYP701	1	CYP701	ok	1
+group_gymnosperm	full	H9_874	CYP701	1	CYP701	1	CYP701	ok	1
+group_gymnosperm	full	H9_88	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_887	CYP703	1	CYP703	1	CYP703	ok	1
+group_gymnosperm	full	H9_888	CYP703	1	CYP703	1	CYP703	ok	1
+group_gymnosperm	full	H9_889	CYP703	1	CYP703	1	CYP703	ok	1
+group_gymnosperm	full	H9_89	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_891	CYP703	1	CYP703	1	CYP703	ok	1
+group_gymnosperm	full	H9_892	CYP703	1	CYP703	1	CYP703	ok	1
+group_gymnosperm	full	H9_893	CYP703	1	CYP703	1	CYP703	ok	1
+group_gymnosperm	full	H9_894	CYP703	1	CYP703	1	CYP703	ok	1
+group_gymnosperm	full	H9_895	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_896	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_897	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_898	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_899	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_9	CYP73	1	CYP73	1	CYP73	ok	1
+group_gymnosperm	full	H9_900	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_901	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_902	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_903	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_904	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_905	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_906	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_907	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_909	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_91	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_910	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_911	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_912	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_913	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_915	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_916	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_917	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_918	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_919	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_92	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_920	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_921	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_922	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_924	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_925	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_926	CYP704	1	CYP704	1		low_lwr	0
+group_gymnosperm	full	H9_927	CYP704	1	CYP704	1	CYP704	ok	1
+group_gymnosperm	full	H9_93	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_932	CYP704	1	CYP704	1		low_lwr	0
+group_gymnosperm	full	H9_933	CYP706	1	CYP706	1	CYP706	ok	1
+group_gymnosperm	full	H9_934	CYP706	1	CYP706	1	CYP706	ok	1
+group_gymnosperm	full	H9_935	CYP706	1	CYP706	1	CYP706	ok	1
+group_gymnosperm	full	H9_936	CYP706	1	CYP706	1	CYP706	ok	1
+group_gymnosperm	full	H9_937	CYP706	1	CYP706	1	CYP706	ok	1
+group_gymnosperm	full	H9_938	CYP706	1	CYP706	1	CYP706	ok	1
+group_gymnosperm	full	H9_939	CYP706	1	CYP706	1	CYP706	ok	1
+group_gymnosperm	full	H9_941	CYP707	1	CYP707	1	CYP707	ok	1
+group_gymnosperm	full	H9_943	CYP707	1	CYP707	1	CYP707	ok	1
+group_gymnosperm	full	H9_945	CYP707	1	CYP707	1	CYP707	ok	1
+group_gymnosperm	full	H9_948	CYP707	1	CYP707	1	CYP707	ok	1
+group_gymnosperm	full	H9_949	CYP707	1	CYP707	1	CYP707	ok	1
+group_gymnosperm	full	H9_95	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_951	CYP707	1	CYP707	1	CYP707	ok	1
+group_gymnosperm	full	H9_952	CYP707	1	CYP707	1	CYP707	ok	1
+group_gymnosperm	full	H9_953	CYP707	1	CYP707	1	CYP707	ok	1
+group_gymnosperm	full	H9_954	CYP707	1	CYP707	1	CYP707	ok	1
+group_gymnosperm	full	H9_955	CYP707	1	CYP707	1	CYP707	ok	1
+group_gymnosperm	full	H9_959	CYP707	1	CYP707	1	CYP707	ok	1
+group_gymnosperm	full	H9_96	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_961	CYP709	1	CYP990	0	CYP709	ok	1
+group_gymnosperm	full	H9_962	CYP709	1	CYP990	0	CYP709	ok	1
+group_gymnosperm	full	H9_963	CYP709	1	CYP7019	0	CYP709	ok	1
+group_gymnosperm	full	H9_964	CYP709	1	CYP7019	0	CYP709	ok	1
+group_gymnosperm	full	H9_965	CYP709	1	CYP7019	0	CYP709	ok	1
+group_gymnosperm	full	H9_966	CYP709	1	CYP990	0	CYP709	ok	1
+group_gymnosperm	full	H9_968	CYP709	1	CYP7019	0	CYP709	ok	1
+group_gymnosperm	full	H9_969	CYP709	1	CYP7019	0	CYP709	ok	1
+group_gymnosperm	full	H9_97	CYP75	1	CYP75	1	CYP75	ok	1
+group_gymnosperm	full	H9_985	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_986	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_987	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_988	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_99	CYP75	1	CYP75	1	CYP7013	ok	0
+group_gymnosperm	full	H9_992	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_993	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_995	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	H9_996	CYP715	1	CYP715	1	CYP715	ok	1
+group_gymnosperm	full	UTS77787.1	CYP720	1	CYP720	1	CYP720	ok	1
+group_gymnosperm	full	UTS77791.1	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	UTS77792.1	CYP725	0	CYP716	0	CYP718	ok	0
+group_gymnosperm	full	UTS77793.1	CYP728	1	CYP728	1	CYP728	ok	1

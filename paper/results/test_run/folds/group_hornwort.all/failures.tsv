@@ -1,0 +1,6 @@
+input	fold	method	ok	empty_ref	no_hit	no_second	below40	outside_tree	low_lwr	no_placement	tool_error	ties
+full	group_hornwort.all	M1	29	0	0	0	0	0	0	0	0	1
+full	group_hornwort.all	M2	29	0	0	0	0	0	0	0	0	0
+full	group_hornwort.all	M2_40	20	0	0	0	9	0	0	0	0	0
+full	group_hornwort.all	M3	29	0	0	0	0	0	0	0	0	0
+full	group_hornwort.all	M4	23	0	0	0	0	5	1	0	0	0

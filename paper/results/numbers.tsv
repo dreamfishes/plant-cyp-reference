@@ -1,0 +1,485 @@
+location	sentence	value	source_file	source_or_algorithm	status	key	recomputed	check
+Abstract		6,221	data/named_records/records.tsv	row count	descriptive (dataset or design)	n.records	6221	ok
+Abstract		2,034	figures/fig1c.tsv	step=test_compilation_main_11_orders	descriptive (dataset or design)	n.main	2034	ok
+Abstract		40.1%	results/test_run/folds/order_*/calls.tsv	M1, end: mean over 11 orders of right=1	prespecified	M1.end.macro	40.1334	ok
+Abstract		44.9%	results/test_run/folds/order_*/calls.tsv	M1, end: pooled right=1	prespecified	M1.end.micro	44.8869	ok
+Abstract		85.6%	results/test_run/folds/order_*/calls.tsv	M2, end: mean over 11 orders of right=1	prespecified	M2.end.macro	85.6369	ok
+Abstract		87.3%	results/test_run/folds/order_*/calls.tsv	M2, end: pooled right=1	prespecified	M2.end.micro	87.3156	ok
+Abstract		28.7	results/test_run/coverage_bootstrap.tsv	delta	prespecified	cov.delta	28.7227	ok
+Abstract		25.2	results/test_run/coverage_bootstrap.tsv	lo	prespecified	cov.lo	25.2239	ok
+Abstract		32.5	results/test_run/coverage_bootstrap.tsv	hi	prespecified	cov.hi	32.4723	ok
+Abstract		94.3%	results/test_run/folds/order_*/calls.tsv	M2, known: mean over 11 orders of right=1	prespecified	M2.known.macro	94.2555	ok
+Abstract		92.1%	results/test_run/folds/order_*/calls.tsv	M3, known: mean over 11 orders of right=1	prespecified	M3.known.macro	92.0767	ok
+Abstract		88.7%	results/test_run/folds/order_*/calls.tsv	M4, known: mean over 11 orders of right=1	prespecified	M4.known.macro	88.6737	ok
+Abstract		93.3%	results/test_run/folds/order_*/calls.tsv	M2, known: pooled right=1	prespecified	M2.known.micro	93.2773	ok
+Abstract		94.7%	results/test_run/folds/order_*/calls.tsv	M3, known: pooled right=1	prespecified	M3.known.micro	94.6954	ok
+Abstract		92.3%	results/test_run/folds/order_*/calls.tsv	M4, known: pooled right=1	prespecified	M4.known.micro	92.3319	ok
+Abstract		107	results/test_run/folds/order_*/calls.tsv	M2, CYP736 called CYP750 or the reverse	exploratory	M2.pair	107	ok
+Abstract		128	results/test_run/folds/order_*/calls.tsv	M2, known: right=0 with a family called	exploratory	M2.wrong	128	ok
+Abstract		3,176	results/reference_files/open_copies.tsv	status open_exact	descriptive (dataset or design)	rf.public	3176	ok
+Abstract		4,603	figures/fig1c.tsv	step=strict_reference	descriptive (dataset or design)	n.strict	4603	ok
+A reference and test set covering the main groups of land plants		6,221	data/named_records/records.tsv	row count	descriptive (dataset or design)	n.records	6221	ok
+A reference and test set covering the main groups of land plants		246	data/named_records/records.tsv	distinct species label	descriptive (dataset or design)	n.labels	246	ok
+A reference and test set covering the main groups of land plants		242	data/named_records/records.tsv	distinct family	descriptive (dataset or design)	n.families_all	242	ok
+A reference and test set covering the main groups of land plants		5,547	figures/fig1c.tsv	step=eligible_broad_reference	descriptive (dataset or design)	n.eligible	5547	ok
+A reference and test set covering the main groups of land plants		4,603	figures/fig1c.tsv	step=strict_reference	descriptive (dataset or design)	n.strict	4603	ok
+A reference and test set covering the main groups of land plants		2,127	figures/fig1c.tsv	step=development_in_strict_reference	descriptive (dataset or design)	n.devstrict	2127	ok
+A reference and test set covering the main groups of land plants		2,163	figures/fig1c.tsv	step=development	descriptive (dataset or design)	n.dev	2163	ok
+A reference and test set covering the main groups of land plants		35	figures/fig1c.tsv	step=of_which_gold_species	descriptive (dataset or design)	n.goldref	35	ok
+A reference and test set covering the main groups of land plants		2,034	figures/fig1c.tsv	step=test_compilation_main_11_orders	descriptive (dataset or design)	n.main	2034	ok
+A reference and test set covering the main groups of land plants		124	data/named_records/taxonomy.tsv	distinct taxid of the 11 query lists	descriptive (dataset or design)	n.species_main	124	ok
+A reference and test set covering the main groups of land plants		132	results/test_run/folds/order_*/calls.tsv	distinct truth	descriptive (dataset or design)	main.families	132	ok
+A reference and test set covering the main groups of land plants		1,904	results/test_run/folds/order_*/calls.tsv	M2 rows with known=1	descriptive (dataset or design)	main.known	1904	ok
+A reference and test set covering the main groups of land plants		130	results/test_run/folds/order_*/calls.tsv	M2 rows with known=0	descriptive (dataset or design)	main.absent	130	ok
+A reference and test set covering the main groups of land plants		29	results/test_run/folds/order_*/calls.tsv	smallest fold, known queries	descriptive (dataset or design)	fold.minK	29	ok
+A reference and test set covering the main groups of land plants		547	results/test_run/folds/order_*/calls.tsv	largest fold, known queries	descriptive (dataset or design)	fold.maxK	547	ok
+A reference and test set covering the main groups of land plants		2,442	figures/fig1c.tsv	step=test_genome_wide	descriptive (dataset or design)	n.gold	2442	ok
+Reference content has the largest effect		237	data/named_records/records.tsv	Arabidopsis records in the strict reference	descriptive (dataset or design)	ath.ref	237	ok
+Reference content has the largest effect		40.1%	results/test_run/folds/order_*/calls.tsv	M1, end: mean over 11 orders of right=1	prespecified	M1.end.macro	40.1334	ok
+Reference content has the largest effect		44.9%	results/test_run/folds/order_*/calls.tsv	M1, end: pooled right=1	prespecified	M1.end.micro	44.8869	ok
+Reference content has the largest effect		85.6%	results/test_run/folds/order_*/calls.tsv	M2, end: mean over 11 orders of right=1	prespecified	M2.end.macro	85.6369	ok
+Reference content has the largest effect		87.3%	results/test_run/folds/order_*/calls.tsv	M2, end: pooled right=1	prespecified	M2.end.micro	87.3156	ok
+Reference content has the largest effect		45.5	results/test_run/bootstrap.tsv	end M2 M1 delta	prespecified	M2M1.delta	45.5035	ok
+Reference content has the largest effect		35.5	results/test_run/bootstrap.tsv	end M2 M1 lo	prespecified	M2M1.lo	35.4697	ok
+Reference content has the largest effect		55.3	results/test_run/bootstrap.tsv	end M2 M1 hi	prespecified	M2M1.hi	55.3095	ok
+Reference content has the largest effect		935	results/test_run/folds/order_*/calls.tsv	known queries whose family has no Arabidopsis record	exploratory	M1.notown	935	ok
+Reference content has the largest effect		969	results/test_run/folds/order_*/calls.tsv	M1 rows with own_known=1	exploratory	M1.own	969	ok
+Reference content has the largest effect		913	results/test_run/folds/order_*/calls.tsv	of those, right=1	exploratory	M1.own.hits	913	ok
+Reference content has the largest effect		95.9%	results/test_run/folds/order_*/calls.tsv	mean over orders	exploratory	M1.own.macro	95.8732	ok
+Reference content has the largest effect		94.2%	results/test_run/folds/order_*/calls.tsv	pooled	exploratory	M1.own.micro	94.2208	ok
+Reference content has the largest effect		969	results/test_run/folds/order_*/calls.tsv	M2 right=1 on the same queries	exploratory	M2.own.hits	969	ok
+Reference content has the largest effect		65	results/test_run/folds/order_*/calls.tsv	queries of CYP711, 718, 720, 721 (Arabidopsis record removed by the name filter)	exploratory	M1.filtered	65	ok
+Reference content has the largest effect		58	results/test_run/folds/order_*/calls.tsv	of those, CYP720	exploratory	M1.filtered720	58	ok
+Reference content has the largest effect		43.8	results/test_run/folds/order_*/calls.tsv	M2 minus M1 end to end if M1 is credited with all of them	exploratory	M2M1.credited	43.796	ok
+Reference content has the largest effect		1,822	figures/fig2c.tsv	micro n_queries	descriptive (dataset or design)	cov.n	1822	ok
+Reference content has the largest effect		94.3%	figures/fig2c.tsv	macro accuracy_all_species	prespecified	cov.all.macro	94.2635	ok
+Reference content has the largest effect		65.5%	figures/fig2c.tsv	macro accuracy_one_species	prespecified	cov.one.macro	65.5408	ok
+Reference content has the largest effect		93.4%	figures/fig2c.tsv	micro accuracy_all_species	prespecified	cov.all.micro	93.3589	ok
+Reference content has the largest effect		64.6%	figures/fig2c.tsv	micro accuracy_one_species	prespecified	cov.one.micro	64.5911	ok
+Reference content has the largest effect		28.7	results/test_run/coverage_bootstrap.tsv	delta	prespecified	cov.delta	28.7227	ok
+Reference content has the largest effect		25.2	results/test_run/coverage_bootstrap.tsv	lo	prespecified	cov.lo	25.2239	ok
+Reference content has the largest effect		32.5	results/test_run/coverage_bootstrap.tsv	hi	prespecified	cov.hi	32.4723	ok
+Reference content has the largest effect		95.6%	figures/fig2d.tsv	Same subfamily kept, macro	exploratory	sub.same.macro	95.5743	ok
+Reference content has the largest effect		97.2%	figures/fig2d.tsv	Same subfamily kept, micro	exploratory	sub.same.micro	97.1578	ok
+Reference content has the largest effect		49.1%	figures/fig2d.tsv	Only other subfamilies kept, macro	exploratory	sub.other.macro	49.1093	ok
+Reference content has the largest effect		46.0%	figures/fig2d.tsv	Only other subfamilies kept, micro	exploratory	sub.other.micro	46.0299	ok
+Reference content has the largest effect		64.5%	results/test_run/controls	coverage_order_*: right=1, kept species in the same major group, pooled	exploratory	major.same	64.4949	ok
+Reference content has the largest effect		64.7%	results/test_run/controls	coverage_order_*: right=1, kept species in another major group, pooled	exploratory	major.other	64.7034	ok
+Reference content has the largest effect		258	results/test_run/folds/order_*/calls.tsv	M2 absent + wrong	exploratory	lost.M2	258	ok
+Reference content has the largest effect		130	results/test_run/folds/order_*/calls.tsv	M2 rows with known=0	descriptive (dataset or design)	main.absent	130	ok
+Reference content has the largest effect		128	results/test_run/folds/order_*/calls.tsv	M2, known: right=0 with a family called	exploratory	M2.wrong	128	ok
+Reference content has the largest effect		129	data/named_records/records.tsv	the rest	exploratory	absent.nowhere	129	ok
+Reference content has the largest effect		130	results/test_run/folds/order_*/calls.tsv	M2 rows with known=0	descriptive (dataset or design)	main.absent	130	ok
+Reference content has the largest effect		4,603	figures/fig1c.tsv	step=strict_reference	descriptive (dataset or design)	n.strict	4603	ok
+Reference content has the largest effect		3,176	results/reference_files/open_copies.tsv	status open_exact	descriptive (dataset or design)	rf.public	3176	ok
+Reference content has the largest effect		1,427	results/reference_files/open_copies.tsv	other status	descriptive (dataset or design)	rf.absent	1427	ok
+Reference content has the largest effect		524	results/reference_files/open_copies.tsv	other status, gymnosperm	descriptive (dataset or design)	rf.gone.gymnosperm	524	ok
+Reference content has the largest effect		511	results/reference_files/open_copies.tsv	other status, angiosperm	descriptive (dataset or design)	rf.gone.angiosperm	511	ok
+Reference content has the largest effect		293	results/reference_files/open_copies.tsv	other status, fern	descriptive (dataset or design)	rf.gone.fern	293	ok
+Reference content has the largest effect		49	results/reference_files/open_copies.tsv	other status, lycophyte	descriptive (dataset or design)	rf.gone.lycophyte	49	ok
+Reference content has the largest effect		50	results/reference_files/open_copies.tsv	other status, moss or hornwort	descriptive (dataset or design)	rf.gone.mosshorn	50	ok
+Reference content has the largest effect		15	results/reference_files/open_copies.tsv	families without a record of status open_exact	descriptive (dataset or design)	rf.lostfam	15	ok
+Reference content has the largest effect		227	results/reference_files/open_copies.tsv	families of the strict reference	descriptive (dataset or design)	rf.fam	227	ok
+Reference content has the largest effect		13	results/reference_files/open_copies.tsv	of those, only in ferns	descriptive (dataset or design)	rf.lostfern	13	ok
+Reference content has the largest effect		84.5%	results/reference_files/calls.tsv	M2, reference public: mean of orders	exploratory	rf.public.macro	84.4818	ok
+Reference content has the largest effect		85.9%	results/reference_files/calls.tsv	M2, reference public: pooled	exploratory	rf.public.micro	85.8899	ok
+Reference content has the largest effect		85.6%	results/reference_files/calls.tsv	M2, reference full: mean of orders	exploratory	rf.full.macro	85.6369	ok
+Reference content has the largest effect		87.3%	results/reference_files/calls.tsv	M2, reference full: pooled	exploratory	rf.full.micro	87.3156	ok
+Reference content has the largest effect		130	results/test_run/folds/order_*/calls.tsv	M2 rows with known=0	descriptive (dataset or design)	main.absent	130	ok
+Reference content has the largest effect		160	results/reference_files/calls.tsv	M2, reference public: family absent	exploratory	rf.public.gone	160	ok
+Reference content has the largest effect		128	results/test_run/folds/order_*/calls.tsv	M2, known: right=0 with a family called	exploratory	M2.wrong	128	ok
+Reference content has the largest effect		127	results/reference_files/calls.tsv	M2, reference public: known and wrong	exploratory	rf.public.wrong	127	ok
+Reference content has the largest effect		73.3%	results/reference_files/calls.tsv	M2, reference public: Polypodiales and Salviniales, mean of orders	exploratory	rf.public.fern	73.2818	ok
+Reference content has the largest effect		77.7%	results/reference_files/calls.tsv	M2, reference full: Polypodiales and Salviniales, mean of orders	exploratory	rf.full.fern	77.6926	ok
+Reference content has the largest effect		363	results/reference_files/calls.tsv	fern queries	descriptive (dataset or design)	rf.fern.n	363	ok
+Reference content has the largest effect		87.2%	results/reference_files/calls.tsv	M2, reference public: Ginkgoales	exploratory	rf.public.ginkgo	87.1886	ok
+Reference content has the largest effect		91.5%	results/reference_files/calls.tsv	M2, reference full: Ginkgoales	exploratory	rf.full.ginkgo	91.4591	ok
+Reference content has the largest effect		281	results/reference_files/calls.tsv	Ginkgoales queries	descriptive (dataset or design)	rf.ginkgo.n	281	ok
+Reference content has the largest effect		1,352	results/reference_files/open_copies.tsv	other status, not in still_missing.tsv	descriptive (dataset or design)	rf.fetched	1352	ok
+Reference content has the largest effect		1,776	results/reference_files/calls.tsv	M2, reference completed: right=1	exploratory	rf.completed.hits	1776	ok
+Reference content has the largest effect		2,034	figures/fig1c.tsv	step=test_compilation_main_11_orders	descriptive (dataset or design)	n.main	2034	ok
+Reference content has the largest effect		2,034	figures/fig1c.tsv	step=test_compilation_main_11_orders	descriptive (dataset or design)	n.main	2034	ok
+Reference content has the largest effect		21	results/test_run/folds/order_*/calls.tsv	M1: clan_right=0	prespecified	M1.clanwrong	21	ok
+Reference content has the largest effect		1	results/test_run/folds/order_*.all/calls.tsv	queries with clan_right=0 in M2, M3 or M4	prespecified	broad.clanwrong	1	ok
+More complex methods did not show higher overall accuracy when the family was represented		45.0	results/test_run/folds/order_*/calls.tsv	M1, known: mean over 11 orders of right=1	prespecified	M1.known.macro	44.9685	ok
+More complex methods did not show higher overall accuracy when the family was represented		48.0	results/test_run/folds/order_*/calls.tsv	M1, known: pooled right=1	prespecified	M1.known.micro	47.9517	ok
+More complex methods did not show higher overall accuracy when the family was represented		40.1	results/test_run/folds/order_*/calls.tsv	M1, end: mean over 11 orders of right=1	prespecified	M1.end.macro	40.1334	ok
+More complex methods did not show higher overall accuracy when the family was represented		44.9	results/test_run/folds/order_*/calls.tsv	M1, end: pooled right=1	prespecified	M1.end.micro	44.8869	ok
+More complex methods did not show higher overall accuracy when the family was represented		94.3	results/test_run/folds/order_*/calls.tsv	M2, known: mean over 11 orders of right=1	prespecified	M2.known.macro	94.2555	ok
+More complex methods did not show higher overall accuracy when the family was represented		93.3	results/test_run/folds/order_*/calls.tsv	M2, known: pooled right=1	prespecified	M2.known.micro	93.2773	ok
+More complex methods did not show higher overall accuracy when the family was represented		85.6	results/test_run/folds/order_*/calls.tsv	M2, end: mean over 11 orders of right=1	prespecified	M2.end.macro	85.6369	ok
+More complex methods did not show higher overall accuracy when the family was represented		87.3	results/test_run/folds/order_*/calls.tsv	M2, end: pooled right=1	prespecified	M2.end.micro	87.3156	ok
+More complex methods did not show higher overall accuracy when the family was represented		93.3	results/test_run/folds/order_*/calls.tsv	M2_40, known: mean over 11 orders of right=1	prespecified	M2_40.known.macro	93.2877	ok
+More complex methods did not show higher overall accuracy when the family was represented		92.8	results/test_run/folds/order_*/calls.tsv	M2_40, known: pooled right=1	prespecified	M2_40.known.micro	92.8046	ok
+More complex methods did not show higher overall accuracy when the family was represented		84.9	results/test_run/folds/order_*/calls.tsv	M2_40, end: mean over 11 orders of right=1	prespecified	M2_40.end.macro	84.8811	ok
+More complex methods did not show higher overall accuracy when the family was represented		86.9	results/test_run/folds/order_*/calls.tsv	M2_40, end: pooled right=1	prespecified	M2_40.end.micro	86.8732	ok
+More complex methods did not show higher overall accuracy when the family was represented		92.1	results/test_run/folds/order_*/calls.tsv	M3, known: mean over 11 orders of right=1	prespecified	M3.known.macro	92.0767	ok
+More complex methods did not show higher overall accuracy when the family was represented		94.7	results/test_run/folds/order_*/calls.tsv	M3, known: pooled right=1	prespecified	M3.known.micro	94.6954	ok
+More complex methods did not show higher overall accuracy when the family was represented		84.3	results/test_run/folds/order_*/calls.tsv	M3, end: mean over 11 orders of right=1	prespecified	M3.end.macro	84.3353	ok
+More complex methods did not show higher overall accuracy when the family was represented		88.6	results/test_run/folds/order_*/calls.tsv	M3, end: pooled right=1	prespecified	M3.end.micro	88.6431	ok
+More complex methods did not show higher overall accuracy when the family was represented		88.7	results/test_run/folds/order_*/calls.tsv	M4, known: mean over 11 orders of right=1	prespecified	M4.known.macro	88.6737	ok
+More complex methods did not show higher overall accuracy when the family was represented		92.3	results/test_run/folds/order_*/calls.tsv	M4, known: pooled right=1	prespecified	M4.known.micro	92.3319	ok
+More complex methods did not show higher overall accuracy when the family was represented		81.6	results/test_run/folds/order_*/calls.tsv	M4, end: mean over 11 orders of right=1	prespecified	M4.end.macro	81.6254	ok
+More complex methods did not show higher overall accuracy when the family was represented		86.4	results/test_run/folds/order_*/calls.tsv	M4, end: pooled right=1	prespecified	M4.end.micro	86.4307	ok
+More complex methods did not show higher overall accuracy when the family was represented		−2.2	results/test_run/bootstrap.tsv	known M3 M2 delta	prespecified	M3M2.delta	-2.1788	ok
+More complex methods did not show higher overall accuracy when the family was represented		−6.5	results/test_run/bootstrap.tsv	known M3 M2 lo	prespecified	M3M2.lo	-6.48335	ok
+More complex methods did not show higher overall accuracy when the family was represented		1.8	results/test_run/bootstrap.tsv	known M3 M2 hi	prespecified	M3M2.hi	1.7762	ok
+More complex methods did not show higher overall accuracy when the family was represented		−5.6	results/test_run/bootstrap.tsv	known M4 M2 delta	prespecified	M4M2.delta	-5.58179	ok
+More complex methods did not show higher overall accuracy when the family was represented		−11.1	results/test_run/bootstrap.tsv	known M4 M2 lo	prespecified	M4M2.lo	-11.1205	ok
+More complex methods did not show higher overall accuracy when the family was represented		−0.9	results/test_run/bootstrap.tsv	known M4 M2 hi	prespecified	M4M2.hi	-0.893437	ok
+More complex methods did not show higher overall accuracy when the family was represented		2	data/splits/order_Marchantiales.ref.ids	CYP829 records	descriptive (dataset or design)	ref829	2	ok
+More complex methods did not show higher overall accuracy when the family was represented		17	data/splits/order_Marchantiales.ref.ids	CYP828 records	descriptive (dataset or design)	ref828	17	ok
+More complex methods did not show higher overall accuracy when the family was represented		94.6%	results/test_run/orders.tsv	M2, known, species_equal	prespecified	M2.species	94.6213	ok
+More complex methods did not show higher overall accuracy when the family was represented		93.4%	results/test_run/orders.tsv	M3, known, species_equal	prespecified	M3.species	93.4038	ok
+More complex methods did not show higher overall accuracy when the family was represented		91.9%	results/test_run/orders.tsv	M4, known, species_equal	prespecified	M4.species	91.8742	ok
+More complex methods did not show higher overall accuracy when the family was represented		91.6%	results/test_run/folds/order_*/calls.tsv	M2, known, noM: mean of orders	exploratory	noM.M2.macro	91.5737	ok
+More complex methods did not show higher overall accuracy when the family was represented		89.5%	results/test_run/folds/order_*/calls.tsv	M3, known, noM: mean of orders	exploratory	noM.M3.macro	89.4733	ok
+More complex methods did not show higher overall accuracy when the family was represented		86.0%	results/test_run/folds/order_*/calls.tsv	M4, known, noM: mean of orders	exploratory	noM.M4.macro	86.0001	ok
+More complex methods did not show higher overall accuracy when the family was represented		93.8%	results/test_run/folds/order_*/calls.tsv	M2, known, noM: pooled	exploratory	noM.M2.micro	93.7575	ok
+More complex methods did not show higher overall accuracy when the family was represented		92.9%	results/test_run/folds/order_*/calls.tsv	M3, known, noM: pooled	exploratory	noM.M3.micro	92.9172	ok
+More complex methods did not show higher overall accuracy when the family was represented		91.1%	results/test_run/folds/order_*/calls.tsv	M4, known, noM: pooled	exploratory	noM.M4.micro	91.1164	ok
+More complex methods did not show higher overall accuracy when the family was represented		833	results/test_run/folds/order_*/calls.tsv	known queries, noM	exploratory	noM.known	833	ok
+More complex methods did not show higher overall accuracy when the family was represented		97.3%	results/test_run/folds/order_*/calls.tsv	M2, known, hasM: mean of orders	exploratory	hasM.M2.macro	97.2647	ok
+More complex methods did not show higher overall accuracy when the family was represented		97.5%	results/test_run/folds/order_*/calls.tsv	M3, known, hasM: mean of orders	exploratory	hasM.M3.macro	97.51	ok
+More complex methods did not show higher overall accuracy when the family was represented		96.4%	results/test_run/folds/order_*/calls.tsv	M4, known, hasM: mean of orders	exploratory	hasM.M4.macro	96.3869	ok
+More complex methods did not show higher overall accuracy when the family was represented		92.9%	results/test_run/folds/order_*/calls.tsv	M2, known, hasM: pooled	exploratory	hasM.M2.micro	92.9038	ok
+More complex methods did not show higher overall accuracy when the family was represented		96.1%	results/test_run/folds/order_*/calls.tsv	M3, known, hasM: pooled	exploratory	hasM.M3.micro	96.0784	ok
+More complex methods did not show higher overall accuracy when the family was represented		93.3%	results/test_run/folds/order_*/calls.tsv	M4, known, hasM: pooled	exploratory	hasM.M4.micro	93.2773	ok
+More complex methods did not show higher overall accuracy when the family was represented		1,071	results/test_run/folds/order_*/calls.tsv	known queries, hasM	exploratory	hasM.known	1071	ok
+More complex methods did not show higher overall accuracy when the family was represented		10	results/test_run/folds/order_*/calls.tsv	orders with such queries, hasM	exploratory	hasM.orders	10	ok
+More complex methods did not show higher overall accuracy when the family was represented		86	results/test_run/folds/order_*/calls.tsv	M4, known: right=0 with a family called	exploratory	M4.wrong	86	ok
+More complex methods did not show higher overall accuracy when the family was represented		128	results/test_run/folds/order_*/calls.tsv	M2, known: right=0 with a family called	exploratory	M2.wrong	128	ok
+More complex methods did not show higher overall accuracy when the family was represented		60	results/test_run/folds/order_*/calls.tsv	M4, known: code low_lwr	exploratory	M4.abstain	60	ok
+More complex methods did not show higher overall accuracy when the family was represented		2.3	results/test_run/folds/order_*/calls.tsv	wrong calls only, M4 minus M2, bootstrap over orders, delta	exploratory	hard.delta	2.28864	ok
+More complex methods did not show higher overall accuracy when the family was represented		−1.6	results/test_run/folds/order_*/calls.tsv	wrong calls only, M4 minus M2, bootstrap over orders, lo	exploratory	hard.lo	-1.55732	ok
+More complex methods did not show higher overall accuracy when the family was represented		6.5	results/test_run/folds/order_*/calls.tsv	wrong calls only, M4 minus M2, bootstrap over orders, hi	exploratory	hard.hi	6.51487	ok
+More complex methods did not show higher overall accuracy when the family was represented		51	results/test_run/folds/order_*/calls.tsv	low_lwr with unlabelled > 0.99	exploratory	M4.unl99	51	ok
+More complex methods did not show higher overall accuracy when the family was represented		60	results/test_run/folds/order_*/calls.tsv	M4, known: code low_lwr	exploratory	M4.abstain	60	ok
+More complex methods did not show higher overall accuracy when the family was represented		24	results/test_run/folds/order_*/calls.tsv	low_lwr, truth CYP86	exploratory	M4.ab86	24	ok
+More complex methods did not show higher overall accuracy when the family was represented		17	results/local_trees/B_queries.tsv	verdict true paraphyly	exploratory	B.para	17	ok
+More complex methods did not show higher overall accuracy when the family was represented		91.9	results/local_trees/B_queries.tsv	min SH-aLRT	exploratory	B.alrt.min	91.9	ok
+More complex methods did not show higher overall accuracy when the family was represented		100	results/local_trees/B_queries.tsv	max SH-aLRT	exploratory	B.alrt.max	100	ok
+More complex methods did not show higher overall accuracy when the family was represented		100	results/local_trees/B_queries.tsv	min UFBoot	exploratory	B.uf	100	ok
+More complex methods did not show higher overall accuracy when the family was represented		5	results/local_trees/B_queries.tsv	true paraphyly, unlabelled_lwr < 0.99	exploratory	B.low	5	ok
+More complex methods did not show higher overall accuracy when the family was represented		17	results/local_trees/B_queries.tsv	verdict true paraphyly	exploratory	B.para	17	ok
+More complex methods did not show higher overall accuracy when the family was represented		0.29	results/local_trees/B_queries.tsv	min unlabelled_lwr	exploratory	B.low.min	0.286204	ok
+More complex methods did not show higher overall accuracy when the family was represented		0.90	results/local_trees/B_queries.tsv	max of those below 0.99	exploratory	B.low.max	0.902298	ok
+More complex methods did not show higher overall accuracy when the family was represented		7	results/local_trees/B_queries.tsv	other verdicts (root branch)	exploratory	B.root	7	ok
+More complex methods did not show higher overall accuracy when the family was represented		36	results/test_run/folds/order_*/calls.tsv	low_lwr, truth not CYP86	exploratory	M4.abother	36	ok
+More complex methods did not show higher overall accuracy when the family was represented		100%	results/test_run/folds/order_*/calls.tsv	M2, families with 1-1 reference records, without CYP736, 750, 829	exploratory	small1.M2	100	ok
+More complex methods did not show higher overall accuracy when the family was represented		85.1%	results/test_run/folds/order_*/calls.tsv	M3, families with 1-1 reference records, without CYP736, 750, 829	exploratory	small1.M3	85.1064	ok
+More complex methods did not show higher overall accuracy when the family was represented		91.5%	results/test_run/folds/order_*/calls.tsv	M4, families with 1-1 reference records, without CYP736, 750, 829	exploratory	small1.M4	91.4894	ok
+More complex methods did not show higher overall accuracy when the family was represented		47	results/test_run/folds/order_*/calls.tsv	same set, n	exploratory	small1.n	47	ok
+More complex methods did not show higher overall accuracy when the family was represented		86.4%	results/test_run/folds/order_*/calls.tsv	M2, families with 3-5 reference records, without CYP736, 750, 829	exploratory	small3.M2	86.3636	ok
+More complex methods did not show higher overall accuracy when the family was represented		80.3%	results/test_run/folds/order_*/calls.tsv	M3, families with 3-5 reference records, without CYP736, 750, 829	exploratory	small3.M3	80.303	ok
+More complex methods did not show higher overall accuracy when the family was represented		93.9%	results/test_run/folds/order_*/calls.tsv	M4, families with 3-5 reference records, without CYP736, 750, 829	exploratory	small3.M4	93.9394	ok
+More complex methods did not show higher overall accuracy when the family was represented		66	results/test_run/folds/order_*/calls.tsv	same set, n	exploratory	small3.n	66	ok
+More complex methods did not show higher overall accuracy when the family was represented		92.0%	results/test_run/folds/gold_*/calls.tsv	gold_marchantia, M2, full, known: right=1	prespecified	marchantia.M2.full	91.9643	ok
+More complex methods did not show higher overall accuracy when the family was represented		91.1%	results/test_run/folds/gold_*/calls.tsv	gold_marchantia, M3, full, known: right=1	prespecified	marchantia.M3.full	91.0714	ok
+More complex methods did not show higher overall accuracy when the family was represented		92.0%	results/test_run/folds/gold_*/calls.tsv	gold_marchantia, M4, full, known: right=1	prespecified	marchantia.M4.full	91.9643	ok
+More complex methods did not show higher overall accuracy when the family was represented		91.2%	results/test_run/folds/gold_*/calls.tsv	gold_marchantia_order, M2, full, known: right=1	prespecified	marchantia_order.M2.full	91.1765	ok
+More complex methods did not show higher overall accuracy when the family was represented		55.9%	results/test_run/folds/gold_*/calls.tsv	gold_marchantia_order, M3, full, known: right=1	prespecified	marchantia_order.M3.full	55.8824	ok
+More complex methods did not show higher overall accuracy when the family was represented		64.7%	results/test_run/folds/gold_*/calls.tsv	gold_marchantia_order, M4, full, known: right=1	prespecified	marchantia_order.M4.full	64.7059	ok
+More complex methods did not show higher overall accuracy when the family was represented		102	results/test_run/folds/gold_*/calls.tsv	gold_marchantia_order, full, known queries	descriptive (dataset or design)	marchantia_order.full.n	102	ok
+More complex methods did not show higher overall accuracy when the family was represented		99.5%	results/test_run/folds/gold_*/calls.tsv	gold_wheat_order, M2, full, known: right=1	prespecified	wheat_order.M2.full	99.4657	ok
+More complex methods did not show higher overall accuracy when the family was represented		100%	results/test_run/folds/gold_*/calls.tsv	gold_wheat_order, M3, full, known: right=1	prespecified	wheat_order.M3.full	100	ok
+More complex methods did not show higher overall accuracy when the family was represented		86.4%	results/test_run/folds/gold_*/calls.tsv	gold_wheat_order, M4, full, known: right=1	prespecified	wheat_order.M4.full	86.3758	ok
+More complex methods did not show higher overall accuracy when the family was represented		100%	results/test_run/folds/gold_*/calls.tsv	gold_maize_order, M2, full, known: right=1	prespecified	maize_order.M2.full	100	ok
+More complex methods did not show higher overall accuracy when the family was represented		100%	results/test_run/folds/gold_*/calls.tsv	gold_maize_order, M3, full, known: right=1	prespecified	maize_order.M3.full	100	ok
+More complex methods did not show higher overall accuracy when the family was represented		91.1%	results/test_run/folds/gold_*/calls.tsv	gold_maize_order, M4, full, known: right=1	prespecified	maize_order.M4.full	91.0931	ok
+More complex methods did not show higher overall accuracy when the family was represented		91.0%	results/test_run/folds/gold_*/calls.tsv	gold_marchantia, M3, start, known: right=1	prespecified	marchantia.M3.start	90.991	ok
+More complex methods did not show higher overall accuracy when the family was represented		91.9%	results/test_run/folds/gold_*/calls.tsv	gold_marchantia, M4, start, known: right=1	prespecified	marchantia.M4.start	91.8919	ok
+More complex methods did not show higher overall accuracy when the family was represented		84.7%	results/test_run/folds/gold_*/calls.tsv	gold_marchantia, M2, start, known: right=1	prespecified	marchantia.M2.start	84.6847	ok
+More complex methods did not show higher overall accuracy when the family was represented		111	results/test_run/folds/gold_*/calls.tsv	Marchantia start fragments, known	descriptive (dataset or design)	march.frag.n	111	ok
+More complex methods did not show higher overall accuracy when the family was represented		66.3%	results/test_run/folds/gold_*/calls.tsv	gold_marchantia_order, M2, start, known: right=1	prespecified	marchantia_order.M2.start	66.3366	ok
+More complex methods did not show higher overall accuracy when the family was represented		59.4%	results/test_run/folds/gold_*/calls.tsv	gold_marchantia_order, M3, start, known: right=1	prespecified	marchantia_order.M3.start	59.4059	ok
+More complex methods did not show higher overall accuracy when the family was represented		59.4%	results/test_run/folds/gold_*/calls.tsv	gold_marchantia_order, M4, start, known: right=1	prespecified	marchantia_order.M4.start	59.4059	ok
+More complex methods did not show higher overall accuracy when the family was represented		101	results/test_run/folds/gold_*/calls.tsv	gold_marchantia_order, start, known queries	descriptive (dataset or design)	marchantia_order.start.n	101	ok
+More complex methods did not show higher overall accuracy when the family was represented		65.3%	results/test_run/folds/gold_*/calls.tsv	gold_marchantia_order, M2, mid, known: right=1	prespecified	marchantia_order.M2.mid	65.3465	ok
+More complex methods did not show higher overall accuracy when the family was represented		59.4%	results/test_run/folds/gold_*/calls.tsv	gold_marchantia_order, M3, mid, known: right=1	prespecified	marchantia_order.M3.mid	59.4059	ok
+More complex methods did not show higher overall accuracy when the family was represented		58.4%	results/test_run/folds/gold_*/calls.tsv	gold_marchantia_order, M4, mid, known: right=1	prespecified	marchantia_order.M4.mid	58.4158	ok
+More complex methods did not show higher overall accuracy when the family was represented		59.4%	results/test_run/folds/gold_*/calls.tsv	gold_marchantia_order, M2, end, known: right=1	prespecified	marchantia_order.M2.end	59.4059	ok
+More complex methods did not show higher overall accuracy when the family was represented		49.5%	results/test_run/folds/gold_*/calls.tsv	gold_marchantia_order, M3, end, known: right=1	prespecified	marchantia_order.M3.end	49.505	ok
+More complex methods did not show higher overall accuracy when the family was represented		73.3%	results/test_run/folds/gold_*/calls.tsv	gold_marchantia_order, M4, end, known: right=1	prespecified	marchantia_order.M4.end	73.2673	ok
+More complex methods did not show higher overall accuracy when the family was represented		40	results/test_run/folds/*/calls.tsv	code no_second (all M3 fragments, family and clan equal to the truth)	prespecified	nosecond.n	40	ok
+More complex methods did not show higher overall accuracy when the family was represented		2.0	results/test_run/folds/gold_*/calls.tsv	largest change of an M3 fragment value when no_second is corrected	exploratory	nosecond.shift	1.9802	ok
+More complex methods did not show higher overall accuracy when the family was represented		89.0%	results/test_run/folds/group_gymnosperm/calls.tsv	M2 known	prespecified	grp.gymnosperm.M2	89.0141	ok
+More complex methods did not show higher overall accuracy when the family was represented		69.2%	results/test_run/folds/group_lycophyte/calls.tsv	M2 known	prespecified	grp.lycophyte.M2	69.2308	ok
+More complex methods did not show higher overall accuracy when the family was represented		193	results/test_run/folds/group_fern/calls.tsv	known queries	descriptive (dataset or design)	grp.fern.K	193	ok
+More complex methods did not show higher overall accuracy when the family was represented		427	results/test_run/folds/group_fern/calls.tsv	queries	descriptive (dataset or design)	grp.fern.n	427	ok
+More complex methods did not show higher overall accuracy when the family was represented		176	results/test_run/folds/group_liverwort/calls.tsv	known queries	descriptive (dataset or design)	grp.liverwort.K	176	ok
+More complex methods did not show higher overall accuracy when the family was represented		397	results/test_run/folds/group_liverwort/calls.tsv	queries	descriptive (dataset or design)	grp.liverwort.n	397	ok
+More complex methods did not show higher overall accuracy when the family was represented		1,323	results/test_run/folds/group_gymnosperm/calls.tsv	queries	descriptive (dataset or design)	grp.gymnosperm.n	1323	ok
+More complex methods did not show higher overall accuracy when the family was represented		1,065	results/test_run/folds/group_gymnosperm/calls.tsv	known queries	descriptive (dataset or design)	grp.gymnosperm.K	1065	ok
+More complex methods did not show higher overall accuracy when the family was represented		89.0	results/test_run/folds/group_gymnosperm/calls.tsv	M2 known	prespecified	grp.gymnosperm.M2	89.0141	ok
+More complex methods did not show higher overall accuracy when the family was represented		76.3	results/test_run/folds/group_gymnosperm/calls.tsv	M3 known	prespecified	grp.gymnosperm.M3	76.338	ok
+More complex methods did not show higher overall accuracy when the family was represented		80.6	results/test_run/folds/group_gymnosperm/calls.tsv	M4 known	prespecified	grp.gymnosperm.M4	80.5634	ok
+More complex methods did not show higher overall accuracy when the family was represented		427	results/test_run/folds/group_fern/calls.tsv	queries	descriptive (dataset or design)	grp.fern.n	427	ok
+More complex methods did not show higher overall accuracy when the family was represented		193	results/test_run/folds/group_fern/calls.tsv	known queries	descriptive (dataset or design)	grp.fern.K	193	ok
+More complex methods did not show higher overall accuracy when the family was represented		97.4	results/test_run/folds/group_fern/calls.tsv	M2 known	prespecified	grp.fern.M2	97.4093	ok
+More complex methods did not show higher overall accuracy when the family was represented		96.9	results/test_run/folds/group_fern/calls.tsv	M3 known	prespecified	grp.fern.M3	96.8912	ok
+More complex methods did not show higher overall accuracy when the family was represented		78.8	results/test_run/folds/group_fern/calls.tsv	M4 known	prespecified	grp.fern.M4	78.7565	ok
+More complex methods did not show higher overall accuracy when the family was represented		84	results/test_run/folds/group_lycophyte/calls.tsv	queries	descriptive (dataset or design)	grp.lycophyte.n	84	ok
+More complex methods did not show higher overall accuracy when the family was represented		39	results/test_run/folds/group_lycophyte/calls.tsv	known queries	descriptive (dataset or design)	grp.lycophyte.K	39	ok
+More complex methods did not show higher overall accuracy when the family was represented		69.2	results/test_run/folds/group_lycophyte/calls.tsv	M2 known	prespecified	grp.lycophyte.M2	69.2308	ok
+More complex methods did not show higher overall accuracy when the family was represented		71.8	results/test_run/folds/group_lycophyte/calls.tsv	M3 known	prespecified	grp.lycophyte.M3	71.7949	ok
+More complex methods did not show higher overall accuracy when the family was represented		25.6	results/test_run/folds/group_lycophyte/calls.tsv	M4 known	prespecified	grp.lycophyte.M4	25.641	ok
+More complex methods did not show higher overall accuracy when the family was represented		181	results/test_run/folds/group_moss/calls.tsv	queries	descriptive (dataset or design)	grp.moss.n	181	ok
+More complex methods did not show higher overall accuracy when the family was represented		108	results/test_run/folds/group_moss/calls.tsv	known queries	descriptive (dataset or design)	grp.moss.K	108	ok
+More complex methods did not show higher overall accuracy when the family was represented		99.1	results/test_run/folds/group_moss/calls.tsv	M2 known	prespecified	grp.moss.M2	99.0741	ok
+More complex methods did not show higher overall accuracy when the family was represented		99.1	results/test_run/folds/group_moss/calls.tsv	M3 known	prespecified	grp.moss.M3	99.0741	ok
+More complex methods did not show higher overall accuracy when the family was represented		87.0	results/test_run/folds/group_moss/calls.tsv	M4 known	prespecified	grp.moss.M4	87.037	ok
+More complex methods did not show higher overall accuracy when the family was represented		397	results/test_run/folds/group_liverwort/calls.tsv	queries	descriptive (dataset or design)	grp.liverwort.n	397	ok
+More complex methods did not show higher overall accuracy when the family was represented		176	results/test_run/folds/group_liverwort/calls.tsv	known queries	descriptive (dataset or design)	grp.liverwort.K	176	ok
+More complex methods did not show higher overall accuracy when the family was represented		99.4	results/test_run/folds/group_liverwort/calls.tsv	M2 known	prespecified	grp.liverwort.M2	99.4318	ok
+More complex methods did not show higher overall accuracy when the family was represented		94.3	results/test_run/folds/group_liverwort/calls.tsv	M3 known	prespecified	grp.liverwort.M3	94.3182	ok
+More complex methods did not show higher overall accuracy when the family was represented		64.8	results/test_run/folds/group_liverwort/calls.tsv	M4 known	prespecified	grp.liverwort.M4	64.7727	ok
+More complex methods did not show higher overall accuracy when the family was represented		29	results/test_run/folds/group_hornwort/calls.tsv	queries	descriptive (dataset or design)	grp.hornwort.n	29	ok
+More complex methods did not show higher overall accuracy when the family was represented		17	results/test_run/folds/group_hornwort/calls.tsv	known queries	descriptive (dataset or design)	grp.hornwort.K	17	ok
+More complex methods did not show higher overall accuracy when the family was represented		100	results/test_run/folds/group_hornwort/calls.tsv	M2 known	prespecified	grp.hornwort.M2	100	ok
+More complex methods did not show higher overall accuracy when the family was represented		100	results/test_run/folds/group_hornwort/calls.tsv	M3 known	prespecified	grp.hornwort.M3	100	ok
+More complex methods did not show higher overall accuracy when the family was represented		64.7	results/test_run/folds/group_hornwort/calls.tsv	M4 known	prespecified	grp.hornwort.M4	64.7059	ok
+More complex methods did not show higher overall accuracy when the family was represented		94.3%	results/test_run/folds/order_*.all/calls.tsv	M2 known, mean of orders	prespecified	broad.M2	94.2577	ok
+More complex methods did not show higher overall accuracy when the family was represented		92.1%	results/test_run/folds/order_*.all/calls.tsv	M3 known, mean of orders	prespecified	broad.M3	92.096	ok
+More complex methods did not show higher overall accuracy when the family was represented		89.0%	results/test_run/folds/order_*.all/calls.tsv	M4 known, mean of orders	prespecified	broad.M4	89.0027	ok
+More complex methods did not show higher overall accuracy when the family was represented		124	results/local_trees/fang_picea_check.tsv	rows	descriptive (dataset or design)	dbt.n	124	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		128	results/test_run/folds/order_*/calls.tsv	M2, known: right=0 with a family called	exploratory	M2.wrong	128	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		107	results/test_run/folds/order_*/calls.tsv	M2, CYP736 called CYP750 or the reverse	exploratory	M2.pair	107	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		84%	results/test_run/folds/order_*/calls.tsv	M2.pair / M2.wrong	exploratory	M2.pair.pct	83.5938	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		85	results/test_run/folds/order_*/calls.tsv	M2, CYP750 called CYP736	exploratory	M2.750wrong.sum	85	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		22	results/test_run/folds/order_*/calls.tsv	M2, CYP736Q called CYP750	exploratory	M2.Q.750	22	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		21	results/test_run/folds/order_*/calls.tsv	M2 wrong calls outside the pair	exploratory	M2.other	21	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		9	results/test_run/folds/order_*/calls.tsv	distinct true families of those	exploratory	M2.otherfam	9	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		304	figures/fig4b.tsv	tips	exploratory	tax.all	304	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		100	results/local_trees/analysis.txt	regex \n   Q\+750: n=\d+ clade SH-aLRT ([\d.]+) UFBoot ([\d.]+)	exploratory	S1.Q750.alrt	100	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		100	results/local_trees/analysis.txt	regex \n   Q\+750: n=\d+ clade SH-aLRT ([\d.]+) UFBoot ([\d.]+)	exploratory	S1.Q750.uf	100	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		99.7	results/local_trees/analysis.txt	regex \n   Q\+750: n=\d+ clade SH-aLRT ([\d.]+) UFBoot ([\d.]+)	exploratory	S2.Q750.alrt	99.7	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		100	results/local_trees/analysis.txt	regex \n   Q\+750: n=\d+ clade SH-aLRT ([\d.]+) UFBoot ([\d.]+)	exploratory	S2.Q750.uf	100	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		0.159	results/local_trees/A_topology_tests.tsv	S1 pre-specified H3	exploratory	AU.S1.H3	0.159	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		0.032	results/local_trees/A_topology_tests.tsv	S2 pre-specified H3	exploratory	AU.S2.H3	0.0322	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		0.017	results/local_trees/A_topology_tests.tsv	S1 pre-specified H2b	exploratory	AU.S1.H2b	0.0166	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		0.058	results/local_trees/A_topology_tests.tsv	S2 pre-specified H2b	exploratory	AU.S2.H2b	0.058	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		22.5	results/local_trees/analysis.txt	regex \n   750: n=\d+ clade SH-aLRT ([\d.]+) UFBoot ([\d.]+)	exploratory	S1.750.alrt	22.5	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		84	results/local_trees/analysis.txt	regex \n   750: n=\d+ clade SH-aLRT ([\d.]+) UFBoot ([\d.]+)	exploratory	S1.750.uf	84	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		37.9	results/local_trees/analysis.txt	regex \n   750: n=\d+ clade SH-aLRT ([\d.]+) UFBoot ([\d.]+)	exploratory	S2.750.alrt	37.9	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		88	results/local_trees/analysis.txt	regex \n   750: n=\d+ clade SH-aLRT ([\d.]+) UFBoot ([\d.]+)	exploratory	S2.750.uf	88	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		3	results/local_trees/analysis.txt	S2, supported split with all CYP750 and part of CYP736Q	exploratory	S2.Q3.n	3	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		86.6	results/local_trees/analysis.txt	S2, supported split with all CYP750 and part of CYP736Q	exploratory	S2.Q3.alrt	86.6	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		96	results/local_trees/analysis.txt	S2, supported split with all CYP750 and part of CYP736Q	exploratory	S2.Q3.uf	96	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		97.8	results/local_trees/A_S1.treefile	support of the smallest clade with CYP736F, CYP736G and other sequences (all CYP71)	exploratory	gnet.S1a	97.8	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		97	results/local_trees/A_S1.treefile	support of the smallest clade with CYP736F, CYP736G and other sequences (all CYP71)	exploratory	gnet.S1u	97	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		97.6	results/local_trees/A_S2.treefile	support of the smallest clade with CYP736F, CYP736G and other sequences (all CYP71)	exploratory	gnet.S2a	97.6	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		99	results/local_trees/A_S2.treefile	support of the smallest clade with CYP736F, CYP736G and other sequences (all CYP71)	exploratory	gnet.S2u	99	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		0.08	results/local_trees/A_topology_tests.tsv	S2: logL of H1 minus logL of the unconstrained tree	exploratory	S2.H1gain	0.0775	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		16	results/local_trees/A_taxa.tsv	ids not in the strict reference	exploratory	tax.loose	16	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		304	figures/fig4b.tsv	tips	exploratory	tax.all	304	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		9	results/local_trees/A_taxa.tsv	of those, group 736	exploratory	tax.loose.736	9	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		3	results/local_trees/A_taxa.tsv	of those, group 750	exploratory	tax.loose.750	3	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		4	results/local_trees/A_taxa.tsv	of those, group out	exploratory	tax.loose.out	4	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		6	figures/fig4b.tsv	group or unreliable label: dbt	exploratory	tax.dbt	6	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		289	results/local_trees/A_strict_taxa.tsv	all	exploratory	st.all	289	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		100	results/local_trees/A_strict_S1.treefile	support of the clade 736Q+750	exploratory	st.S1.Q750.alrt	100	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		100	results/local_trees/A_strict_S1.treefile	support of the clade 736Q+750	exploratory	st.S1.Q750.uf	100	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		99.7	results/local_trees/A_strict_S2.treefile	support of the clade 736Q+750	exploratory	st.S2.Q750.alrt	99.7	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		100	results/local_trees/A_strict_S2.treefile	support of the clade 736Q+750	exploratory	st.S2.Q750.uf	100	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		21.2	results/local_trees/A_strict_S1.treefile	support of the clade 750	exploratory	st.S1.750.alrt	21.2	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		69	results/local_trees/A_strict_S1.treefile	support of the clade 750	exploratory	st.S1.750.uf	69	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		58.0	results/local_trees/A_strict_S2.treefile	support of the clade 750	exploratory	st.S2.750.alrt	58	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		96	results/local_trees/A_strict_S2.treefile	support of the clade 750	exploratory	st.S2.750.uf	96	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		0.002	results/local_trees/A_strict_topology_tests.tsv	S1 pre-specified H3	exploratory	st.AU.S1.H3	0.00182	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		0.043	results/local_trees/A_strict_topology_tests.tsv	S2 pre-specified H3	exploratory	st.AU.S2.H3	0.0425	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		0.154	results/local_trees/A_strict_topology_tests.tsv	S1 pre-specified H2b	exploratory	st.AU.S1.H2b	0.154	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		0.031	results/local_trees/A_strict_topology_tests.tsv	S2 pre-specified H2b	exploratory	st.AU.S2.H2b	0.0309	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		16	results/local_trees/A_strict_taxa.tsv	gone	exploratory	st.gone	16	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		1	results/local_trees/A_strict_taxa.tsv	new	exploratory	st.new	1	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		56.9%	figures/fig4c.tsv	median, 750A to 736Q	exploratory	id.750A.Q	56.8789	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		52.9%	figures/fig4c.tsv	median, 750A to other 750	exploratory	id.750A.750	52.9114	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		118	results/test_run/folds/order_*/calls.tsv	truth CYP750	descriptive (dataset or design)	750.n	118	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		33	results/test_run/folds/order_*/calls.tsv	M2, truth CYP750, right=1	exploratory	M2.750	33	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		92	results/test_run/folds/order_*/calls.tsv	M3, truth CYP750, right=1	exploratory	M3.750	92	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		93	results/test_run/folds/order_*/calls.tsv	M4, truth CYP750, right=1	exploratory	M4.750	93	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		22	results/test_run/folds/order_*/calls.tsv	truth CYP736, subfamily CYP736Q	descriptive (dataset or design)	Q.n	22	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		12	results/test_run/folds/order_*/calls.tsv	M4, CYP736Q called CYP750	exploratory	M4.Q.750	12	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		10	results/test_run/folds/order_*/calls.tsv	M4, CYP736Q, abstained	exploratory	M4.Q.abs	10	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		96.6%	results/test_run/folds/order_*/calls.tsv	M2, two families scored as one, mean of orders	exploratory	M2.merged.macro	96.6281	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		98.9%	results/test_run/folds/order_*/calls.tsv	M2, two families scored as one, pooled	exploratory	M2.merged.micro	98.8971	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		93.2%	results/test_run/folds/order_*/calls.tsv	M3, two families scored as one, mean of orders	exploratory	M3.merged.macro	93.2256	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		97.2%	results/test_run/folds/order_*/calls.tsv	M3, two families scored as one, pooled	exploratory	M3.merged.micro	97.2164	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		89.4%	results/test_run/folds/order_*/calls.tsv	M4, two families scored as one, mean of orders	exploratory	M4.merged.macro	89.3971	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		94.0%	results/test_run/folds/order_*/calls.tsv	M4, two families scored as one, pooled	exploratory	M4.merged.micro	94.0126	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		−3.4	results/test_run/folds/order_*/calls.tsv	M3 minus M2, merged scoring, bootstrap over orders, delta	exploratory	M3.mergeddiff.delta	-3.4025	ok
+Most best-hit errors lie on the boundary between CYP736 and CYP750		−7.2	results/test_run/folds/order_*/calls.tsv	M4 minus M2, merged scoring, bootstrap over orders, delta	exploratory	M4.mergeddiff.delta	-7.23105	ok
+A score gap helps to sort calls, but no cut-off is safe		130	results/test_run/folds/order_*/calls.tsv	M2 rows with known=0	descriptive (dataset or design)	main.absent	130	ok
+A score gap helps to sort calls, but no cut-off is safe		51	results/test_run/folds/order_*/calls.tsv	M2, known=0, ge40	exploratory	absent.ge40	51	ok
+A score gap helps to sort calls, but no cut-off is safe		45.5%	results/test_run/folds/order_*/calls.tsv	M2 pair errors, min identity	exploratory	pair.idmin	45.4927	ok
+A score gap helps to sort calls, but no cut-off is safe		61.7%	results/test_run/folds/order_*/calls.tsv	M2 pair errors, max identity	exploratory	pair.idmax	61.7155	ok
+A score gap helps to sort calls, but no cut-off is safe		79	results/test_run/folds/order_*/calls.tsv	M2_40 withheld, absent	prespecified	id40.absent	79	ok
+A score gap helps to sort calls, but no cut-off is safe		2	results/test_run/folds/order_*/calls.tsv	M2_40 withheld, known, minus correct calls lost	prespecified	id40.wrong	2	ok
+A score gap helps to sort calls, but no cut-off is safe		9	results/test_run/folds/order_*/calls.tsv	M2 hits minus M2_40 hits	prespecified	id40.lost	9	ok
+A score gap helps to sort calls, but no cut-off is safe		73	results/test_run/folds/order_*/calls.tsv	M2 wrong, known, identity >= 55	exploratory	wrong.ge55	73	ok
+A score gap helps to sort calls, but no cut-off is safe		128	results/test_run/folds/order_*/calls.tsv	M2, known: right=0 with a family called	exploratory	M2.wrong	128	ok
+A score gap helps to sort calls, but no cut-off is safe		1,467	results/test_run/folds/order_*/calls.tsv	M2 gap >= 0.2	exploratory	gap.hi.n	1467	ok
+A score gap helps to sort calls, but no cut-off is safe		72.1%	results/test_run/folds/order_*/calls.tsv	share of all main queries	exploratory	gap.hi.pct	72.1239	ok
+A score gap helps to sort calls, but no cut-off is safe		1,458	results/test_run/folds/order_*/calls.tsv	M2 gap >= 0.2, known	exploratory	gap.hi.known	1458	ok
+A score gap helps to sort calls, but no cut-off is safe		9	results/test_run/folds/order_*/calls.tsv	M2 gap >= 0.2, family absent	exploratory	gap.hi.absent	9	ok
+A score gap helps to sort calls, but no cut-off is safe		567	results/test_run/folds/order_*/calls.tsv	M2 gap < 0.2	exploratory	gap.lo.n	567	ok
+A score gap helps to sort calls, but no cut-off is safe		249	results/test_run/folds/order_*/calls.tsv	M2 gap < 0.2, not correct	exploratory	gap.lo.bad	249	ok
+A score gap helps to sort calls, but no cut-off is safe		43.9%	results/test_run/folds/order_*/calls.tsv	share	exploratory	gap.lo.pct	43.9153	ok
+A score gap helps to sort calls, but no cut-off is safe		166	results/test_run/folds/order_*/calls.tsv	M2 and M3 differ on the family	exploratory	dis.n	166	ok
+A score gap helps to sort calls, but no cut-off is safe		132	results/test_run/folds/order_*/calls.tsv	of those, M2 not correct	exploratory	dis.wrong	132	ok
+A score gap helps to sort calls, but no cut-off is safe		79.5%	results/test_run/folds/order_*/calls.tsv	share	exploratory	dis.pct	79.5181	ok
+A score gap helps to sort calls, but no cut-off is safe		1,868	results/test_run/folds/order_*/calls.tsv	M2 and M3 agree on the family	exploratory	agr.n	1868	ok
+A score gap helps to sort calls, but no cut-off is safe		126	results/test_run/folds/order_*/calls.tsv	of those, M2 not correct	exploratory	agr.wrong	126	ok
+A score gap helps to sort calls, but no cut-off is safe		6.7%	results/test_run/folds/order_*/calls.tsv	share	exploratory	agr.pct	6.74518	ok
+A score gap helps to sort calls, but no cut-off is safe		1,755	results/test_run/folds/gold_*/calls.tsv	marchantia, wheat, maize, citrus; M2 full, gap >= 0.2	exploratory	gap.gold.n	1755	ok
+A score gap helps to sort calls, but no cut-off is safe		9	results/test_run/folds/gold_*/calls.tsv	marchantia, wheat, maize, citrus; M2 full, not correct, gap >= 0.2	exploratory	hi.n	9	ok
+A score gap helps to sort calls, but no cut-off is safe		6	results/test_run/folds/gold_*/calls.tsv	of those, identity >= 70 and M2, M3, M4 agree	exploratory	con.n	6	ok
+A score gap helps to sort calls, but no cut-off is safe		9	results/test_run/folds/gold_*/calls.tsv	marchantia, wheat, maize, citrus; M2 full, not correct, gap >= 0.2	exploratory	hi.n	9	ok
+A score gap helps to sort calls, but no cut-off is safe		5	results/test_run/folds/gold_*/calls.tsv	of those, Marchantia	exploratory	con.M	5	ok
+A score gap helps to sort calls, but no cut-off is safe		74.1%	results/test_run/folds/gold_*/calls.tsv	min identity	exploratory	con.min	74.053	ok
+A score gap helps to sort calls, but no cut-off is safe		93.5%	results/test_run/folds/gold_*/calls.tsv	max identity	exploratory	con.max	93.5421	ok
+A score gap helps to sort calls, but no cut-off is safe		97.0%	data/named_records/sequences.fa	Mp5g01150.1 against H5_1497, ungapped, percent of H5_1497	exploratory	con.same	97	ok
+A score gap helps to sort calls, but no cut-off is safe		400	data/named_records/sequences.fa	length of H5_1497	exploratory	con.samelen	400	ok
+A score gap helps to sort calls, but no cut-off is safe		3	results/test_run/folds/gold_*/calls.tsv	the rest	exploratory	ordi.n	3	ok
+A score gap helps to sort calls, but no cut-off is safe		41.3%	results/test_run/folds/gold_*/calls.tsv	min identity	exploratory	ordi.min	41.3333	ok
+A score gap helps to sort calls, but no cut-off is safe		50.3%	results/test_run/folds/gold_*/calls.tsv	max identity	exploratory	ordi.max	50.3326	ok
+A score gap helps to sort calls, but no cut-off is safe		27	results/test_run/folds/gold_*/calls.tsv	CYP99 called CYP71	exploratory	wo.99	27	ok
+A score gap helps to sort calls, but no cut-off is safe		12	results/test_run/folds/gold_*/calls.tsv	CYP99 called CYP71 with gap >= 0.2	exploratory	wo.99hi	12	ok
+A score gap helps to sort calls, but no cut-off is safe		0.20	results/test_run/folds/gold_*/calls.tsv	median gap, CYP99	exploratory	wo.99.med	0.197479	ok
+A score gap helps to sort calls, but no cut-off is safe		1,117	results/test_run/folds/gold_*/calls.tsv	wheat, order removed, correct	exploratory	wo.right	1117	ok
+A score gap helps to sort calls, but no cut-off is safe		0.20	results/test_run/folds/gold_*/calls.tsv	median gap, correct calls	exploratory	wo.right.med	0.19697	ok
+A score gap helps to sort calls, but no cut-off is safe		50	results/p450atlas_check/results.tsv	rows	descriptive (dataset or design)	atlas.n	50	ok
+A score gap helps to sort calls, but no cut-off is safe		50	results/p450atlas_check/results.tsv	family and subfamily agree with the current name	descriptive (dataset or design)	atlas.agree	50	ok
+A score gap helps to sort calls, but no cut-off is safe		36	results/p450atlas_check/results.tsv	any hit with 100% identity	descriptive (dataset or design)	atlas.hit100	36	ok
+A score gap helps to sort calls, but no cut-off is safe		14	results/p450atlas_check/results.tsv	no hit with 100% identity	descriptive (dataset or design)	atlas.not100	14	ok
+A score gap helps to sort calls, but no cut-off is safe		89.3%	results/p450atlas_check/results.tsv	those: lowest identity to the entry of the same name	descriptive (dataset or design)	atlas.min	89.28	ok
+A score gap helps to sort calls, but no cut-off is safe		99.8%	results/p450atlas_check/results.tsv	those: highest identity to the entry of the same name	descriptive (dataset or design)	atlas.max	99.8	ok
+What limits the transfer of names		45.5	results/test_run/bootstrap.tsv	end M2 M1 delta	prespecified	M2M1.delta	45.5035	ok
+What limits the transfer of names		28.7	results/test_run/coverage_bootstrap.tsv	delta	prespecified	cov.delta	28.7227	ok
+Practical advice for naming P450s in a new species		8	results/reference_files/open_copies.tsv	angiosperm species, status open_exact	descriptive (dataset or design)	rf.angio.species	8	ok
+Practical advice for naming P450s in a new species		79.5%	results/test_run/folds/order_*/calls.tsv	share	exploratory	dis.pct	79.5181	ok
+Practical advice for naming P450s in a new species		6.7%	results/test_run/folds/order_*/calls.tsv	share	exploratory	agr.pct	6.74518	ok
+Practical advice for naming P450s in a new species		73	results/test_run/folds/order_*/calls.tsv	M2 wrong, known, identity >= 55	exploratory	wrong.ge55	73	ok
+Practical advice for naming P450s in a new species		128	results/test_run/folds/order_*/calls.tsv	M2, known: right=0 with a family called	exploratory	M2.wrong	128	ok
+Limitations		90.2%	results/test_run/folds/order_*/calls.tsv	Cupressales, source Hansen_gymnosperm, M2	exploratory	src.H.M2	90.1602	ok
+Limitations		90.0%	results/test_run/folds/order_*/calls.tsv	Cupressales, source Liao, M2	exploratory	src.L.M2	90	ok
+Limitations		1,920	data/named_records/records.tsv	source starts with Hansen, ids in data/splits/order_*.query.ids	descriptive (dataset or design)	n.hansen_main	1920	ok
+Limitations		2,034	figures/fig1c.tsv	step=test_compilation_main_11_orders	descriptive (dataset or design)	n.main	2034	ok
+Limitations		903	data/named_records/records.tsv	flag no_initial_M among main queries	descriptive (dataset or design)	n.noM	903	ok
+Limitations		2,034	figures/fig1c.tsv	step=test_compilation_main_11_orders	descriptive (dataset or design)	n.main	2034	ok
+Named sequences		158	data/named_records/records.tsv	ids starting with Fang_	descriptive (dataset or design)	dbt.fang	158	ok
+Named sequences		124	results/local_trees/fang_picea_check.tsv	rows	descriptive (dataset or design)	dbt.n	124	ok
+Named sequences		6,221	data/named_records/records.tsv	row count	descriptive (dataset or design)	n.records	6221	ok
+Named sequences		107	figures/fig1c.tsv	note of eligible_broad_reference	descriptive (dataset or design)	n.azolla	107	ok
+Genome-wide species		114	data/splits	gold_marchantia.query.ids	descriptive (dataset or design)	gold.marchantia.n	114	ok
+Genome-wide species		1,173	data/splits	gold_wheat.query.ids	descriptive (dataset or design)	gold.wheat.n	1173	ok
+Genome-wide species		251	data/splits	gold_maize.query.ids	descriptive (dataset or design)	gold.maize.n	251	ok
+Genome-wide species		271	data/splits	gold_citrus.query.ids	descriptive (dataset or design)	gold.citrus.n	271	ok
+Genome-wide species		154	data/splits	gold_aesculus.query.ids	descriptive (dataset or design)	gold.aesculus.n	154	ok
+Genome-wide species		479	data/splits	gold_conyza_bonariensis.query.ids	descriptive (dataset or design)	gold.conyza_bonariensis.n	479	ok
+Genome-wide species		2,664	figures/fig1c.tsv	step=genome_survey_records	descriptive (dataset or design)	n.survey	2664	ok
+Genome-wide species		222	figures/fig1c.tsv	genome_survey_records minus test_genome_wide	descriptive (dataset or design)	n.goldexcluded	222	ok
+Genome-wide species		170	figures/fig1c.tsv	step=genome_survey_excluded_short	descriptive (dataset or design)	n.gshort	170	ok
+Genome-wide species		48	figures/fig1c.tsv	step=genome_survey_excluded_name	descriptive (dataset or design)	n.gname	48	ok
+Genome-wide species		4	figures/fig1c.tsv	step=genome_survey_excluded_isoform	descriptive (dataset or design)	n.giso	4	ok
+Data splits		1,822	figures/fig2c.tsv	micro n_queries	descriptive (dataset or design)	cov.n	1822	ok
+Methods compared		118	results/test_run/folds/order_*/calls.tsv	code outside_tree	prespecified	M4.outside	118	ok
+Scoring and statistics		40	results/test_run/folds/*/calls.tsv	code no_second (all M3 fragments, family and clan equal to the truth)	prespecified	nosecond.n	40	ok
+Scoring and statistics		40	results/test_run/folds/*/calls.tsv	code no_second (all M3 fragments, family and clan equal to the truth)	prespecified	nosecond.n	40	ok
+Local trees		127	figures/fig4b.tsv	family CYP750	exploratory	tax.750	127	ok
+Local trees		22	results/test_run/folds/order_*/calls.tsv	truth CYP736, subfamily CYP736Q	descriptive (dataset or design)	Q.n	22	ok
+Local trees		123	figures/fig4b.tsv	CYP736 without 736Q	exploratory	tax.736other	123	ok
+Local trees		88	figures/fig4b.tsv	group or unreliable label: 736gym	exploratory	tax.736gym	88	ok
+Local trees		32	figures/fig4b.tsv	group or unreliable label: 736ang	exploratory	tax.736ang	32	ok
+Local trees		3	figures/fig4b.tsv	group or unreliable label: 736dbt	exploratory	tax.736dbt	3	ok
+Local trees		32	figures/fig4b.tsv	outgroup	exploratory	tax.out	32	ok
+Local trees		3	figures/fig4b.tsv	group or unreliable label: outdbt	exploratory	tax.outdbt	3	ok
+Local trees		6	figures/fig4b.tsv	group or unreliable label: dbt	exploratory	tax.dbt	6	ok
+Local trees		107	figures/fig1c.tsv	note of eligible_broad_reference	descriptive (dataset or design)	n.azolla	107	ok
+Local trees		49	data/named_records/eligibility.tsv	Azolla records with the misspelt name, clan 71	exploratory	az.71	49	ok
+Local trees		4	data/named_records/eligibility.tsv	of those, CYP981	exploratory	az.981	4	ok
+Local trees		32	figures/fig4b.tsv	outgroup	exploratory	tax.out	32	ok
+Local trees		0.57	results/local_trees/A_topology_tests.tsv	S1 pre-specified H1	exploratory	AU.S1.H1	0.566	ok
+Local trees		1.00	results/local_trees/A_topology_tests.tsv	S2 pre-specified H1	exploratory	AU.S2.H1	1	ok
+Local trees		1.1	results/local_trees/A_topology_tests.tsv	S1 pre-specified H2, p x 1e7	exploratory	AU.S1.H2m	1.14	ok
+Local trees		6.1	results/local_trees/A_topology_tests.tsv	S2 pre-specified H2, p x 1e5	exploratory	AU.S2.H2m	6.07	ok
+Local trees		0.017	results/local_trees/A_topology_tests.tsv	S1 pre-specified H2b	exploratory	AU.S1.H2b	0.0166	ok
+Local trees		0.058	results/local_trees/A_topology_tests.tsv	S2 pre-specified H2b	exploratory	AU.S2.H2b	0.058	ok
+Local trees		0.159	results/local_trees/A_topology_tests.tsv	S1 pre-specified H3	exploratory	AU.S1.H3	0.159	ok
+Local trees		0.032	results/local_trees/A_topology_tests.tsv	S2 pre-specified H3	exploratory	AU.S2.H3	0.0322	ok
+Local trees		0.58	results/local_trees/A_topology_tests.tsv	S1 post hoc, CYP736F/G free H1	exploratory	AU.S1.H1f	0.578	ok
+Local trees		1.00	results/local_trees/A_topology_tests.tsv	S2 post hoc, CYP736F/G free H1	exploratory	AU.S2.H1f	1	ok
+Local trees		0.013	results/local_trees/A_topology_tests.tsv	S1 post hoc, CYP736F/G free H2s	exploratory	AU.S1.H2s	0.0133	ok
+Local trees		0.045	results/local_trees/A_topology_tests.tsv	S2 post hoc, CYP736F/G free H2s	exploratory	AU.S2.H2s	0.0449	ok
+Local trees		0.005	results/local_trees/A_topology_tests.tsv	S1 post hoc, CYP736F/G free H2bs	exploratory	AU.S1.H2bs	0.00475	ok
+Local trees		0.028	results/local_trees/A_topology_tests.tsv	S2 post hoc, CYP736F/G free H2bs	exploratory	AU.S2.H2bs	0.028	ok
+Local trees		0.154	results/local_trees/A_topology_tests.tsv	S1 post hoc, CYP736F/G free H3s	exploratory	AU.S1.H3s	0.154	ok
+Local trees		0.046	results/local_trees/A_topology_tests.tsv	S2 post hoc, CYP736F/G free H3s	exploratory	AU.S2.H3s	0.0456	ok
+Local trees		289	results/local_trees/A_strict_taxa.tsv	all	exploratory	st.all	289	ok
+Local trees		124	results/local_trees/A_strict_taxa.tsv	750	exploratory	st.750	124	ok
+Local trees		22	results/local_trees/A_strict_taxa.tsv	Q	exploratory	st.Q	22	ok
+Local trees		114	results/local_trees/A_strict_taxa.tsv	736other	exploratory	st.736other	114	ok
+Local trees		29	results/local_trees/A_strict_taxa.tsv	out	exploratory	st.out	29	ok
+Local trees		1.00	results/local_trees/A_strict_topology_tests.tsv	S1 pre-specified H1	exploratory	st.AU.S1.H1	1	ok
+Local trees		1.00	results/local_trees/A_strict_topology_tests.tsv	S2 pre-specified H1	exploratory	st.AU.S2.H1	1	ok
+Local trees		0.154	results/local_trees/A_strict_topology_tests.tsv	S1 pre-specified H2b	exploratory	st.AU.S1.H2b	0.154	ok
+Local trees		0.031	results/local_trees/A_strict_topology_tests.tsv	S2 pre-specified H2b	exploratory	st.AU.S2.H2b	0.0309	ok
+Local trees		0.002	results/local_trees/A_strict_topology_tests.tsv	S1 pre-specified H3	exploratory	st.AU.S1.H3	0.00182	ok
+Local trees		0.043	results/local_trees/A_strict_topology_tests.tsv	S2 pre-specified H3	exploratory	st.AU.S2.H3	0.0425	ok
+Local trees		0.004	results/local_trees/A_strict_topology_tests.tsv	S1 post hoc, CYP736F/G free H3s	exploratory	st.AU.S1.H3s	0.00372	ok
+Local trees		0.037	results/local_trees/A_strict_topology_tests.tsv	S2 post hoc, CYP736F/G free H3s	exploratory	st.AU.S2.H3s	0.0372	ok
+Reference sequences for reuse		63	results/reference_files/open_copies.tsv	database GenBank nucleotide	descriptive (dataset or design)	rf.translated	63	ok
+Reference sequences for reuse		196	results/reference_files/open_copies.tsv	database UniParc	descriptive (dataset or design)	rf.uniparc	196	ok
+Reference sequences for reuse		178	results/reference_files/open_copies.tsv	copy is filed under another species or TaxID	descriptive (dataset or design)	rf.othertaxon	178	ok
+Reference sequences for reuse		197	results/reference_files/open_copies.tsv	other status, from the two Homepage files without a known address	descriptive (dataset or design)	rf.unlinked	197	ok
+Reference sequences for reuse		122	results/reference_files/open_copies.tsv	of those, not in still_missing.tsv	descriptive (dataset or design)	rf.older	122	ok
+Reference sequences for reuse		75	results/reference_files/still_missing.tsv	rows	descriptive (dataset or design)	rf.left	75	ok
+Reference sequences for reuse		6	results/reference_files/still_missing.tsv	Arabidopsis thaliana	descriptive (dataset or design)	rf.left.ath	6	ok
+Reference sequences for reuse		69	results/reference_files/still_missing.tsv	Oryza sativa	descriptive (dataset or design)	rf.left.osa	69	ok
+Declarations		3,176	results/reference_files/open_copies.tsv	status open_exact	descriptive (dataset or design)	rf.public	3176	ok
+Declarations		4,603	figures/fig1c.tsv	step=strict_reference	descriptive (dataset or design)	n.strict	4603	ok
+Declarations		1,427	results/reference_files/open_copies.tsv	other status	descriptive (dataset or design)	rf.absent	1427	ok
+Declarations		1,352	results/reference_files/open_copies.tsv	other status, not in still_missing.tsv	descriptive (dataset or design)	rf.fetched	1352	ok
+Declarations		75	results/reference_files/still_missing.tsv	rows	descriptive (dataset or design)	rf.left	75	ok
+Figure legends		4,603	figures/fig1c.tsv	step=strict_reference	descriptive (dataset or design)	n.strict	4603	ok
+Figure legends		36	data/splits/development.ids	development records not in the strict reference	descriptive (dataset or design)	n.devextra	36	ok
+Figure legends		2,127	figures/fig1c.tsv	step=development_in_strict_reference	descriptive (dataset or design)	n.devstrict	2127	ok
+Figure legends		2,441	figures/fig1c.tsv	step=test_compilation	descriptive (dataset or design)	n.comp	2441	ok
+Figure legends		35	figures/fig1c.tsv	step=of_which_gold_species	descriptive (dataset or design)	n.goldref	35	ok
+Figure legends		36	data/splits/development.ids	development records not in the strict reference	descriptive (dataset or design)	n.devextra	36	ok
+Figure legends		2,664	figures/fig1c.tsv	step=genome_survey_records	descriptive (dataset or design)	n.survey	2664	ok
+Figure legends		222	figures/fig1c.tsv	genome_survey_records minus test_genome_wide	descriptive (dataset or design)	n.goldexcluded	222	ok
+Figure legends		45.5	results/test_run/bootstrap.tsv	end M2 M1 delta	prespecified	M2M1.delta	45.5035	ok
+Figure legends		35.5	results/test_run/bootstrap.tsv	end M2 M1 lo	prespecified	M2M1.lo	35.4697	ok
+Figure legends		55.3	results/test_run/bootstrap.tsv	end M2 M1 hi	prespecified	M2M1.hi	55.3095	ok
+Figure legends		−2.2	results/test_run/bootstrap.tsv	known M3 M2 delta	prespecified	M3M2.delta	-2.1788	ok
+Figure legends		−6.5	results/test_run/bootstrap.tsv	known M3 M2 lo	prespecified	M3M2.lo	-6.48335	ok
+Figure legends		1.8	results/test_run/bootstrap.tsv	known M3 M2 hi	prespecified	M3M2.hi	1.7762	ok
+Figure legends		−5.6	results/test_run/bootstrap.tsv	known M4 M2 delta	prespecified	M4M2.delta	-5.58179	ok
+Figure legends		−11.1	results/test_run/bootstrap.tsv	known M4 M2 lo	prespecified	M4M2.lo	-11.1205	ok
+Figure legends		−0.9	results/test_run/bootstrap.tsv	known M4 M2 hi	prespecified	M4M2.hi	-0.893437	ok
+Figure legends		2.0	results/test_run/folds/gold_*/calls.tsv	largest change of an M3 fragment value when no_second is corrected	exploratory	nosecond.shift	1.9802	ok
+Figure legends		6	figures/fig4b.tsv	group or unreliable label: dbt	exploratory	tax.dbt	6	ok
+Figure legends		88	figures/fig4b.tsv	group or unreliable label: 736gym	exploratory	tax.736gym	88	ok
+Figure legends		29	figures/fig4b.tsv	outgroup without unreliable labels	exploratory	tax.outok	29	ok
+Figure legends		3	figures/fig4b.tsv	CYP736F and CYP736G	exploratory	tax.fg	3	ok
+Figure legends		3	figures/fig4b.tsv	CYP71 without unreliable labels	exploratory	tax.71ok	3	ok
+Figure legends		100	results/local_trees/analysis.txt	regex \n   Q\+750: n=\d+ clade SH-aLRT ([\d.]+) UFBoot ([\d.]+)	exploratory	S1.Q750.alrt	100	ok
+Figure legends		100	results/local_trees/analysis.txt	regex \n   Q\+750: n=\d+ clade SH-aLRT ([\d.]+) UFBoot ([\d.]+)	exploratory	S1.Q750.uf	100	ok
+Figure legends		99.7	results/local_trees/analysis.txt	regex \n   Q\+750: n=\d+ clade SH-aLRT ([\d.]+) UFBoot ([\d.]+)	exploratory	S2.Q750.alrt	99.7	ok
+Figure legends		100	results/local_trees/analysis.txt	regex \n   Q\+750: n=\d+ clade SH-aLRT ([\d.]+) UFBoot ([\d.]+)	exploratory	S2.Q750.uf	100	ok
+Figure legends		0.159	results/local_trees/A_topology_tests.tsv	S1 pre-specified H3	exploratory	AU.S1.H3	0.159	ok
+Figure legends		0.032	results/local_trees/A_topology_tests.tsv	S2 pre-specified H3	exploratory	AU.S2.H3	0.0322	ok
+Figure legends		0.002	results/local_trees/A_strict_topology_tests.tsv	S1 pre-specified H3	exploratory	st.AU.S1.H3	0.00182	ok
+Figure legends		0.043	results/local_trees/A_strict_topology_tests.tsv	S2 pre-specified H3	exploratory	st.AU.S2.H3	0.0425	ok
+Figure legends		67	figures/fig4c.tsv	queries of group other 736	exploratory	c.other	67	ok
+Figure legends		88	figures/fig4b.tsv	group or unreliable label: 736gym	exploratory	tax.736gym	88	ok
+Figure legends		21	figures/fig4b.tsv	736_gym from Ginkgo	exploratory	c.ginkgo	21	ok
+Figure legends		130	results/test_run/folds/order_*/calls.tsv	M2 rows with known=0	descriptive (dataset or design)	main.absent	130	ok
+Figure legends		4	figures/fig5b.tsv	errors there	exploratory	spike.gap.err	4	ok
+Figure legends		205	figures/fig5b.tsv	genome-wide, gap: accepted at the highest equal-weight risk	exploratory	spike.gap.n	205	ok
+Figure legends		2	figures/fig5b.tsv	errors there	exploratory	spike.identity.err	2	ok
+Figure legends		39	figures/fig5b.tsv	genome-wide, identity: accepted at the highest equal-weight risk	exploratory	spike.identity.n	39	ok
+Figure legends		5	results/test_run/folds/gold_*/calls.tsv	of those, Marchantia	exploratory	con.M	5	ok
+Additional files		124	results/local_trees/fang_picea_check.tsv	rows	descriptive (dataset or design)	dbt.n	124	ok
+Additional files		40	results/test_run/folds/*/calls.tsv	code no_second (all M3 fragments, family and clan equal to the truth)	prespecified	nosecond.n	40	ok

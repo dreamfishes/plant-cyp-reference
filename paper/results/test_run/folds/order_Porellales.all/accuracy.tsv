@@ -1,0 +1,6 @@
+input	fold	method	n	K	U	coverage	clan_hits	clan_acc	hits	end_acc	known_acc	known_errors	own_K	own_acc	fallback_hits	fallback_clan_hits
+full	order_Porellales.all	M1	51	51	0	1.0	51	1.0	18	0.35294117647058826	0.35294117647058826	33	18	1.0	18	51
+full	order_Porellales.all	M2	51	51	0	1.0	51	1.0	51	1.0	1.0	0	51	1.0	51	51
+full	order_Porellales.all	M2_40	51	51	0	1.0	51	1.0	51	1.0	1.0	0	51	1.0	51	51
+full	order_Porellales.all	M3	51	51	0	1.0	51	1.0	51	1.0	1.0	0	51	1.0	51	51
+full	order_Porellales.all	M4	51	51	0	1.0	51	1.0	47	0.9215686274509803	0.9215686274509803	4	51	0.9215686274509803	47	51

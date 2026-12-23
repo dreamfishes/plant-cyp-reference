@@ -1,0 +1,576 @@
+id	file	headers	strict_headers	normalized_headers	only_landing_flag
+Ath_CYP51G1	data/raw/exp04/ath_compare.html	288	1	1	0
+Ath_CYP51G2	data/raw/exp04/ath_compare.html	288	2	2	0
+Ath_CYP701A3	data/raw/exp04/ath_compare.html	288	202	202	0
+Ath_CYP702A1	data/raw/exp04/ath_compare.html	288	203	203	0
+Ath_CYP702A2	data/raw/exp04/ath_compare.html	288	204	204	0
+Ath_CYP702A3	data/raw/exp04/ath_compare.html	288	205	205	0
+Ath_CYP702A5	data/raw/exp04/ath_compare.html	288	207	207	0
+Ath_CYP702A6	data/raw/exp04/ath_compare.html	288	208	208	0
+Ath_CYP702A8	data/raw/exp04/ath_compare.html	288	210	210	0
+Ath_CYP703A2	data/raw/exp04/ath_compare.html	288	211	211	0
+Ath_CYP704A1	data/raw/exp04/ath_compare.html	288	212	212	0
+Ath_CYP704A2	data/raw/exp04/ath_compare.html	288	213	213	0
+Ath_CYP704B1	data/raw/exp04/ath_compare.html	288	214	214	0
+Ath_CYP705A1	data/raw/exp04/ath_compare.html	288	215	215	0
+Ath_CYP705A12	data/raw/exp04/ath_compare.html	288	225	225	0
+Ath_CYP705A13	data/raw/exp04/ath_compare.html	288	226	226	0
+Ath_CYP705A15	data/raw/exp04/ath_compare.html	288	228	228	0
+Ath_CYP705A16	data/raw/exp04/ath_compare.html	288	229	229	0
+Ath_CYP705A18	data/raw/exp04/ath_compare.html	288	231	231	0
+Ath_CYP705A19	data/raw/exp04/ath_compare.html	288	232	232	0
+Ath_CYP705A2	data/raw/exp04/ath_compare.html	288	216	216	0
+Ath_CYP705A20	data/raw/exp04/ath_compare.html	288	233	233	0
+Ath_CYP705A21	data/raw/exp04/ath_compare.html	288	234	234	0
+Ath_CYP705A22	data/raw/exp04/ath_compare.html	288	235	235	0
+Ath_CYP705A23	data/raw/exp04/ath_compare.html	288	236	236	0
+Ath_CYP705A24	data/raw/exp04/ath_compare.html	288	237	237	0
+Ath_CYP705A25	data/raw/exp04/ath_compare.html	288	238	238	0
+Ath_CYP705A27	data/raw/exp04/ath_compare.html	288	240	240	0
+Ath_CYP705A28	data/raw/exp04/ath_compare.html	288	241	241	0
+Ath_CYP705A3	data/raw/exp04/ath_compare.html	288	217	217	0
+Ath_CYP705A30	data/raw/exp04/ath_compare.html	288	243	243	0
+Ath_CYP705A32	data/raw/exp04/ath_compare.html	288	245	245	0
+Ath_CYP705A33	data/raw/exp04/ath_compare.html	288	246	246	0
+Ath_CYP705A34	data/raw/exp04/ath_compare.html	288	247	247	0
+Ath_CYP705A4	data/raw/exp04/ath_compare.html	288			0
+Ath_CYP705A5	data/raw/exp04/ath_compare.html	288	219	219	0
+Ath_CYP705A6	data/raw/exp04/ath_compare.html	288	220	220	0
+Ath_CYP705A8	data/raw/exp04/ath_compare.html	288	221	221	0
+Ath_CYP705A9	data/raw/exp04/ath_compare.html	288	222	222	0
+Ath_CYP706A1	data/raw/exp04/ath_compare.html	288	248	248	0
+Ath_CYP706A2	data/raw/exp04/ath_compare.html	288	249	249	0
+Ath_CYP706A3	data/raw/exp04/ath_compare.html	288	250	250	0
+Ath_CYP706A4	data/raw/exp04/ath_compare.html	288	251	251	0
+Ath_CYP706A5	data/raw/exp04/ath_compare.html	288	252	252	0
+Ath_CYP706A6	data/raw/exp04/ath_compare.html	288	253	253	0
+Ath_CYP706A7	data/raw/exp04/ath_compare.html	288	254	254	0
+Ath_CYP707A1	data/raw/exp04/ath_compare.html	288	255	255	0
+Ath_CYP707A2	data/raw/exp04/ath_compare.html	288	256	256	0
+Ath_CYP707A3	data/raw/exp04/ath_compare.html	288	257	257	0
+Ath_CYP707A4	data/raw/exp04/ath_compare.html	288	258	258	0
+Ath_CYP708A1	data/raw/exp04/ath_compare.html	288		259	0
+Ath_CYP708A2	data/raw/exp04/ath_compare.html	288	263	263	0
+Ath_CYP708A3	data/raw/exp04/ath_compare.html	288	264	264	0
+Ath_CYP708A4	data/raw/exp04/ath_compare.html	288	265	265	0
+Ath_CYP709B1	data/raw/exp04/ath_compare.html	288	266	266	0
+Ath_CYP709B2	data/raw/exp04/ath_compare.html	288	267	267	0
+Ath_CYP709B3	data/raw/exp04/ath_compare.html	288	268	268	0
+Ath_CYP710A1	data/raw/exp04/ath_compare.html	288	269	269	0
+Ath_CYP710A2	data/raw/exp04/ath_compare.html	288	270	270	0
+Ath_CYP710A3	data/raw/exp04/ath_compare.html	288	271	271	0
+Ath_CYP710A4	data/raw/exp04/ath_compare.html	288	272	272	0
+Ath_CYP711	data/raw/exp04/ath_compare.html	288	273	273	0
+Ath_CYP712A1	data/raw/exp04/ath_compare.html	288	274	274	0
+Ath_CYP712A2	data/raw/exp04/ath_compare.html	288	275	275	0
+Ath_CYP714A1	data/raw/exp04/ath_compare.html	288	276	276	0
+Ath_CYP714A2	data/raw/exp04/ath_compare.html	288	277	277	0
+Ath_CYP715A1	data/raw/exp04/ath_compare.html	288	278	278	0
+Ath_CYP716A1	data/raw/exp04/ath_compare.html	288	279	279	0
+Ath_CYP716A2	data/raw/exp04/ath_compare.html	288	280	280	0
+Ath_CYP718	data/raw/exp04/ath_compare.html	288	281	281	0
+Ath_CYP71A12	data/raw/exp04/ath_compare.html	288	3	3	0
+Ath_CYP71A13	data/raw/exp04/ath_compare.html	288	4	4	0
+Ath_CYP71A14	data/raw/exp04/ath_compare.html	288	5	5	0
+Ath_CYP71A15	data/raw/exp04/ath_compare.html	288	6	6	0
+Ath_CYP71A16	data/raw/exp04/ath_compare.html	288	7	7	0
+Ath_CYP71A18	data/raw/exp04/ath_compare.html	288	9	9	0
+Ath_CYP71A19	data/raw/exp04/ath_compare.html	288	10	10	0
+Ath_CYP71A20	data/raw/exp04/ath_compare.html	288	11	11	0
+Ath_CYP71A21	data/raw/exp04/ath_compare.html	288	12	12	0
+Ath_CYP71A22	data/raw/exp04/ath_compare.html	288	13	13	0
+Ath_CYP71A23	data/raw/exp04/ath_compare.html	288	14	14	0
+Ath_CYP71A24	data/raw/exp04/ath_compare.html	288	15	15	0
+Ath_CYP71A25	data/raw/exp04/ath_compare.html	288	16	16	0
+Ath_CYP71A26	data/raw/exp04/ath_compare.html	288	17	17	0
+Ath_CYP71A27	data/raw/exp04/ath_compare.html	288	18	18	0
+Ath_CYP71A28	data/raw/exp04/ath_compare.html	288	19	19	0
+Ath_CYP71B10	data/raw/exp04/ath_compare.html	288	28	28	0
+Ath_CYP71B11	data/raw/exp04/ath_compare.html	288	29	29	0
+Ath_CYP71B12	data/raw/exp04/ath_compare.html	288	30	30	0
+Ath_CYP71B13	data/raw/exp04/ath_compare.html	288	31	31	0
+Ath_CYP71B14	data/raw/exp04/ath_compare.html	288	32	32	0
+Ath_CYP71B15	data/raw/exp04/ath_compare.html	288	33	33	0
+Ath_CYP71B16	data/raw/exp04/ath_compare.html	288	34	34	0
+Ath_CYP71B17	data/raw/exp04/ath_compare.html	288	35	35	0
+Ath_CYP71B18	data/raw/exp04/ath_compare.html	288	36	36	0
+Ath_CYP71B19	data/raw/exp04/ath_compare.html	288	38	38	0
+Ath_CYP71B2	data/raw/exp04/ath_compare.html	288	20	20	0
+Ath_CYP71B20	data/raw/exp04/ath_compare.html	288	39	39	0
+Ath_CYP71B21	data/raw/exp04/ath_compare.html	288	40	40	0
+Ath_CYP71B22	data/raw/exp04/ath_compare.html	288	41	41	0
+Ath_CYP71B23	data/raw/exp04/ath_compare.html	288	42	42	0
+Ath_CYP71B24	data/raw/exp04/ath_compare.html	288	43	43	0
+Ath_CYP71B25	data/raw/exp04/ath_compare.html	288	44	44	0
+Ath_CYP71B26	data/raw/exp04/ath_compare.html	288	45	45	0
+Ath_CYP71B27	data/raw/exp04/ath_compare.html	288	46	46	0
+Ath_CYP71B28	data/raw/exp04/ath_compare.html	288	47	47	0
+Ath_CYP71B29	data/raw/exp04/ath_compare.html	288	49	49	0
+Ath_CYP71B3	data/raw/exp04/ath_compare.html	288	21	21	0
+Ath_CYP71B31	data/raw/exp04/ath_compare.html	288	51	51	0
+Ath_CYP71B32	data/raw/exp04/ath_compare.html	288		52	0
+Ath_CYP71B33	data/raw/exp04/ath_compare.html	288		53	0
+Ath_CYP71B34	data/raw/exp04/ath_compare.html	288			0
+Ath_CYP71B35	data/raw/exp04/ath_compare.html	288	55	55	0
+Ath_CYP71B36	data/raw/exp04/ath_compare.html	288	56	56	0
+Ath_CYP71B37	data/raw/exp04/ath_compare.html	288	57	57	0
+Ath_CYP71B38	data/raw/exp04/ath_compare.html	288	58	58	0
+Ath_CYP71B4	data/raw/exp04/ath_compare.html	288	22	22	0
+Ath_CYP71B5	data/raw/exp04/ath_compare.html	288	23	23	0
+Ath_CYP71B6	data/raw/exp04/ath_compare.html	288	24	24	0
+Ath_CYP71B7	data/raw/exp04/ath_compare.html	288	25	25	0
+Ath_CYP71B8	data/raw/exp04/ath_compare.html	288	26	26	0
+Ath_CYP71B9	data/raw/exp04/ath_compare.html	288	27	27	0
+Ath_CYP720	data/raw/exp04/ath_compare.html	288	282	282	0
+Ath_CYP721	data/raw/exp04/ath_compare.html	288	283	283	0
+Ath_CYP722A1	data/raw/exp04/ath_compare.html	288			0
+Ath_CYP724A1	data/raw/exp04/ath_compare.html	288	285	285	0
+Ath_CYP72A10	data/raw/exp04/ath_compare.html	288	62	62	0
+Ath_CYP72A11	data/raw/exp04/ath_compare.html	288	63	63	0
+Ath_CYP72A13	data/raw/exp04/ath_compare.html	288	65	65	0
+Ath_CYP72A14	data/raw/exp04/ath_compare.html	288	66	66	0
+Ath_CYP72A15	data/raw/exp04/ath_compare.html	288	67	67	0
+Ath_CYP72A7	data/raw/exp04/ath_compare.html	288	59	59	0
+Ath_CYP72A8	data/raw/exp04/ath_compare.html	288	60	60	0
+Ath_CYP72A9	data/raw/exp04/ath_compare.html	288	61	61	0
+Ath_CYP72C1	data/raw/exp04/ath_compare.html	288			0
+Ath_CYP734A1	data/raw/exp04/ath_compare.html	288	286	286	0
+Ath_CYP735A1	data/raw/exp04/ath_compare.html	288			0
+Ath_CYP735A2	data/raw/exp04/ath_compare.html	288	288	288	0
+Ath_CYP73A5	data/raw/exp04/ath_compare.html	288	71	71	0
+Ath_CYP74A	data/raw/exp04/ath_compare.html	288	72	72	0
+Ath_CYP74B2	data/raw/exp04/ath_compare.html	288	73	73	0
+Ath_CYP75B1	data/raw/exp04/ath_compare.html	288	74	74	0
+Ath_CYP76C1	data/raw/exp04/ath_compare.html	288	75	75	0
+Ath_CYP76C2	data/raw/exp04/ath_compare.html	288	76	76	0
+Ath_CYP76C3	data/raw/exp04/ath_compare.html	288	77	77	0
+Ath_CYP76C4	data/raw/exp04/ath_compare.html	288	78	78	0
+Ath_CYP76C5	data/raw/exp04/ath_compare.html	288	79	79	0
+Ath_CYP76C6	data/raw/exp04/ath_compare.html	288	80	80	0
+Ath_CYP76C7	data/raw/exp04/ath_compare.html	288	81	81	0
+Ath_CYP76G1	data/raw/exp04/ath_compare.html	288	83	83	0
+Ath_CYP77A4	data/raw/exp04/ath_compare.html	288	84	84	0
+Ath_CYP77A6	data/raw/exp04/ath_compare.html	288	86	86	0
+Ath_CYP77A7	data/raw/exp04/ath_compare.html	288	87	87	0
+Ath_CYP77A9	data/raw/exp04/ath_compare.html	288	89	89	0
+Ath_CYP77B1	data/raw/exp04/ath_compare.html	288	90	90	0
+Ath_CYP78A10	data/raw/exp04/ath_compare.html	288	96	96	0
+Ath_CYP78A5	data/raw/exp04/ath_compare.html	288	91	91	0
+Ath_CYP78A6	data/raw/exp04/ath_compare.html	288	92	92	0
+Ath_CYP78A7	data/raw/exp04/ath_compare.html	288	93	93	0
+Ath_CYP78A8	data/raw/exp04/ath_compare.html	288	94	94	0
+Ath_CYP78A9	data/raw/exp04/ath_compare.html	288	95	95	0
+Ath_CYP79A2	data/raw/exp04/ath_compare.html	288		97	0
+Ath_CYP79B2	data/raw/exp04/ath_compare.html	288	100	100	0
+Ath_CYP79B3	data/raw/exp04/ath_compare.html	288	101	101	0
+Ath_CYP79C1	data/raw/exp04/ath_compare.html	288	103	103	0
+Ath_CYP79C2	data/raw/exp04/ath_compare.html	288	104	104	0
+Ath_CYP79F1	data/raw/exp04/ath_compare.html	288	107	107	0
+Ath_CYP79F2	data/raw/exp04/ath_compare.html	288	109	109	0
+Ath_CYP81D1	data/raw/exp04/ath_compare.html	288	110	110	0
+Ath_CYP81D10	data/raw/exp04/ath_compare.html	288		118	0
+Ath_CYP81D11	data/raw/exp04/ath_compare.html	288	119	119	0
+Ath_CYP81D2	data/raw/exp04/ath_compare.html	288	111	111	0
+Ath_CYP81D3	data/raw/exp04/ath_compare.html	288	112	112	0
+Ath_CYP81D4	data/raw/exp04/ath_compare.html	288	113	113	0
+Ath_CYP81D5	data/raw/exp04/ath_compare.html	288	114	114	0
+Ath_CYP81D6	data/raw/exp04/ath_compare.html	288	115	115	0
+Ath_CYP81D7	data/raw/exp04/ath_compare.html	288	116	116	0
+Ath_CYP81D8	data/raw/exp04/ath_compare.html	288	117	117	0
+Ath_CYP81F1	data/raw/exp04/ath_compare.html	288	120	120	0
+Ath_CYP81F2	data/raw/exp04/ath_compare.html	288	121	121	0
+Ath_CYP81F3	data/raw/exp04/ath_compare.html	288	122	122	0
+Ath_CYP81F4	data/raw/exp04/ath_compare.html	288	123	123	0
+Ath_CYP81G1	data/raw/exp04/ath_compare.html	288	124	124	0
+Ath_CYP81H1	data/raw/exp04/ath_compare.html	288	125	125	0
+Ath_CYP81K1	data/raw/exp04/ath_compare.html	288	126	126	0
+Ath_CYP81K2	data/raw/exp04/ath_compare.html	288	127	127	0
+Ath_CYP82C2	data/raw/exp04/ath_compare.html	288	128	128	0
+Ath_CYP82C3	data/raw/exp04/ath_compare.html	288	129	129	0
+Ath_CYP82C4	data/raw/exp04/ath_compare.html	288	130	130	0
+Ath_CYP82F1	data/raw/exp04/ath_compare.html	288	131	131	0
+Ath_CYP82G1	data/raw/exp04/ath_compare.html	288		132	0
+Ath_CYP83A1	data/raw/exp04/ath_compare.html	288	133	133	0
+Ath_CYP83A2	data/raw/exp04/ath_compare.html	288	134	134	0
+Ath_CYP84A1	data/raw/exp04/ath_compare.html	288	135	135	0
+Ath_CYP84A4	data/raw/exp04/ath_compare.html	288	136	136	0
+Ath_CYP85A1	data/raw/exp04/ath_compare.html	288	137	137	0
+Ath_CYP85A2	data/raw/exp04/ath_compare.html	288	138	138	0
+Ath_CYP86A1	data/raw/exp04/ath_compare.html	288	139	139	0
+Ath_CYP86A2	data/raw/exp04/ath_compare.html	288	140	140	0
+Ath_CYP86A4	data/raw/exp04/ath_compare.html	288	141	141	0
+Ath_CYP86A7	data/raw/exp04/ath_compare.html	288	145	145	0
+Ath_CYP86A8	data/raw/exp04/ath_compare.html	288	146	146	0
+Ath_CYP86B1	data/raw/exp04/ath_compare.html	288	147	147	0
+Ath_CYP86B2	data/raw/exp04/ath_compare.html	288	148	148	0
+Ath_CYP86C1	data/raw/exp04/ath_compare.html	288	149	149	0
+Ath_CYP86C2	data/raw/exp04/ath_compare.html	288	150	150	0
+Ath_CYP86C3	data/raw/exp04/ath_compare.html	288	151	151	0
+Ath_CYP86C4	data/raw/exp04/ath_compare.html	288	152	152	0
+Ath_CYP87A2	data/raw/exp04/ath_compare.html	288	154	154	0
+Ath_CYP88A3	data/raw/exp04/ath_compare.html	288	156	156	0
+Ath_CYP88A4	data/raw/exp04/ath_compare.html	288	159	159	0
+Ath_CYP89A2	data/raw/exp04/ath_compare.html	288	160	160	0
+Ath_CYP89A3	data/raw/exp04/ath_compare.html	288	161	161	0
+Ath_CYP89A4	data/raw/exp04/ath_compare.html	288	162	162	0
+Ath_CYP89A5	data/raw/exp04/ath_compare.html	288	163	163	0
+Ath_CYP89A6	data/raw/exp04/ath_compare.html	288	164	164	0
+Ath_CYP89A7	data/raw/exp04/ath_compare.html	288	165	165	0
+Ath_CYP89A9	data/raw/exp04/ath_compare.html	288	166	166	0
+Ath_CYP90A1	data/raw/exp04/ath_compare.html	288	167	167	0
+Ath_CYP90B1	data/raw/exp04/ath_compare.html	288	168	168	0
+Ath_CYP90C1	data/raw/exp04/ath_compare.html	288	169	169	0
+Ath_CYP90D1	data/raw/exp04/ath_compare.html	288	170	170	0
+Ath_CYP93D1	data/raw/exp04/ath_compare.html	288	171	171	0
+Ath_CYP94B1	data/raw/exp04/ath_compare.html	288	172	172	0
+Ath_CYP94B2	data/raw/exp04/ath_compare.html	288	173	173	0
+Ath_CYP94B3	data/raw/exp04/ath_compare.html	288	174	174	0
+Ath_CYP94C1	data/raw/exp04/ath_compare.html	288	175	175	0
+Ath_CYP94D1	data/raw/exp04/ath_compare.html	288	176	176	0
+Ath_CYP94D2	data/raw/exp04/ath_compare.html	288	177	177	0
+Ath_CYP96A1	data/raw/exp04/ath_compare.html	288	179	179	0
+Ath_CYP96A10	data/raw/exp04/ath_compare.html	288	189	189	0
+Ath_CYP96A11	data/raw/exp04/ath_compare.html	288	190	190	0
+Ath_CYP96A12	data/raw/exp04/ath_compare.html	288	191	191	0
+Ath_CYP96A13	data/raw/exp04/ath_compare.html	288			0
+Ath_CYP96A15	data/raw/exp04/ath_compare.html	288	194	194	0
+Ath_CYP96A2	data/raw/exp04/ath_compare.html	288	180	180	0
+Ath_CYP96A3	data/raw/exp04/ath_compare.html	288	181	181	0
+Ath_CYP96A4	data/raw/exp04/ath_compare.html	288	182	182	0
+Ath_CYP96A5	data/raw/exp04/ath_compare.html	288	184	184	0
+Ath_CYP96A7	data/raw/exp04/ath_compare.html	288	186	186	0
+Ath_CYP96A8	data/raw/exp04/ath_compare.html	288	187	187	0
+Ath_CYP96A9	data/raw/exp04/ath_compare.html	288	188	188	0
+Ath_CYP97A3	data/raw/exp04/ath_compare.html	288			0
+Ath_CYP97B3	data/raw/exp04/ath_compare.html	288	196	196	0
+Ath_CYP97C1	data/raw/exp04/ath_compare.html	288	198	198	0
+Ath_CYP98A3	data/raw/exp04/ath_compare.html	288	199	199	0
+Ath_CYP98A8	data/raw/exp04/ath_compare.html	288	200	200	0
+Ath_CYP98A9	data/raw/exp04/ath_compare.html	288	201	201	0
+Osa_CYP51G1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP51G3	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP51H1	data/raw/exp05/nelson/japonicaseqs.html	341	3	3	1
+Osa_CYP51H3	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP51H4	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP51H5	data/raw/exp05/nelson/japonicaseqs.html	341	7	7	1
+Osa_CYP51H6	data/raw/exp05/nelson/japonicaseqs.html	341	4	4	1
+Osa_CYP51H7	data/raw/exp05/nelson/japonicaseqs.html	341		5	0
+Osa_CYP51H8	data/raw/exp05/nelson/japonicaseqs.html	341	6	6	1
+Osa_CYP51H9	data/raw/exp05/nelson/japonicaseqs.html	341	8	8	1
+Osa_CYP701A6	data/raw/exp05/nelson/japonicaseqs.html	341	189	189	0
+Osa_CYP701A7	data/raw/exp05/nelson/japonicaseqs.html	341	188	188	1
+Osa_CYP701A8	data/raw/exp05/nelson/japonicaseqs.html	341	183	183	1
+Osa_CYP701A9	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP703A3	data/raw/exp05/nelson/japonicaseqs.html	341	190	190	1
+Osa_CYP704A3	data/raw/exp05/nelson/japonicaseqs.html	341	312	312	1
+Osa_CYP704A4	data/raw/exp05/nelson/japonicaseqs.html	341	311	311	1
+Osa_CYP704A5	data/raw/exp05/nelson/japonicaseqs.html	341	313	313	1
+Osa_CYP704A6	data/raw/exp05/nelson/japonicaseqs.html	341	314	314	1
+Osa_CYP704A7	data/raw/exp05/nelson/japonicaseqs.html	341	315	315	1
+Osa_CYP704B2	data/raw/exp05/nelson/japonicaseqs.html	341	295	295	1
+Osa_CYP706C1	data/raw/exp05/nelson/japonicaseqs.html	341	196	196	1
+Osa_CYP706C2	data/raw/exp05/nelson/japonicaseqs.html	341	195	195	1
+Osa_CYP706C3	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP706C4	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP707A5	data/raw/exp05/nelson/japonicaseqs.html	341	260	260	1
+Osa_CYP707A6	data/raw/exp05/nelson/japonicaseqs.html	341	261	261	1
+Osa_CYP709C10	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP709C11	data/raw/exp05/nelson/japonicaseqs.html	341	221	221	1
+Osa_CYP709C4	data/raw/exp05/nelson/japonicaseqs.html	341	197	197	1
+Osa_CYP709C5	data/raw/exp05/nelson/japonicaseqs.html	341	198	198	1
+Osa_CYP709C6	data/raw/exp05/nelson/japonicaseqs.html	341		199	0
+Osa_CYP709C8	data/raw/exp05/nelson/japonicaseqs.html	341	201	201	1
+Osa_CYP709C9	data/raw/exp05/nelson/japonicaseqs.html	341	203	203	1
+Osa_CYP709D1	data/raw/exp05/nelson/japonicaseqs.html	341	233	233	1
+Osa_CYP709E1	data/raw/exp05/nelson/japonicaseqs.html	341	230	230	1
+Osa_CYP709E2	data/raw/exp05/nelson/japonicaseqs.html	341		234	0
+Osa_CYP709E3	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP710A5	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP710A6	data/raw/exp05/nelson/japonicaseqs.html	341	322	322	1
+Osa_CYP710A7	data/raw/exp05/nelson/japonicaseqs.html	341	323	323	1
+Osa_CYP710A8	data/raw/exp05/nelson/japonicaseqs.html	341	332	332	1
+Osa_CYP711A2	data/raw/exp05/nelson/japonicaseqs.html	341	333	333	1
+Osa_CYP711A3	data/raw/exp05/nelson/japonicaseqs.html	341	334	334	1
+Osa_CYP711A4	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP711A5	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP711A6	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP714B1	data/raw/exp05/nelson/japonicaseqs.html	341	236	236	1
+Osa_CYP714C1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP714C2	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP714C3	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP714D1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP715B1	data/raw/exp05/nelson/japonicaseqs.html	341	238	238	1
+Osa_CYP71AA2	data/raw/exp05/nelson/japonicaseqs.html	341	81	81	1
+Osa_CYP71AA3	data/raw/exp05/nelson/japonicaseqs.html	341	80	80	1
+Osa_CYP71AB1	data/raw/exp05/nelson/japonicaseqs.html	341	74	74	1
+Osa_CYP71AB2	data/raw/exp05/nelson/japonicaseqs.html	341	14	14	1
+Osa_CYP71AB3	data/raw/exp05/nelson/japonicaseqs.html	341	52	52	1
+Osa_CYP71AC1	data/raw/exp05/nelson/japonicaseqs.html	341	16	16	1
+Osa_CYP71AC2	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71AD1	data/raw/exp05/nelson/japonicaseqs.html	341	78	78	1
+Osa_CYP71AE1	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP71AE2	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71AF1	data/raw/exp05/nelson/japonicaseqs.html	341	15	15	1
+Osa_CYP71AK1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71AK2	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71C12	data/raw/exp05/nelson/japonicaseqs.html	341	58	58	1
+Osa_CYP71C14	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71C15	data/raw/exp05/nelson/japonicaseqs.html	341	61	61	1
+Osa_CYP71C16	data/raw/exp05/nelson/japonicaseqs.html	341	62	62	1
+Osa_CYP71C17	data/raw/exp05/nelson/japonicaseqs.html	341	63	63	1
+Osa_CYP71C18	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP71C19	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP71C20	data/raw/exp05/nelson/japonicaseqs.html	341	65	65	1
+Osa_CYP71C21	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71E4	data/raw/exp05/nelson/japonicaseqs.html	341	53	53	1
+Osa_CYP71E5	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71E6	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP71K1	data/raw/exp05/nelson/japonicaseqs.html	341	205	205	1
+Osa_CYP71K10	data/raw/exp05/nelson/japonicaseqs.html	341	25	25	1
+Osa_CYP71K11	data/raw/exp05/nelson/japonicaseqs.html	341	22	22	1
+Osa_CYP71K12	data/raw/exp05/nelson/japonicaseqs.html	341	23	23	1
+Osa_CYP71K3	data/raw/exp05/nelson/japonicaseqs.html	341	44	44	1
+Osa_CYP71K4	data/raw/exp05/nelson/japonicaseqs.html	341	45	45	1
+Osa_CYP71K5	data/raw/exp05/nelson/japonicaseqs.html	341	46	46	1
+Osa_CYP71K6	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71K8	data/raw/exp05/nelson/japonicaseqs.html	341	20	20	1
+Osa_CYP71K9	data/raw/exp05/nelson/japonicaseqs.html	341	21	21	1
+Osa_CYP71P1	data/raw/exp05/nelson/japonicaseqs.html	341	89	89	1
+Osa_CYP71Q1	data/raw/exp05/nelson/japonicaseqs.html	341	54	54	1
+Osa_CYP71Q2	data/raw/exp05/nelson/japonicaseqs.html	341	55	55	1
+Osa_CYP71R1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71S1	data/raw/exp05/nelson/japonicaseqs.html	341	34	34	1
+Osa_CYP71S2	data/raw/exp05/nelson/japonicaseqs.html	341	35	35	1
+Osa_CYP71T1	data/raw/exp05/nelson/japonicaseqs.html	341	327	327	1
+Osa_CYP71T2	data/raw/exp05/nelson/japonicaseqs.html	341	328	328	1
+Osa_CYP71T3	data/raw/exp05/nelson/japonicaseqs.html	341	329	329	1
+Osa_CYP71T4	data/raw/exp05/nelson/japonicaseqs.html	341	330	330	1
+Osa_CYP71T5	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71T7	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP71U2	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71U3	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP71V1	data/raw/exp05/nelson/japonicaseqs.html	341		176	0
+Osa_CYP71V2	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71V3	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71V4	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71V5	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71W1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71W3	data/raw/exp05/nelson/japonicaseqs.html	341	85	85	1
+Osa_CYP71W4	data/raw/exp05/nelson/japonicaseqs.html	341	84	84	1
+Osa_CYP71X10	data/raw/exp05/nelson/japonicaseqs.html	341	49	49	1
+Osa_CYP71X11	data/raw/exp05/nelson/japonicaseqs.html	341	50	50	1
+Osa_CYP71X12	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP71X14	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71X15	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71X2	data/raw/exp05/nelson/japonicaseqs.html	341	42	42	1
+Osa_CYP71X3	data/raw/exp05/nelson/japonicaseqs.html	341	41	41	1
+Osa_CYP71X4	data/raw/exp05/nelson/japonicaseqs.html	341	40	40	1
+Osa_CYP71X5	data/raw/exp05/nelson/japonicaseqs.html	341		39	0
+Osa_CYP71X7	data/raw/exp05/nelson/japonicaseqs.html	341	37	37	1
+Osa_CYP71X8	data/raw/exp05/nelson/japonicaseqs.html	341	47	47	1
+Osa_CYP71Y1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71Y3	data/raw/exp05/nelson/japonicaseqs.html	341	26	26	1
+Osa_CYP71Y4	data/raw/exp05/nelson/japonicaseqs.html	341	30	30	1
+Osa_CYP71Y5	data/raw/exp05/nelson/japonicaseqs.html	341	29	29	1
+Osa_CYP71Y6	data/raw/exp05/nelson/japonicaseqs.html	341	32	32	1
+Osa_CYP71Y7	data/raw/exp05/nelson/japonicaseqs.html	341	31	31	1
+Osa_CYP71Y8	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71Z1	data/raw/exp05/nelson/japonicaseqs.html	341	57	57	1
+Osa_CYP71Z2	data/raw/exp05/nelson/japonicaseqs.html	341	179	179	1
+Osa_CYP71Z3	data/raw/exp05/nelson/japonicaseqs.html	341	180	180	1
+Osa_CYP71Z4	data/raw/exp05/nelson/japonicaseqs.html	341	178	178	1
+Osa_CYP71Z5	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71Z6	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP71Z7	data/raw/exp05/nelson/japonicaseqs.html	341	111,181	111,181	1
+Osa_CYP71Z8	data/raw/exp05/nelson/japonicaseqs.html	341	177	177	1
+Osa_CYP721B1	data/raw/exp05/nelson/japonicaseqs.html	341	207	207	1
+Osa_CYP721B2	data/raw/exp05/nelson/japonicaseqs.html	341	208	208	1
+Osa_CYP722B1	data/raw/exp05/nelson/japonicaseqs.html	341	280	280	1
+Osa_CYP723A2	data/raw/exp05/nelson/japonicaseqs.html	341	152	152	1
+Osa_CYP723A3	data/raw/exp05/nelson/japonicaseqs.html	341	151	151	1
+Osa_CYP724B1	data/raw/exp05/nelson/japonicaseqs.html	341	264	264	1
+Osa_CYP727A1	data/raw/exp05/nelson/japonicaseqs.html	341	336	336	1
+Osa_CYP728A1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP728B1	data/raw/exp05/nelson/japonicaseqs.html	341	277	277	1
+Osa_CYP728B2	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP728B3	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP728C1	data/raw/exp05/nelson/japonicaseqs.html	341		276	0
+Osa_CYP728C10	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP728C3	data/raw/exp05/nelson/japonicaseqs.html	341	274	274	1
+Osa_CYP728C4	data/raw/exp05/nelson/japonicaseqs.html	341	273	273	1
+Osa_CYP728C5	data/raw/exp05/nelson/japonicaseqs.html	341	272	272	1
+Osa_CYP728C7	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP728C9	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP729A1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP729A2	data/raw/exp05/nelson/japonicaseqs.html	341	258	258	1
+Osa_CYP72A17	data/raw/exp05/nelson/japonicaseqs.html	341	209	209	0
+Osa_CYP72A18	data/raw/exp05/nelson/japonicaseqs.html	341	210	210	0
+Osa_CYP72A19	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP72A20	data/raw/exp05/nelson/japonicaseqs.html	341	212	212	0
+Osa_CYP72A21	data/raw/exp05/nelson/japonicaseqs.html	341	213	213	0
+Osa_CYP72A22	data/raw/exp05/nelson/japonicaseqs.html	341	216	216	0
+Osa_CYP72A23	data/raw/exp05/nelson/japonicaseqs.html	341	217	217	0
+Osa_CYP72A24	data/raw/exp05/nelson/japonicaseqs.html	341	225	225	0
+Osa_CYP72A25	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP72A32	data/raw/exp05/nelson/japonicaseqs.html	341	218	218	1
+Osa_CYP72A33	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP72A34	data/raw/exp05/nelson/japonicaseqs.html	341	227	227	1
+Osa_CYP72A35	data/raw/exp05/nelson/japonicaseqs.html	341	222	222	1
+Osa_CYP730A1	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP730A2	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP733A1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP734A2	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP734A4	data/raw/exp05/nelson/japonicaseqs.html	341	243	243	1
+Osa_CYP734A5	data/raw/exp05/nelson/japonicaseqs.html	341	242	242	1
+Osa_CYP734A6	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP735A3	data/raw/exp05/nelson/japonicaseqs.html	341	229	229	1
+Osa_CYP735A4	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP73A38	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP73A39	data/raw/exp05/nelson/japonicaseqs.html	341	97	97	1
+Osa_CYP73A40	data/raw/exp05/nelson/japonicaseqs.html	341	95,96	95,96	1
+Osa_CYP74A4	data/raw/exp05/nelson/japonicaseqs.html	341	244	244	1
+Osa_CYP74A5	data/raw/exp05/nelson/japonicaseqs.html	341	246	246	1
+Osa_CYP74E1	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP74E2	data/raw/exp05/nelson/japonicaseqs.html	341	247	247	1
+Osa_CYP74F1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP75A11	data/raw/exp05/nelson/japonicaseqs.html	341	341	341	1
+Osa_CYP75B3	data/raw/exp05/nelson/japonicaseqs.html	341	101	101	1
+Osa_CYP75B4	data/raw/exp05/nelson/japonicaseqs.html	341	102	102	1
+Osa_CYP76H4	data/raw/exp05/nelson/japonicaseqs.html	341	124	124	1
+Osa_CYP76H5	data/raw/exp05/nelson/japonicaseqs.html	341	123	123	1
+Osa_CYP76H6	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP76H8	data/raw/exp05/nelson/japonicaseqs.html	341	116	116	1
+Osa_CYP76H9	data/raw/exp05/nelson/japonicaseqs.html	341	115	115	1
+Osa_CYP76K1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP76L1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP76M1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP76M10	data/raw/exp05/nelson/japonicaseqs.html	341	108	108	1
+Osa_CYP76M13	data/raw/exp05/nelson/japonicaseqs.html	341	88	88	1
+Osa_CYP76M14	data/raw/exp05/nelson/japonicaseqs.html	341	113	113	1
+Osa_CYP76M2	data/raw/exp05/nelson/japonicaseqs.html	341	105	105	1
+Osa_CYP76M5	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP76M6	data/raw/exp05/nelson/japonicaseqs.html	341	110	110	1
+Osa_CYP76M7	data/raw/exp05/nelson/japonicaseqs.html	341	103	103	1
+Osa_CYP76M8	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP76M9	data/raw/exp05/nelson/japonicaseqs.html	341	13	13	1
+Osa_CYP76N1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP76N2	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP76N3	data/raw/exp05/nelson/japonicaseqs.html	341	122	122	1
+Osa_CYP76P1	data/raw/exp05/nelson/japonicaseqs.html	341	120	120	1
+Osa_CYP76P2	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP76P3	data/raw/exp05/nelson/japonicaseqs.html	341	325	325	1
+Osa_CYP76P6	data/raw/exp05/nelson/japonicaseqs.html	341	91	91	0
+Osa_CYP76Q1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP76Q2	data/raw/exp05/nelson/japonicaseqs.html	341	36	36	1
+Osa_CYP77A9	data/raw/exp05/nelson/japonicaseqs.html	341	125	125	1
+Osa_CYP77B2	data/raw/exp05/nelson/japonicaseqs.html	341	165	165	1
+Osa_CYP78A11	data/raw/exp05/nelson/japonicaseqs.html	341	129	129	1
+Osa_CYP78B5	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP78B6	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP78C5	data/raw/exp05/nelson/japonicaseqs.html	341	130	130	1
+Osa_CYP78C6	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP78C7	data/raw/exp05/nelson/japonicaseqs.html	341	128	128	1
+Osa_CYP78D1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP79A10	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP79A11	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP79A7	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP79A9	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP81A5	data/raw/exp05/nelson/japonicaseqs.html	341	137	137	1
+Osa_CYP81A6	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP81A7	data/raw/exp05/nelson/japonicaseqs.html	341	139	139	1
+Osa_CYP81A8	data/raw/exp05/nelson/japonicaseqs.html	341	140	140	1
+Osa_CYP81L2	data/raw/exp05/nelson/japonicaseqs.html	341	67	67	1
+Osa_CYP81L3	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP81L4	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP81M1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP81N1	data/raw/exp05/nelson/japonicaseqs.html	341	340	340	1
+Osa_CYP81N2	data/raw/exp05/nelson/japonicaseqs.html	341	338	338	1
+Osa_CYP81P1	data/raw/exp05/nelson/japonicaseqs.html	341	337	337	1
+Osa_CYP84A5	data/raw/exp05/nelson/japonicaseqs.html	341	142	142	1
+Osa_CYP84A6	data/raw/exp05/nelson/japonicaseqs.html	341	144	144	1
+Osa_CYP84A7	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP85A1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP86A10	data/raw/exp05/nelson/japonicaseqs.html	341	299	299	1
+Osa_CYP86A11	data/raw/exp05/nelson/japonicaseqs.html	341	300	300	1
+Osa_CYP86A9	data/raw/exp05/nelson/japonicaseqs.html	341	294	294	1
+Osa_CYP86B3	data/raw/exp05/nelson/japonicaseqs.html	341	303	303	1
+Osa_CYP86E1	data/raw/exp05/nelson/japonicaseqs.html	341	296	296	1
+Osa_CYP87A4	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP87A5	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP87A6	data/raw/exp05/nelson/japonicaseqs.html	341	252	252	0
+Osa_CYP87B1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP87B2	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP87B3	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP87B4	data/raw/exp05/nelson/japonicaseqs.html	341	251	251	1
+Osa_CYP87B5	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP87C2	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP87C3	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP87C4	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP88A5	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP89B1	data/raw/exp05/nelson/japonicaseqs.html	341	153	153	1
+Osa_CYP89B10	data/raw/exp05/nelson/japonicaseqs.html	341	164	164	1
+Osa_CYP89B11	data/raw/exp05/nelson/japonicaseqs.html	341	147	147	1
+Osa_CYP89B2	data/raw/exp05/nelson/japonicaseqs.html	341	154	154	1
+Osa_CYP89B3	data/raw/exp05/nelson/japonicaseqs.html	341	155	155	1
+Osa_CYP89B4	data/raw/exp05/nelson/japonicaseqs.html	341	158	158	1
+Osa_CYP89B5	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP89B6	data/raw/exp05/nelson/japonicaseqs.html	341	160	160	1
+Osa_CYP89B9	data/raw/exp05/nelson/japonicaseqs.html	341	163	163	1
+Osa_CYP89C1	data/raw/exp05/nelson/japonicaseqs.html	341	146	146	1
+Osa_CYP89C2	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP89D1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP89E1	data/raw/exp05/nelson/japonicaseqs.html	341	148	148	1
+Osa_CYP89F1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP89G1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP90A3	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP90B2	data/raw/exp05/nelson/japonicaseqs.html	341	265	265	1
+Osa_CYP90D2	data/raw/exp05/nelson/japonicaseqs.html	341	266	266	1
+Osa_CYP90D3	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP92A11	data/raw/exp05/nelson/japonicaseqs.html	341	170	170	1
+Osa_CYP92A12	data/raw/exp05/nelson/japonicaseqs.html	341	191	191	1
+Osa_CYP92A13	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP92A14	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP92A15	data/raw/exp05/nelson/japonicaseqs.html	341	72	72	1
+Osa_CYP92A7	data/raw/exp05/nelson/japonicaseqs.html	341	166	166	1
+Osa_CYP92A8	data/raw/exp05/nelson/japonicaseqs.html	341	167	167	1
+Osa_CYP92A9	data/raw/exp05/nelson/japonicaseqs.html	341	168	168	1
+Osa_CYP92C1	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP93F1	data/raw/exp05/nelson/japonicaseqs.html	341	171	171	1
+Osa_CYP93G1	data/raw/exp05/nelson/japonicaseqs.html	341	262	262	1
+Osa_CYP93G2	data/raw/exp05/nelson/japonicaseqs.html	341	263	263	1
+Osa_CYP94B4	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP94B5	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP94C2	data/raw/exp05/nelson/japonicaseqs.html	341	306	306	0
+Osa_CYP94C3	data/raw/exp05/nelson/japonicaseqs.html	341	305	305	1
+Osa_CYP94C4	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP94D10	data/raw/exp05/nelson/japonicaseqs.html	341	284	284	1
+Osa_CYP94D11	data/raw/exp05/nelson/japonicaseqs.html	341	283	283	1
+Osa_CYP94D12	data/raw/exp05/nelson/japonicaseqs.html	341	282	282	1
+Osa_CYP94D13	data/raw/exp05/nelson/japonicaseqs.html	341		281	0
+Osa_CYP94D15	data/raw/exp05/nelson/japonicaseqs.html	341	285	285	1
+Osa_CYP94D4	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP94D5	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP94D6	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP94D7	data/raw/exp05/nelson/japonicaseqs.html	341	288	288	1
+Osa_CYP94D9	data/raw/exp05/nelson/japonicaseqs.html	341	286	286	1
+Osa_CYP94E1	data/raw/exp05/nelson/japonicaseqs.html	341	292	292	1
+Osa_CYP94E2	data/raw/exp05/nelson/japonicaseqs.html	341	293	293	1
+Osa_CYP94E3	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP96B10	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP96B2	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP96B3	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP96B4	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP96B5	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP96B6	data/raw/exp05/nelson/japonicaseqs.html	341	307	307	1
+Osa_CYP96B7	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP96B8	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP96B9	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP96D1	data/raw/exp05/nelson/japonicaseqs.html	341	308	308	1
+Osa_CYP96D2	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP96E1	data/raw/exp05/nelson/japonicaseqs.html	341	309	309	1
+Osa_CYP97A4	data/raw/exp05/nelson/japonicaseqs.html	341			0
+Osa_CYP97B4	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP97C2	data/raw/exp05/nelson/japonicaseqs.html	341			1
+Osa_CYP98A4	data/raw/exp05/nelson/japonicaseqs.html	341	133	133	0
+Osa_CYP99A2	data/raw/exp05/nelson/japonicaseqs.html	341	206	206	1
+Osa_CYP99A3	data/raw/exp05/nelson/japonicaseqs.html	341	87	87	1

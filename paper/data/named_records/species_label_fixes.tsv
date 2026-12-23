@@ -1,0 +1,2 @@
+original	proposed	taxid	status	affected	file	url	evidence
+Azolla fuliculoides	Azolla filiculoides	84609	proposal_only	124	data/raw/exp06/azolla.xml	https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=taxonomy&id=84609&retmode=xml	Hansen Supplemental Data 2 Overview A17 FernBase, Fern B6/C6 Azolla_fuliculoides / Azfi_s0091.g042876. All 124 use Azfi_s. Figshare 26976037.v1 sheet 10 B28 Azolla.filiculoides. NCBI species record confirms target spelling, not a synonym claim.

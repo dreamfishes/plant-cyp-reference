@@ -1,0 +1,9 @@
+order	tree	n_CYP86	monophyletic	sh_alrt	ufboot	other_families_inside
+Ginkgoales	fast	162	0			CYP96:76,CYP951:9
+Ginkgoales	full	162	0	95.9	100.0	CYP96:76,CYP951:9,CYP957:1
+Pinales	fast	140	0			CYP96:76,CYP951:9,CYP957:1
+Pinales	full	140	0	95.3	99.0	CYP96:76,CYP951:9,CYP957:1
+Salviniales	fast	175	0			CYP96:76,CYP951:9,CYP957:1
+Salviniales	full	175	0	96.1	99.0	CYP96:76,CYP951:9,CYP957:1
+Marchantiales	fast	183	0			CYP96:76,CYP951:9,CYP957:1
+Marchantiales	full	183	0	99.5	100.0	CYP96:76,CYP951:9,CYP957:1

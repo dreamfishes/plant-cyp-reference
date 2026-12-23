@@ -1,0 +1,39 @@
+input	fold	method	mode	family	code	n	same	no_clan	scored	minimum	median	maximum
+full	order_Salviniales.all	M1		CYP706	ok	1	1	0	1	290.0	290.0	290.0
+full	order_Salviniales.all	M1		CYP71	ok	10	10	0	10	198.0	280.0	296.0
+full	order_Salviniales.all	M1		CYP75	ok	24	24	0	24	248.0	290.5	357.0
+full	order_Salviniales.all	M1		CYP76	ok	5	5	0	5	264.0	276.0	294.0
+full	order_Salviniales.all	M1		CYP77	ok	2	2	0	2	240.0	246.0	252.0
+full	order_Salviniales.all	M1		CYP89	ok	1	1	0	1	261.0	261.0	261.0
+full	order_Salviniales.all	M1		CYP93	ok	2	2	0	2	288.0	289.0	290.0
+full	order_Salviniales.all	M2		CYP7338	ok	4	4	0	4	320.0	336.0	352.0
+full	order_Salviniales.all	M2		CYP736	ok	9	9	0	9	229.0	319.0	375.0
+full	order_Salviniales.all	M2		CYP750	ok	1	1	0	1	320.0	320.0	320.0
+full	order_Salviniales.all	M2		CYP828	ok	2	2	0	2	313.0	321.0	329.0
+full	order_Salviniales.all	M2		CYP912	ok	1	1	0	1	334.0	334.0	334.0
+full	order_Salviniales.all	M2		CYP981	ok	10	10	0	10	333.0	427.5	444.0
+full	order_Salviniales.all	M2		CYP983	ok	3	3	0	3	297.0	328.0	344.0
+full	order_Salviniales.all	M2		CYP991	ok	15	15	0	15	307.0	349.0	392.0
+full	order_Salviniales.all	M2_40			below40	28	28	0	28	229.0	333.0	379.0
+full	order_Salviniales.all	M2_40		CYP7338	ok	1	1	0	1	352.0	352.0	352.0
+full	order_Salviniales.all	M2_40		CYP736	ok	2	2	0	2	320.0	347.5	375.0
+full	order_Salviniales.all	M2_40		CYP912	ok	1	1	0	1	334.0	334.0	334.0
+full	order_Salviniales.all	M2_40		CYP981	ok	9	9	0	9	380.0	429.0	444.0
+full	order_Salviniales.all	M2_40		CYP983	ok	2	2	0	2	297.0	320.5	344.0
+full	order_Salviniales.all	M2_40		CYP991	ok	2	2	0	2	370.0	381.0	392.0
+full	order_Salviniales.all	M3		CYP71	ok	2	2	0	2	295.6	351.4	407.2
+full	order_Salviniales.all	M3		CYP736	ok	10	10	0	10	407.7	452.0	463.6
+full	order_Salviniales.all	M3		CYP750	ok	3	3	0	3	414.1	420.1	436.8
+full	order_Salviniales.all	M3		CYP981	ok	10	10	0	10	433.9	558.45	574.2
+full	order_Salviniales.all	M3		CYP983	ok	3	3	0	3	386.4	412.0	435.7
+full	order_Salviniales.all	M3		CYP991	ok	17	17	0	17	410.2	467.6	509.0
+full	order_Salviniales.all	M4	tree		low_lwr	5	5	0	5	0.0	0.0	0.0468091094
+full	order_Salviniales.all	M4	tree	CYP7008	ok	3	3	0	3	1.0	1.0	1.0
+full	order_Salviniales.all	M4	tree	CYP7015	ok	6	6	0	6	1.0	1.0	1.0
+full	order_Salviniales.all	M4	tree	CYP7333	ok	1	1	0	1	0.9675447006	0.9675447006	0.9675447006
+full	order_Salviniales.all	M4	tree	CYP7338	ok	3	3	0	3	0.9279377265	0.9985564858	0.9989546628
+full	order_Salviniales.all	M4	tree	CYP910	ok	1	1	0	1	1.0	1.0	1.0
+full	order_Salviniales.all	M4	tree	CYP981	ok	4	4	0	4	0.9997074112	1.0	1.0
+full	order_Salviniales.all	M4	tree	CYP983	ok	3	3	0	3	1.0	1.0	1.0
+full	order_Salviniales.all	M4	tree	CYP985	ok	1	1	0	1	0.9999999996	0.9999999996	0.9999999996
+full	order_Salviniales.all	M4	tree	CYP991	ok	18	18	0	18	0.9450852532	1.0	1.0

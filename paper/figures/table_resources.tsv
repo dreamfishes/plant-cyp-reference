@@ -1,0 +1,5 @@
+method	machine	folds	total_s	median_s	min_s	max_s	peak_MiB_single_process	note
+M1	Mac, search with 1 thread, methods run side by side	11	177.612	13.953	5.762	40.237	82.72	NOT comparable across machines; M4 time excludes the M2 search it depends on
+M2	Mac, search with 1 thread, methods run side by side	11	2351.4	184.26	43.589	594.001	922.41	NOT comparable across machines; M4 time excludes the M2 search it depends on
+M3	Mac, search with 1 thread, methods run side by side	11	5904.68	510.883	444.212	750.977	114.05	NOT comparable across machines; M4 time excludes the M2 search it depends on
+M4	Linux workstation (5090), up to 16 CPU threads	11	7651.85	687.337	660.813	757.097	4274.09	NOT comparable across machines; M4 time excludes the M2 search it depends on

@@ -1,0 +1,27 @@
+method	order	difference_points	ci_lo	ci_hi	n
+M3	Ginkgoales	-0.716846			279
+M3	Araucariales	0			53
+M3	Cupressales	3.47349			547
+M3	Pinales	9.43878			392
+M3	Polypodiales	-4.10959			146
+M3	Salviniales	-0.729927			137
+M3	Lycopodiales	-13.7931			29
+M3	Jungermanniales	-0.675676			148
+M3	Porellales	0			51
+M3	Ptilidiales	0			33
+M3	Marchantiales	-16.8539			89
+M3	macro	-2.1788	-6.48335	1.7762	11
+M3	micro	1.41807			1904
+M4	Ginkgoales	-5.01792			279
+M4	Araucariales	0			53
+M4	Cupressales	4.57038			547
+M4	Pinales	4.59184			392
+M4	Polypodiales	-3.42466			146
+M4	Salviniales	-8.0292			137
+M4	Lycopodiales	-27.5862			29
+M4	Jungermanniales	-4.05405			148
+M4	Porellales	-7.84314			51
+M4	Ptilidiales	0			33
+M4	Marchantiales	-14.6067			89
+M4	macro	-5.58179	-11.1205	-0.893437	11
+M4	micro	-0.945378			1904

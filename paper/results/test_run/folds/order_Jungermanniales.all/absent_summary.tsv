@@ -1,0 +1,19 @@
+input	fold	method	mode	family	code	n	same	no_clan	scored	minimum	median	maximum
+full	order_Jungermanniales.all	M1		CYP707	ok	4	4	0	4	248.0	261.5	265.0
+full	order_Jungermanniales.all	M1		CYP75	ok	2	2	0	2	225.0	250.0	275.0
+full	order_Jungermanniales.all	M1		CYP88	ok	1	1	0	1	229.0	229.0	229.0
+full	order_Jungermanniales.all	M2		CYP701	ok	1	0	0	1	270.0	270.0	270.0
+full	order_Jungermanniales.all	M2		CYP707	ok	3	3	0	3	285.0	288.0	294.0
+full	order_Jungermanniales.all	M2		CYP874	ok	2	2	0	2	362.0	398.5	435.0
+full	order_Jungermanniales.all	M2		CYP897	ok	1	1	0	1	300.0	300.0	300.0
+full	order_Jungermanniales.all	M2_40			below40	5	4	0	5	270.0	288.0	300.0
+full	order_Jungermanniales.all	M2_40		CYP874	ok	2	2	0	2	362.0	398.5	435.0
+full	order_Jungermanniales.all	M3		CYP707	ok	4	4	0	4	383.9	390.65	428.1
+full	order_Jungermanniales.all	M3		CYP729	ok	1	1	0	1	366.3	366.3	366.3
+full	order_Jungermanniales.all	M3		CYP874	ok	2	2	0	2	459.6	516.3	573.0
+full	order_Jungermanniales.all	M4	tree	CYP701	ok	1	0	0	1	1.0	1.0	1.0
+full	order_Jungermanniales.all	M4	tree	CYP762	ok	2	2	0	2	0.9998782387	0.9998801442	0.9998820497
+full	order_Jungermanniales.all	M4	tree	CYP816	ok	1	1	0	1	0.9999999999	0.9999999999	0.9999999999
+full	order_Jungermanniales.all	M4	tree	CYP819	ok	1	1	0	1	1.0	1.0	1.0
+full	order_Jungermanniales.all	M4	tree	CYP823	ok	1	1	0	1	1.0	1.0	1.0
+full	order_Jungermanniales.all	M4	tree	CYP874	ok	1	1	0	1	1.0	1.0	1.0

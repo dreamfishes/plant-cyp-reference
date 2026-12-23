@@ -1,0 +1,13 @@
+averaging	method	outcome	n_pooled	n_total	share
+macro	M2	wrong	128	1904	0.0574452
+macro	M2	abstained	0	1904	0
+macro	M3	wrong	101	1904	0.0792332
+macro	M3	abstained	0	1904	0
+macro	M4	wrong	86	1904	0.0803316
+macro	M4	abstained	60	1904	0.0329315
+micro	M2	wrong	128	1904	0.0672269
+micro	M2	abstained	0	1904	0
+micro	M3	wrong	101	1904	0.0530462
+micro	M3	abstained	0	1904	0
+micro	M4	wrong	86	1904	0.0451681
+micro	M4	abstained	60	1904	0.0315126

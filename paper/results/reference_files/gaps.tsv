@@ -1,0 +1,13 @@
+queries	reference	part	n	right	known_wrong	family_absent	family_absent_identity_ge_40
+main	completed	gap>=0.2	1467	1458	0	9	6
+main	completed	gap<0.2	567	318	128	121	45
+main	full	gap>=0.2	1467	1458	0	9	6
+main	full	gap<0.2	567	318	128	121	45
+main	public	gap>=0.2	1425	1416	0	9	6
+main	public	gap<0.2	609	331	127	151	56
+marchantia	completed	gap>=0.2	105	97	7	1	1
+marchantia	completed	gap<0.2	9	6	2	1	1
+marchantia	full	gap>=0.2	105	97	7	1	1
+marchantia	full	gap<0.2	9	6	2	1	1
+marchantia	public	gap>=0.2	104	96	7	1	1
+marchantia	public	gap<0.2	10	7	2	1	1

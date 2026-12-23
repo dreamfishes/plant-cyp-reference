@@ -1,0 +1,103 @@
+species	order_or_group	source	gate	evidence
+Conyza bonariensis	Asterales	12008746	protein_id	Haplotype 1 JBMMKQ000000000. Table S6 D/E. IWGC download HTTP 403. GenBank GCA_049639985.1 lacks protein FASTA. PGDD EbonIWGC has decorated IDs.
+Conyza sumatrensis	Asterales	12008746	protein_file	JBKGAD000000000. Table S6 B/C. IWGC under Erigeron sumatrensis returned HTTP 403. GenBank GCA_047495845.1 has no protein FASTA.
+Aesculus chinensis	Sapindales	10576086	protein_id	Supplementary Data 2 A/B. Figshare 21350865.v2 has only genome and 20221013 GFF3. PGDD Aesch is a potential mirror with different identifiers and no confirmed release.
+Medicago truncatula	Fabales	8467197	protein_file	Methods Phytozome v12.1, PDF Table S1, 444 IDs including fragments. PMN links v12 to Mt4.0v1. No accessible authentic Phytozome proteome located. Ensembl MedtrA17_4.0 uses different IDs.
+Triticum aestivum	Poales	7052972	authority	Table S1 TGACv1.32. All candidates submitted, advice acknowledged, no statement that final names were assigned or checked. Nelson homepage workbook alone cannot establish this.
+Zea mays	Poales	7052972	authority	Table S2 AGPv4.36. Submission and advice only. E52 length 434 vs 427. Nelson homepage zea.doc is an older EST set.
+Salsola tragus	Caryophyllales	11797066	authority_and_file	Supplementary methods state submission to committee and use of guidelines. Haplome 1 Table S4. IWGC HTTP 403. GCA_047301095.1 lacks protein FASTA.
+Amaranthus palmeri	Caryophyllales	11850965	authority_and_file	Hap1 JBEFMX000000000. Submission and rules, no explicit assignment or check. DOCX Table S19 embeds CYP sequences. No separate matched release proteome. IWGC 403.
+Amaranthus retroflexus	Caryophyllales	11850965	authority_and_file	JBEFNP000000000. Submission and rules only. DOCX Table S19 embeds CYP sequences. No separate matched release proteome. IWGC 403.
+Amaranthus hybridus	Caryophyllales	11850965	authority_and_file	JBELOC000000000. Submission and rules only. DOCX Table S19 embeds CYP sequences. No separate matched release proteome. IWGC 403.
+Apera spica-venti	Poales	12127512	table	Supplementary Table S4 counts families and subfamilies, no per-gene ID mapping. Methods cite naming guidelines.
+Aegilops tauschii	Poales	8664484	protein_id	Aet v5.0. Figshare 16567566 Table S1 Nelson P450 names and sequences tab I/O/P uses chromosome coordinate labels. No exact protein ID join to GCF_002575655.2. No coordinate or similarity rescue.
+Rhododendron molle	Ericales	9284817	table	294 genes and committee submission. Supplement S21 gives counts only, S22 duplication pairs, no whole name to ID list.
+Tectona grandis	Lamiales	6394206	table	377 CYP genes. Acknowledges Nelson annotating new P450s. S5 lists TPS references. S6 F has other species best matches, not a whole inventory of named teak members.
+Salvia miltiorrhiza	Lamiales	4262458	survey	Full-length proteins named by Nelson. Authors report genome was unavailable and assembled RNA from three tissues.
+Salvia divinorum	Lamiales	11443658	authority	Methods compare 392 candidate genes with a reference of 9739 previously classified plant CYPs.
+Salvia plebeia	Lamiales	12018834	scope	Committee names for four CYP98A members only.
+Andrographis paniculata	Lamiales	11476908	authority	Diterpenoid pathway study. No explicit Nelson or committee check of all member names.
+Eschscholzia californica	Ranunculales	5913652	scope	ECA_r1.0. Estimation of P450 genes section specifies CYP80 and CYP82. No explicit whole-survey assignment. PMC supplement is a 120-byte AppleDouble stub.
+Schisandra chinensis	Austrobaileyales	12356260	scope	Acknowledgment credits Nelson for naming P450s. Methods focus on selected lignan pathway CYPs, no complete CYPome mapping.
+Ligusticum chuanxiong	Apiales	10849598	scope	Nelson credited. Table S11 process screened 45 CYPs then selected 24, below 50.
+Jacobaea vulgaris	Asterales	7372880	survey	Nelson classification and nomenclature acknowledged. Transcriptome sequences.
+Jacobaea aquatica	Asterales	7372880	survey	Same study, transcriptome sequences.
+Glycine max	Fabales	3095325	authority	Phytozome 4.0, Glyma1. Authors retrieved homepage names. Committee confirmation explicitly covers 13 additional pseudogenes. No whole-set confirmation.
+Glycine max	Fabales	9048032	authority	New soybean assembly survey, 317 genes. No explicit committee check of this set.
+Vitis vinifera	Vitales	6023221	transfer	Methods keep names above 95% identity and assign families by best hit. Nelson coauthorship does not certify the whole set.
+Vitis vinifera	Vitales	7040366	authority	Second genome-wide inventory. No explicit curator assignment or check for the set.
+Durio zibethinus	Malvales	8631664	transfer	Methods explicitly describe unofficial names assigned by authors following Nelson criteria.
+Gossypium hirsutum	Malvales	8674417	authority	Genome-wide family survey, no explicit whole-set curator assignment.
+Camellia sinensis	Ericales	10494425	transfer	Names based on chromosome location and numbering.
+Fagopyrum esculentum	Caryophyllales	13721212	authority	QZZTQ genome study, no explicit whole-set curator assignment.
+Dendrobium huoshanense	Asparagales	sources/dendrobium.html	authority	PMC11890713 standardized nomenclature, no explicit committee check.
+Zingiber officinale	Zingiberales	8340902	survey	821 unigenes from transcriptomes.
+Kadsura heteroclita	Austrobaileyales	sources/kadsura.html	authority	10.3390/molecules31122140. Reference-based classification, no explicit assignment by committee.
+Cucumis sativus	Cucurbitales	sources/cucumber.html	authority	10.21203/rs.3.rs-1196334/v1. Authors follow Arabidopsis naming scheme. Nelson spreadsheet does not certify this release.
+Pisum sativum	Fabales	sources/pea.html	unverified	10.1007/s10142-026-02095-5. No explicit curator confirmation in accessible material.
+Arachis hypogaea	Fabales	10606413	authority	Committee mentioned as originator of rules, no explicit review of AhCYPs.
+Astragalus mongholicus	Fabales	11312233	transfer	Authors name members based on comparison to Arabidopsis.
+Cannabis sativa	Rosales	11578719	transfer	Closest homologs by author searches. No explicit review.
+Pyrus bretschneideri	Rosales	10548706	authority	No explicit curator confirmation for Chinese white pear.
+Pyrus communis	Rosales	10548706	transfer	Authors compare European pear against Chinese white pear.
+Pyrus betulifolia	Rosales	10548706	transfer	Authors compare wild pear against Chinese white pear.
+Linum usitatissimum	Malpighiales	12027707	transfer	Chromosome numbering and subfamily names.
+Hevea brasiliensis	Malpighiales	13144162	transfer	Authors name HbCYPs by Arabidopsis classification and naming rules.
+Brassica napus	Brassicales	9864081	transfer	Renamed by similarity to Arabidopsis.
+Brassica rapa	Brassicales	5604286	authority	Comparative study, no explicit curator check.
+Brassica oleracea	Brassicales	5604286	authority	Comparative study, no explicit curator check.
+Solanum lycopersicum	Solanales	6367802	authority	Standard system cited. No explicit expert assignment.
+Solanum lycopersicum	Solanales	3378239	authority	Genome project participation does not establish whole-set curator naming and ID table.
+Solanum melongena	Solanales	12317560	authority	Authors cite Nelson standards only.
+Solanum melongena	Solanales	11545158	authority	No explicit whole-set curator assignment.
+Ipomoea batatas	Solanales	10787477	authority	No explicit whole-set curator assignment.
+Carthamus tinctorius	Asterales	12333149	transfer	Best-hit transfer, see also literature review C04.
+Chrysanthemum indicum	Asterales	12083041	authority	Homepage sequences used as queries. No explicit whole-set curator check.
+Setaria italica	Poales	10341998	authority	Similarity-based family and subfamily classification.
+Lolium perenne	Poales	5702011	survey	Trinity de novo leaf transcriptome assembly.
+Festuca arundinacea	Poales	5702011	survey	Trinity de novo leaf transcriptome assembly.
+Echinochloa phyllopogon	Poales	10400030	scope	Three resistance genes, no qualifying whole-set name table.
+Scutellaria baicalensis	Lamiales	10753160	authority	CYP450 family analysis lacks stated expert naming.
+Marchantia polymorpha	liverwort	9937507	reference	Genome-based source, 115 CYPs, MarpolBase. Despite direct naming evidence, species already represented by Hansen.
+Anthoceros agrestis	hornwort	9937507	authority	Hornwort proteins retrieved from project. Nelson acknowledgment explicitly covers Marchantia only.
+Oryza sativa	Poales	5764023	reference	Nelson provided rice names. Already in reference.
+Physcomitrella patens	moss	9937507	reference	Already in reference under original label.
+Selaginella moellendorffii	lycophyte	3166216	reference	Already in reference. Europe PMC q21 record.
+Ginkgo biloba	gymnosperm	9436924	reference	Already in reference via Hansen and Forman.
+Picea glauca	gymnosperm	Warren 2015 10.1111/tpj.12886	reference	Hansen and Fang already in reference, provenance conflict documented in exp04.
+Taxus chinensis	gymnosperm	5572210	reference	Liao transcriptome, already represented. Europe PMC q10.
+Salvinia cucullata	fern	Hansen3 Fern	reference	Existing FernBase models.
+Azolla fuliculoides	fern	Hansen3 Fern	reference	Spelling proposal only. Already represented.
+Ceratopteris richardii	fern	Figshare sheet10	reference	Already represented.
+Citrus clementina	Sapindales	9930397	external	Existing quarantine Table S1, unchanged.
+Citrus sinensis	Sapindales	12636149	transfer	Orthology-based renaming.
+Citrus grandis	Sapindales	12636149	transfer	Orthology-based renaming.
+Poncirus trifoliata	Sapindales	12636149	transfer	Orthology-based renaming.
+Theobroma cacao	Malvales	nelson/Theobroma.cacao.xlsx	lead	Homepage workbook, no linked paper establishing naming and release.
+Gossypium raimondii	Malvales	nelson/Gossypium.raimondii.xlsx	lead	Homepage workbook, no qualifying article established.
+Cucumis sativus	Cucurbitales	nelson/Cucumis.sativus.xlsx	lead	Homepage workbook not tied to the cucumber paper above.
+Citrullus lanatus	Cucurbitales	nelson/Citrulus.lanatus.xlsx	lead	Homepage file spelled Citrulus, no qualifying article established.
+Cicer arietinum	Fabales	nelson/Cicer.arietinum.xlsx	lead	Homepage workbook, no qualifying article established.
+Lotus japonicus	Fabales	nelson/Lotus.japonicus.xlsx	lead	Homepage workbook, no qualifying article established.
+Triticum aestivum	Poales	nelson/Triticum.aestivum.xlsx	lead	Does not establish naming of the entire PMC7052972 set.
+Mimulus guttatus	Lamiales	nelson/Mimulus.guttatus.xlsx	lead	Homepage workbook, no qualifying article established.
+Jatropha curcas	Malpighiales	nelson/Jatropha.P450s.2012.doc	lead	Homepage document, no article establishing names for the same annotation.
+Prunus persica	Rosales	nelson/Prunus.persica.P450s.doc	lead	Homepage list alone cannot establish naming in a specific paper.
+Ricinus communis	Malpighiales	nelson/Ricinus.communis.doc	lead	Homepage document, no matching paper and release established.
+Medicago truncatula	Fabales	nelson/medicago.seqs.doc	lead	Older sequences do not establish the mapping to Phytozome v12.1.
+Musa acuminata	Zingiberales	../nelson/Musa.acuminata.xlsx	lead	Homepage workbook, no qualifying article established.
+Phoenix dactylifera	Arecales	../nelson/Phoenix.dactylifera.xlsx	lead	Homepage workbook, no qualifying article established.
+Aquilegia coerulea	Ranunculales	../nelson/Aquilegia.coerulea.xlsx	lead	Homepage workbook, no qualifying article established.
+Setaria italica	Poales	../nelson/Setaria.italica.xlsx	lead	Homepage workbook, no link to the exact release and paper confirmed.
+Glycine max	Fabales	../nelson/soybean.doc	lead	Older homepage set does not establish whole-set confirmation for a paper.
+Vitis vinifera	Vitales	../nelson/vitis.doc	lead	Homepage list does not certify the genome-wide study.
+Coptis chinensis	Ranunculales	q13:1	lead	Title only. No whole-set naming proof verified.
+Lagerstroemia indica	Myrtales	q13:2	lead	Title only. No whole-set naming proof verified.
+Bougainvillea	Caryophyllales	q13:3	lead	Genus only in title. No naming proof verified.
+Dendrobium	Asparagales	q13:5	lead	Genus only in title. No naming proof verified.
+Aquilaria agallocha	Malvales	q13:7	lead	Title only. No whole-set naming proof verified.
+Dimocarpus longan	Sapindales	q13:21	lead	Title only. No whole-set naming proof verified.
+Aquilaria sinensis	Malvales	q13:22	lead	Title only. No whole-set naming proof verified.
+Morus notabilis	Rosales	q13:31	lead	Title only. No whole-set naming proof verified.
+tobacco	Solanales	q13:36	lead	Common name only in title. No naming proof verified.
+Striga asiatica	Lamiales	q23:17	lead	Genome article, no PMC full text in result. No naming proof verified.

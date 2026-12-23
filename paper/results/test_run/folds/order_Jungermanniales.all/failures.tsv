@@ -1,0 +1,6 @@
+input	fold	method	ok	empty_ref	no_hit	no_second	below40	outside_tree	low_lwr	no_placement	tool_error	ties
+full	order_Jungermanniales.all	M1	155	0	0	0	0	0	0	0	0	4
+full	order_Jungermanniales.all	M2	155	0	0	0	0	0	0	0	0	2
+full	order_Jungermanniales.all	M2_40	145	0	0	0	10	0	0	0	0	2
+full	order_Jungermanniales.all	M3	155	0	0	0	0	0	0	0	0	0
+full	order_Jungermanniales.all	M4	140	0	0	0	0	13	2	0	0	0

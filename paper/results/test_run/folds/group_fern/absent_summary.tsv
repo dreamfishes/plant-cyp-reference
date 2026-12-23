@@ -1,0 +1,122 @@
+input	fold	method	mode	family	code	n	same	no_clan	scored	minimum	median	maximum
+full	group_fern	M1		CYP703	ok	1	1	0	1	398.0	398.0	398.0
+full	group_fern	M1		CYP706	ok	7	7	0	7	290.0	320.0	363.0
+full	group_fern	M1		CYP709	ok	24	24	0	24	214.0	392.5	469.0
+full	group_fern	M1		CYP71	ok	20	20	0	20	198.0	289.0	357.0
+full	group_fern	M1		CYP72	ok	5	4	0	5	84.3	339.0	353.0
+full	group_fern	M1		CYP724	ok	2	2	0	2	244.0	258.0	272.0
+full	group_fern	M1		CYP734	ok	15	14	0	15	96.7	407.0	453.0
+full	group_fern	M1		CYP735	ok	3	3	0	3	356.0	359.0	376.0
+full	group_fern	M1		CYP75	ok	85	85	0	85	248.0	313.0	385.0
+full	group_fern	M1		CYP76	ok	27	27	0	27	204.0	308.0	371.0
+full	group_fern	M1		CYP77	ok	9	9	0	9	240.0	318.0	389.0
+full	group_fern	M1		CYP86	ok	1	1	0	1	340.0	340.0	340.0
+full	group_fern	M1		CYP87	ok	11	11	0	11	263.0	294.0	333.0
+full	group_fern	M1		CYP88	ok	3	3	0	3	281.0	285.0	311.0
+full	group_fern	M1		CYP89	ok	1	1	0	1	261.0	261.0	261.0
+full	group_fern	M1		CYP90	ok	9	9	0	9	242.0	292.0	343.0
+full	group_fern	M1		CYP93	ok	5	5	0	5	288.0	300.0	362.0
+full	group_fern	M1		CYP94	ok	3	3	0	3	322.0	353.0	358.0
+full	group_fern	M1		CYP97	ok	3	0	0	3	84.0	84.7	86.7
+full	group_fern	M2		CYP7025	ok	1	0	0	1	104.0	104.0	104.0
+full	group_fern	M2		CYP709	ok	11	10	0	11	111.0	500.0	575.0
+full	group_fern	M2		CYP721	ok	1	0	0	1	114.0	114.0	114.0
+full	group_fern	M2		CYP724	ok	5	5	0	5	280.0	310.0	314.0
+full	group_fern	M2		CYP729	ok	2	2	0	2	383.0	399.5	416.0
+full	group_fern	M2		CYP735	ok	6	6	0	6	421.0	456.5	494.0
+full	group_fern	M2		CYP736	ok	85	85	0	85	229.0	343.0	522.0
+full	group_fern	M2		CYP75	ok	3	3	0	3	288.0	355.0	366.0
+full	group_fern	M2		CYP750	ok	13	13	0	13	289.0	338.0	387.0
+full	group_fern	M2		CYP76	ok	1	1	0	1	332.0	332.0	332.0
+full	group_fern	M2		CYP77	ok	9	9	0	9	273.0	363.0	412.0
+full	group_fern	M2		CYP814	ok	1	1	0	1	417.0	417.0	417.0
+full	group_fern	M2		CYP828	ok	4	4	0	4	313.0	336.0	401.0
+full	group_fern	M2		CYP866	ok	28	28	0	28	243.0	461.0	568.0
+full	group_fern	M2		CYP867	ok	2	2	0	2	357.0	363.0	369.0
+full	group_fern	M2		CYP87	ok	6	6	0	6	296.0	339.0	375.0
+full	group_fern	M2		CYP875	ok	1	1	0	1	364.0	364.0	364.0
+full	group_fern	M2		CYP88	ok	1	1	0	1	311.0	311.0	311.0
+full	group_fern	M2		CYP893	ok	1	1	0	1	403.0	403.0	403.0
+full	group_fern	M2		CYP90	ok	10	10	0	10	306.0	337.0	407.0
+full	group_fern	M2		CYP912	ok	1	1	0	1	334.0	334.0	334.0
+full	group_fern	M2		CYP92	ok	27	27	0	27	332.0	408.0	464.0
+full	group_fern	M2		CYP93	ok	7	7	0	7	332.0	387.0	466.0
+full	group_fern	M2		CYP94	ok	4	4	0	4	392.0	415.5	427.0
+full	group_fern	M2		CYP949	ok	1	1	0	1	331.0	331.0	331.0
+full	group_fern	M2		CYP967	ok	1	1	0	1	330.0	330.0	330.0
+full	group_fern	M2		CYP97	ok	2	0	0	2	97.8	98.8	99.8
+full	group_fern	M2_40			below40	94	89	0	94	97.8	329.5	404.0
+full	group_fern	M2_40		CYP709	ok	10	10	0	10	440.0	502.5	575.0
+full	group_fern	M2_40		CYP729	ok	2	2	0	2	383.0	399.5	416.0
+full	group_fern	M2_40		CYP735	ok	6	6	0	6	421.0	456.5	494.0
+full	group_fern	M2_40		CYP736	ok	39	39	0	39	320.0	389.0	522.0
+full	group_fern	M2_40		CYP750	ok	6	6	0	6	317.0	369.5	387.0
+full	group_fern	M2_40		CYP77	ok	5	5	0	5	335.0	370.0	412.0
+full	group_fern	M2_40		CYP814	ok	1	1	0	1	417.0	417.0	417.0
+full	group_fern	M2_40		CYP828	ok	2	2	0	2	343.0	372.0	401.0
+full	group_fern	M2_40		CYP866	ok	21	21	0	21	373.0	492.0	568.0
+full	group_fern	M2_40		CYP867	ok	1	1	0	1	357.0	357.0	357.0
+full	group_fern	M2_40		CYP87	ok	1	1	0	1	375.0	375.0	375.0
+full	group_fern	M2_40		CYP893	ok	1	1	0	1	403.0	403.0	403.0
+full	group_fern	M2_40		CYP90	ok	6	6	0	6	306.0	340.5	407.0
+full	group_fern	M2_40		CYP912	ok	1	1	0	1	334.0	334.0	334.0
+full	group_fern	M2_40		CYP92	ok	25	25	0	25	350.0	409.0	464.0
+full	group_fern	M2_40		CYP93	ok	7	7	0	7	332.0	387.0	466.0
+full	group_fern	M2_40		CYP94	ok	4	4	0	4	392.0	415.5	427.0
+full	group_fern	M2_40		CYP949	ok	1	1	0	1	331.0	331.0	331.0
+full	group_fern	M2_40		CYP967	ok	1	1	0	1	330.0	330.0	330.0
+full	group_fern	M3		CYP709	ok	6	6	0	6	318.6	498.3	542.0
+full	group_fern	M3		CYP71	ok	15	15	0	15	297.9	454.9	528.2
+full	group_fern	M3		CYP729	ok	2	2	0	2	482.8	500.79999999999995	518.8
+full	group_fern	M3		CYP735	ok	6	6	0	6	510.3	567.25	600.7
+full	group_fern	M3		CYP736	ok	84	84	0	84	317.8	473.65	646.4
+full	group_fern	M3		CYP75	ok	2	2	0	2	436.2	441.0	445.8
+full	group_fern	M3		CYP750	ok	9	9	0	9	383.9	438.4	490.0
+full	group_fern	M3		CYP76	ok	3	3	0	3	323.9	465.4	486.4
+full	group_fern	M3		CYP761	ok	18	18	0	18	474.0	520.5	546.6
+full	group_fern	M3		CYP765	ok	3	0	0	3	88.0	89.0	104.0
+full	group_fern	M3		CYP77	ok	9	9	0	9	366.3	499.5	574.9
+full	group_fern	M3		CYP828	ok	10	10	0	10	404.2	474.20000000000005	590.2
+full	group_fern	M3		CYP866	ok	33	33	0	33	478.7	625.8	738.0
+full	group_fern	M3		CYP87	ok	1	1	0	1	438.4	438.4	438.4
+full	group_fern	M3		CYP88	ok	1	1	0	1	472.9	472.9	472.9
+full	group_fern	M3		CYP893	ok	1	1	0	1	457.9	457.9	457.9
+full	group_fern	M3		CYP90	ok	21	21	0	21	389.9	433.9	531.9
+full	group_fern	M3		CYP92	ok	4	4	0	4	586.1	591.7	599.2
+full	group_fern	M3		CYP94	ok	4	4	0	4	530.4	555.0	574.4
+full	group_fern	M3		CYP97	ok	2	0	0	2	84.4	85.4	86.4
+full	group_fern	M4	fallback	CYP97	outside_tree	2	0	0	2	97.8	98.8	99.8
+full	group_fern	M4	tree		low_lwr	32	29	0	32	0.0	0.0	0.7680053528
+full	group_fern	M4	tree	CYP7025	ok	1	1	0	1	1.0	1.0	1.0
+full	group_fern	M4	tree	CYP7026	ok	1	1	0	1	1.0	1.0	1.0
+full	group_fern	M4	tree	CYP7028	ok	7	7	0	7	1.0	1.0	1.0
+full	group_fern	M4	tree	CYP7030	ok	15	15	0	15	0.9999989528	1.0	1.0
+full	group_fern	M4	tree	CYP7031	ok	1	1	0	1	1.0	1.0	1.0
+full	group_fern	M4	tree	CYP7035	ok	26	26	0	26	1.0	1.0	1.0
+full	group_fern	M4	tree	CYP709	ok	6	6	0	6	0.8377666644	0.9857049963	0.9992886586
+full	group_fern	M4	tree	CYP729	ok	2	2	0	2	0.9999997877	0.99999989385	1.0
+full	group_fern	M4	tree	CYP7332	ok	7	7	0	7	0.8484831132	1.0	1.0
+full	group_fern	M4	tree	CYP7333	ok	3	3	0	3	1.0	1.0	1.0
+full	group_fern	M4	tree	CYP7334	ok	6	6	0	6	0.8760793569	1.0	1.0
+full	group_fern	M4	tree	CYP735	ok	4	4	0	4	0.9999999997	1.0	1.0
+full	group_fern	M4	tree	CYP736	ok	4	4	0	4	1.0	1.0	1.0
+full	group_fern	M4	tree	CYP752	ok	25	25	0	25	0.9801182899	1.0	1.0
+full	group_fern	M4	tree	CYP755	ok	3	3	0	3	1.0	1.0	1.0
+full	group_fern	M4	tree	CYP761	ok	1	1	0	1	1.0	1.0	1.0
+full	group_fern	M4	tree	CYP765	ok	1	1	0	1	0.9648176295	0.9648176295	0.9648176295
+full	group_fern	M4	tree	CYP77	ok	6	6	0	6	0.9999999987	1.0	1.0
+full	group_fern	M4	tree	CYP778	ok	5	5	0	5	0.9948052518	0.999999738	1.0
+full	group_fern	M4	tree	CYP787	ok	1	1	0	1	1.0	1.0	1.0
+full	group_fern	M4	tree	CYP792	ok	3	3	0	3	1.0	1.0	1.0
+full	group_fern	M4	tree	CYP794	ok	4	4	0	4	0.9999706931	1.0	1.0
+full	group_fern	M4	tree	CYP819	ok	1	1	0	1	1.0	1.0	1.0
+full	group_fern	M4	tree	CYP821	ok	2	2	0	2	1.0	1.0	1.0
+full	group_fern	M4	tree	CYP828	ok	1	1	0	1	1.0	1.0	1.0
+full	group_fern	M4	tree	CYP866	ok	1	1	0	1	0.9999392876	0.9999392876	0.9999392876
+full	group_fern	M4	tree	CYP87	ok	2	2	0	2	0.9987693041	0.9993838337000001	0.9999983633
+full	group_fern	M4	tree	CYP88	ok	1	1	0	1	1.0	1.0	1.0
+full	group_fern	M4	tree	CYP90	ok	6	6	0	6	0.9981464462	1.0	1.0
+full	group_fern	M4	tree	CYP901	ok	1	1	0	1	1.0	1.0	1.0
+full	group_fern	M4	tree	CYP910	ok	35	35	0	35	0.999831325	1.0	1.0
+full	group_fern	M4	tree	CYP912	ok	17	17	0	17	0.8194907989	1.0	1.0
+full	group_fern	M4	tree	CYP965	ok	1	1	0	1	1.0	1.0	1.0

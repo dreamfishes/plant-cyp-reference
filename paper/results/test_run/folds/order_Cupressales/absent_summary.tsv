@@ -1,0 +1,6 @@
+input	fold	method	mode	family	code	n	same	no_clan	scored	minimum	median	maximum
+full	order_Cupressales	M1		CYP722	ok	1	1	0	1	270.0	270.0	270.0
+full	order_Cupressales	M2		CYP733	ok	1	1	0	1	395.0	395.0	395.0
+full	order_Cupressales	M2_40		CYP733	ok	1	1	0	1	395.0	395.0	395.0
+full	order_Cupressales	M3		CYP733	ok	1	1	0	1	487.5	487.5	487.5
+full	order_Cupressales	M4	tree	CYP733	ok	1	1	0	1	1.0	1.0	1.0

@@ -1,0 +1,85 @@
+== S1 model Q.PLANT+R8; row 1
+   basis {'750': 127, '736Q': 22} SH-aLRT 100.0 UFBoot 100.0
+   nested: supported splits with all 750 and only part of 736: [({'750': 127, '736Q': 22}, 100.0, 100.0)] | holding a non-Q 736: False
+   736Q: n=22 clade SH-aLRT 96.2 UFBoot 100.0
+   750: n=127 clade SH-aLRT 22.5 UFBoot 84.0
+   Q+750: n=149 clade SH-aLRT 100.0 UFBoot 100.0
+   Q+736 all: n=145 not a clade; smallest clade holding all none
+   Q+736 gym: n=113 not a clade; smallest clade holding all none
+   736 gym+ang: n=123 not a clade; smallest clade holding all none
+   750+other736: n=250 not a clade; smallest clade holding all none
+   ingroup: n=272 not a clade; smallest clade holding all none
+   clades around 736Q, outwards:
+      {'736Q': 22} 96.2 100.0 supported {'CYP736Q': 22}
+      {'750': 127, '736Q': 22} 100.0 100.0 supported {'CYP750A': 51, 'CYP750C': 43, 'CYP736Q': 22, 'CYP750F': 17, 'CYP750B': 6, 'CYP750J': 2, 'CYP750R': 2, 'CYP750D': 1}
+      {'750': 127, '736_gym': 85, '736Q': 22} 16.0 26.0 - {'CYP750A': 51, 'CYP750C': 43, 'CYP736B': 37, 'CYP736C': 30, 'CYP736Q': 22, 'CYP750F': 17, 'CYP736E': 14, 'CYP750B': 6}
+      {'750': 127, '736_gym': 88, '736_ang': 32, '736Q': 22} 79.6 60.0 - {'CYP750A': 51, 'CYP750C': 43, 'CYP736B': 37, 'CYP736A': 35, 'CYP736C': 30, 'CYP736Q': 22, 'CYP750F': 17, 'CYP736E': 14}
+   AU pre-specified ML {'logL': -121475.9882, 'deltaL': 0.0, 'bp-RELL': 0.468, 'p-KH': 0.552, 'p-SH': 1.0, 'p-WKH': 0.552, 'p-WSH': 0.914, 'c-ELW': 0.469, 'p-AU': 1.0}
+   AU pre-specified H1 {'logL': -121476.4949, 'deltaL': 0.50669, 'bp-RELL': 0.391, 'p-KH': 0.448, 'p-SH': 0.848, 'p-WKH': 0.448, 'p-WSH': 0.821, 'c-ELW': 0.391, 'p-AU': 0.566}
+   AU pre-specified H2 {'logL': -121876.0609, 'deltaL': 400.07, 'bp-RELL': 0.0, 'p-KH': 0.0, 'p-SH': 0.0, 'p-WKH': 0.0, 'p-WSH': 0.0, 'c-ELW': 1.19e-112, 'p-AU': 1.14e-07}
+   AU pre-specified H2b {'logL': -121535.0689, 'deltaL': 59.081, 'bp-RELL': 0.0039, 'p-KH': 0.0086, 'p-SH': 0.123, 'p-WKH': 0.0086, 'p-WSH': 0.0271, 'c-ELW': 0.0037, 'p-AU': 0.0166}
+   AU pre-specified H3 {'logL': -121526.2596, 'deltaL': 50.271, 'bp-RELL': 0.137, 'p-KH': 0.15, 'p-SH': 0.262, 'p-WKH': 0.15, 'p-WSH': 0.256, 'c-ELW': 0.136, 'p-AU': 0.159}
+   AU post hoc, CYP736F/G free ML {'logL': -121476.0321, 'deltaL': 0.0, 'bp-RELL': 0.466, 'p-KH': 0.552, 'p-SH': 1.0, 'p-WKH': 0.552, 'p-WSH': 0.914, 'c-ELW': 0.467, 'p-AU': 1.0}
+   AU post hoc, CYP736F/G free H1 {'logL': -121476.5389, 'deltaL': 0.50682, 'bp-RELL': 0.387, 'p-KH': 0.448, 'p-SH': 0.844, 'p-WKH': 0.448, 'p-WSH': 0.817, 'c-ELW': 0.387, 'p-AU': 0.578}
+   AU post hoc, CYP736F/G free H2s {'logL': -121536.3017, 'deltaL': 60.27, 'bp-RELL': 0.0045, 'p-KH': 0.0085, 'p-SH': 0.104, 'p-WKH': 0.0085, 'p-WSH': 0.0232, 'c-ELW': 0.00439, 'p-AU': 0.0133}
+   AU post hoc, CYP736F/G free H2bs {'logL': -121533.3769, 'deltaL': 57.345, 'bp-RELL': 0.0008, 'p-KH': 0.0036, 'p-SH': 0.0897, 'p-WKH': 0.0036, 'p-WSH': 0.011, 'c-ELW': 0.000625, 'p-AU': 0.00475}
+   AU post hoc, CYP736F/G free H3s {'logL': -121524.7831, 'deltaL': 48.751, 'bp-RELL': 0.142, 'p-KH': 0.149, 'p-SH': 0.213, 'p-WKH': 0.149, 'p-WSH': 0.225, 'c-ELW': 0.141, 'p-AU': 0.154}
+== S2 model JTT+R8; row 1
+   basis {'750': 127, '736Q': 22} SH-aLRT 99.7 UFBoot 100.0
+   nested: supported splits with all 750 and only part of 736: [({'750': 127, '736Q': 3}, 86.6, 96.0), ({'750': 127, '736Q': 22}, 99.7, 100.0)] | holding a non-Q 736: False
+   736Q: n=22 not a clade; smallest clade holding all ({'750': 127, '736Q': 22}, 99.7, 100.0)
+   750: n=127 clade SH-aLRT 37.9 UFBoot 88.0
+   Q+750: n=149 clade SH-aLRT 99.7 UFBoot 100.0
+   Q+736 all: n=145 not a clade; smallest clade holding all none
+   Q+736 gym: n=113 not a clade; smallest clade holding all none
+   736 gym+ang: n=123 not a clade; smallest clade holding all none
+   750+other736: n=250 not a clade; smallest clade holding all none
+   ingroup: n=272 not a clade; smallest clade holding all none
+   clades around 736Q, outwards:
+      {'750': 127, '736Q': 22} 99.7 100.0 supported {'CYP750A': 51, 'CYP750C': 43, 'CYP736Q': 22, 'CYP750F': 17, 'CYP750B': 6, 'CYP750J': 2, 'CYP750R': 2, 'CYP750D': 1}
+      {'750': 127, '736Q': 22, '736_gym': 16} 23.5 25.0 - {'CYP750A': 51, 'CYP750C': 43, 'CYP736Q': 22, 'CYP750F': 17, 'CYP736E': 14, 'CYP750B': 6, 'CYP736C': 2, 'CYP750J': 2}
+      {'750': 127, '736_gym': 88, '736_ang': 32, '736Q': 22} 90.4 75.0 - {'CYP750A': 51, 'CYP750C': 43, 'CYP736B': 37, 'CYP736A': 35, 'CYP736C': 30, 'CYP736Q': 22, 'CYP750F': 17, 'CYP736E': 14}
+   AU pre-specified ML {'logL': -106213.4956, 'deltaL': 0.077567, 'bp-RELL': 0.472, 'p-KH': 0.503, 'p-SH': 0.822, 'p-WKH': 0.503, 'p-WSH': 0.822, 'c-ELW': 0.472, 'p-AU': 0.593}
+   AU pre-specified H1 {'logL': -106213.4181, 'deltaL': 0.0, 'bp-RELL': 0.478, 'p-KH': 0.496, 'p-SH': 1.0, 'p-WKH': 0.496, 'p-WSH': 0.84, 'c-ELW': 0.478, 'p-AU': 1.0}
+   AU pre-specified H2 {'logL': -106560.7415, 'deltaL': 347.32, 'bp-RELL': 0.0, 'p-KH': 0.0, 'p-SH': 0.0, 'p-WKH': 0.0, 'p-WSH': 0.0, 'c-ELW': 4.87e-82, 'p-AU': 6.07e-05}
+   AU pre-specified H2b {'logL': -106260.39, 'deltaL': 46.972, 'bp-RELL': 0.0404, 'p-KH': 0.0553, 'p-SH': 0.194, 'p-WKH': 0.0553, 'p-WSH': 0.159, 'c-ELW': 0.0408, 'p-AU': 0.058}
+   AU pre-specified H3 {'logL': -106261.3501, 'deltaL': 47.932, 'bp-RELL': 0.0089, 'p-KH': 0.0239, 'p-SH': 0.176, 'p-WKH': 0.0239, 'p-WSH': 0.0807, 'c-ELW': 0.00895, 'p-AU': 0.0322}
+   AU post hoc, CYP736F/G free ML {'logL': -106213.4783, 'deltaL': 0.077071, 'bp-RELL': 0.47, 'p-KH': 0.503, 'p-SH': 0.8, 'p-WKH': 0.503, 'p-WSH': 0.798, 'c-ELW': 0.471, 'p-AU': 0.61}
+   AU post hoc, CYP736F/G free H1 {'logL': -106213.4013, 'deltaL': 0.0, 'bp-RELL': 0.472, 'p-KH': 0.496, 'p-SH': 1.0, 'p-WKH': 0.496, 'p-WSH': 0.849, 'c-ELW': 0.471, 'p-AU': 1.0}
+   AU post hoc, CYP736F/G free H2s {'logL': -106268.4874, 'deltaL': 55.086, 'bp-RELL': 0.0263, 'p-KH': 0.0343, 'p-SH': 0.0693, 'p-WKH': 0.0343, 'p-WSH': 0.0763, 'c-ELW': 0.026, 'p-AU': 0.0449}
+   AU post hoc, CYP736F/G free H2bs {'logL': -106254.2879, 'deltaL': 40.887, 'bp-RELL': 0.0038, 'p-KH': 0.0193, 'p-SH': 0.0881, 'p-WKH': 0.0193, 'p-WSH': 0.0625, 'c-ELW': 0.00403, 'p-AU': 0.028}
+   AU post hoc, CYP736F/G free H3s {'logL': -106254.7094, 'deltaL': 41.308, 'bp-RELL': 0.0278, 'p-KH': 0.0418, 'p-SH': 0.136, 'p-WKH': 0.0418, 'p-WSH': 0.112, 'c-ELW': 0.0279, 'p-AU': 0.0456}
+FINAL row 1 per scheme {'S1': (1, True, False), 'S2': (1, True, False)}
+== Ginkgoales fast 162 0   CYP96:76,CYP951:9
+== Ginkgoales full 162 0 95.9 100.0 CYP96:76,CYP951:9,CYP957:1
+   full tree, around CYP951: {'CYP951': 9} 100.0 100.0 supported
+   full tree, around CYP951: {'CYP951': 9, 'CYP86': 5} 100.0 100.0 supported
+   full tree, around CYP951: {'CYP86': 24, 'CYP951': 9} 100.0 100.0 supported
+   full tree, around CYP951: {'CYP86': 53, 'CYP951': 9, 'CYP957': 1} 98.7 99.0 supported
+   full tree, around CYP951: {'CYP86': 98, 'CYP951': 9, 'CYP957': 1} 99.7 100.0 supported
+   full tree, around CYP951: {'CYP86': 115, 'CYP96': 76, 'CYP951': 9, 'CYP957': 1} 94.9 60.0 -
+== Pinales fast 140 0   CYP96:76,CYP951:9,CYP957:1
+== Pinales full 140 0 95.3 99.0 CYP96:76,CYP951:9,CYP957:1
+   full tree, around CYP951: {'CYP951': 9} 100.0 100.0 supported
+   full tree, around CYP951: {'CYP86': 9, 'CYP951': 9} 91.9 100.0 supported
+   full tree, around CYP951: {'CYP86': 10, 'CYP951': 9} 100.0 100.0 supported
+   full tree, around CYP951: {'CYP86': 35, 'CYP951': 9, 'CYP957': 1} 90.2 41.0 -
+   full tree, around CYP951: {'CYP86': 42, 'CYP951': 9, 'CYP957': 1} 93.8 52.0 -
+   full tree, around CYP951: {'CYP86': 81, 'CYP951': 9, 'CYP957': 1} 99.6 99.0 supported
+== Salviniales fast 175 0   CYP96:76,CYP951:9,CYP957:1
+== Salviniales full 175 0 96.1 99.0 CYP96:76,CYP951:9,CYP957:1
+   full tree, around CYP951: {'CYP951': 9} 100.0 100.0 supported
+   full tree, around CYP951: {'CYP951': 9, 'CYP86': 5} 100.0 100.0 supported
+   full tree, around CYP951: {'CYP86': 24, 'CYP951': 9} 45.7 83.0 -
+   full tree, around CYP951: {'CYP86': 25, 'CYP951': 9} 100.0 100.0 supported
+   full tree, around CYP951: {'CYP86': 60, 'CYP951': 9, 'CYP957': 1} 97.9 99.0 supported
+   full tree, around CYP951: {'CYP86': 67, 'CYP951': 9, 'CYP957': 1} 70.5 94.0 -
+== Marchantiales fast 183 0   CYP96:76,CYP951:9,CYP957:1
+== Marchantiales full 183 0 99.5 100.0 CYP96:76,CYP951:9,CYP957:1
+   full tree, around CYP951: {'CYP951': 9} 100.0 100.0 supported
+   full tree, around CYP951: {'CYP951': 9, 'CYP86': 5} 100.0 100.0 supported
+   full tree, around CYP951: {'CYP86': 24, 'CYP951': 9} 54.9 93.0 -
+   full tree, around CYP951: {'CYP86': 25, 'CYP951': 9} 100.0 100.0 supported
+   full tree, around CYP951: {'CYP86': 60, 'CYP951': 9, 'CYP957': 1} 96.4 99.0 supported
+   full tree, around CYP951: {'CYP86': 67, 'CYP951': 9, 'CYP957': 1} 69.9 94.0 -
+B verdicts {('true paraphyly', 'supported branch holds the intruders and part of CYP86'): 17, ('unresolved', 'root branch: outside the whole clan, not caused by CYP86 non-monophyly'): 7}

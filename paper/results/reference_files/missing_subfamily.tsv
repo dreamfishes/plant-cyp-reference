@@ -1,0 +1,111 @@
+subfamily	records	Hansen	Nelson	other	groups	species	ids
+CYP71AH	1	0	1	0	angiosperm	Solanum tuberosum	Stu_CYP71AH9
+CYP71BL	1	0	1	0	angiosperm	Solanum tuberosum	Stu_CYP71BL1
+CYP71BM	1	0	1	0	angiosperm	Solanum tuberosum	Stu_CYP71BM1
+CYP71Q	3	0	3	0	angiosperm	Brachypodium distachyon,Oryza sativa	Bdi_CYP71Q5,Osa_CYP71Q1,Osa_CYP71Q2
+CYP71U	2	0	2	0	angiosperm	Oryza sativa	Osa_CYP71U2,Osa_CYP71U3
+CYP74T	6	6	0	0	fern	Azolla filiculoides,Pteridium aquilinum,Salvinia cucullata	H8_48,H8_49,H8_50,H8_51,H8_52,H8_53
+CYP75C	2	2	0	0	gymnosperm	Callitropsis nootkatensis	H9_100,H9_99
+CYP76BL	1	1	0	0	gymnosperm	Callitropsis nootkatensis	H9_296
+CYP79C	2	0	2	0	angiosperm	Arabidopsis thaliana	Ath_CYP79C1,Ath_CYP79C2
+CYP81G	1	0	1	0	angiosperm	Arabidopsis thaliana	Ath_CYP81G1
+CYP81T	1	0	1	0	angiosperm	Populus trichocarpa	Ptr_CYP81T1
+CYP86AN	1	1	0	0	gymnosperm	Ginkgo biloba	H9_699
+CYP86AP	9	9	0	0	fern	Azolla filiculoides,Salvinia cucullata	H8_100,H8_103,H8_104,H8_105,H8_106,H8_94,H8_96,H8_97,H8_98
+CYP86G	1	0	1	0	angiosperm	Solanum tuberosum	Stu_CYP86G1
+CYP87E	1	0	1	0	angiosperm	Solanum tuberosum	Stu_CYP87E3
+CYP88G	1	0	1	0	angiosperm	Solanum tuberosum	Stu_CYP88G1
+CYP88V	1	1	0	0	fern	Salvinia cucullata	H8_107
+CYP89F	1	0	1	0	angiosperm	Oryza sativa	Osa_CYP89F1
+CYP90F	1	0	1	0	lycophyte	Selaginella moellendorffii	Smo_CYP90F1
+CYP90L	1	1	0	0	lycophyte	Pseudolycopodiella caroliniana	H7_37
+CYP90U	2	2	0	0	fern	Azolla filiculoides,Salvinia cucullata	H8_117,H8_118
+CYP90V	1	1	0	0	fern	Pteridium aquilinum	H8_119
+CYP94AA	3	3	0	0	fern	Azolla filiculoides,Salvinia cucullata	H8_120,H8_122,H8_123
+CYP94F	1	0	1	0	angiosperm	Populus trichocarpa	Ptr_CYP94F1
+CYP94G	1	0	1	0	moss	Physcomitrella patens	Ppa_CYP94G1
+CYP94H	1	0	1	0	moss	Physcomitrella patens	Ppa_CYP94H1
+CYP701B	1	0	1	0	moss	Physcomitrella patens	Ppa_CYP701B1
+CYP703M	2	2	0	0	fern	Azolla filiculoides,Salvinia cucullata	H8_152,H8_153
+CYP704AF	3	3	0	0	fern	Azolla filiculoides,Pteridium aquilinum,Salvinia cucullata	H8_195,H8_196,H8_197
+CYP704D	1	0	1	0	moss	Physcomitrella patens	Ppa_CYP704D1
+CYP704S	1	1	0	0	hornwort	Megaceros vincentianus	H6_29
+CYP709D	1	0	1	0	angiosperm	Oryza sativa	Osa_CYP709D1
+CYP711C	2	2	0	0	fern	Cryptogramma acrostichoides,Pteridium aquilinum	H8_209,H8_210
+CYP714F	1	0	1	0	angiosperm	Populus trichocarpa	Ptr_CYP714F1
+CYP716BD	3	3	0	0	fern	Dipteris conjugata	H8_261,H8_262,H8_263
+CYP716BF	1	1	0	0	fern	Botrypus virginianus	H8_307
+CYP716BY	2	2	0	0	fern	Salvinia cucullata	H8_318,H8_319
+CYP722C	1	0	1	0	angiosperm	Solanum tuberosum	Stu_CYP722C1
+CYP724A	1	0	1	0	angiosperm	Arabidopsis thaliana	Ath_CYP724A1
+CYP728G	1	0	1	0	angiosperm	Carica papaya	Cpa_CYP728G2
+CYP728J	1	0	1	0	angiosperm	Amborella trichopoda	Atr_CYP728J1
+CYP735F	1	1	0	0	fern	Salvinia cucullata	H8_331
+CYP735G	4	4	0	0	fern	Azolla filiculoides,Diplazium wichurae,Pteridium aquilinum,Salvinia cucullata	H8_332,H8_333,H8_335,H8_337
+CYP751A	1	0	1	0	moss	Physcomitrella patens	Ppa_CYP751A1
+CYP752A	1	0	1	0	moss	Physcomitrella patens	Ppa_CYP752A1
+CYP754A	1	0	1	0	moss	Physcomitrella patens	Ppa_CYP754A1
+CYP754B	1	0	1	0	moss	Physcomitrella patens	Ppa_CYP754B1
+CYP755A	1	0	1	0	moss	Physcomitrella patens	Ppa_CYP755A1
+CYP758C	2	0	2	0	moss	Physcomitrella patens	Ppa_CYP758C1,Ppa_CYP758C2
+CYP758D	1	0	1	0	moss	Physcomitrella patens	Ppa_CYP758D1
+CYP759A	1	0	1	0	moss	Physcomitrella patens	Ppa_CYP759A1
+CYP761A	1	0	1	0	moss	Physcomitrella patens	Ppa_CYP761A1
+CYP761B	1	0	1	0	moss	Physcomitrella patens	Ppa_CYP761B1
+CYP761C	1	0	1	0	moss	Physcomitrella patens	Ppa_CYP761C1
+CYP761D	1	0	1	0	moss	Physcomitrella patens	Ppa_CYP761D1
+CYP761J	1	1	0	0	moss	Encalypta streptocarpa	H4_982
+CYP763B	2	0	2	0	moss	Physcomitrella patens	Ppa_CYP763B1,Ppa_CYP763B2
+CYP765A	1	0	1	0	moss	Physcomitrella patens	Ppa_CYP765A1
+CYP765E	3	3	0	0	fern	Azolla filiculoides,Pteridium aquilinum,Salvinia cucullata	H8_342,H8_343,H8_344
+CYP765F	1	1	0	0	fern	Ophioglossum vulgatum	H8_345
+CYP766A	1	0	1	0	moss	Physcomitrella patens	Ppa_CYP766A1
+CYP766B	1	0	1	0	moss	Physcomitrella patens	Ppa_CYP766B1
+CYP766C	1	0	1	0	moss	Physcomitrella patens	Ppa_CYP766C1
+CYP780B	1	0	1	0	lycophyte	Selaginella moellendorffii	Smo_CYP780B1
+CYP784A	1	0	1	0	lycophyte	Selaginella moellendorffii	Smo_CYP784A1
+CYP787A	2	0	2	0	lycophyte	Selaginella moellendorffii	Smo_CYP787A1,Smo_CYP787A2
+CYP787B	1	0	1	0	lycophyte	Selaginella moellendorffii	Smo_CYP787B1
+CYP791C	1	0	1	0	lycophyte	Selaginella moellendorffii	Smo_CYP791C1
+CYP796A	1	0	1	0	lycophyte	Selaginella moellendorffii	Smo_CYP796A1
+CYP797C	3	0	3	0	lycophyte	Selaginella moellendorffii	Smo_CYP797C1,Smo_CYP797C3,Smo_CYP797C5
+CYP798A	4	4	0	0	gymnosperm	Picea glauca,Pinus taeda	H9_1985,H9_1987,H9_1988,H9_1993
+CYP798C	1	1	0	0	gymnosperm	Ginkgo biloba	H9_1998
+CYP805A	6	6	0	0	gymnosperm	Callitropsis nootkatensis,Ginkgo biloba,Thuja plicata	H9_2000,H9_2001,H9_2002,H9_2003,H9_2004,H9_2005
+CYP867L	1	1	0	0	gymnosperm	Ginkgo biloba	H9_2291
+CYP919C	2	2	0	0	fern	Azolla filiculoides,Salvinia cucullata	H8_348,H8_349
+CYP947F	2	2	0	0	fern	Pteridium aquilinum,Salvinia cucullata	H8_353,H8_354
+CYP974B	1	1	0	0	fern	Pteridium aquilinum	H8_357
+CYP975C	1	1	0	0	fern	Pteridium aquilinum	H8_360
+CYP977E	4	4	0	0	fern	Azolla filiculoides,Salvinia cucullata	H8_374,H8_375,H8_376,H8_377
+CYP978E	1	1	0	0	fern	Salvinia cucullata	H8_385
+CYP978F	1	1	0	0	fern	Azolla filiculoides	H8_386
+CYP979D	1	1	0	0	fern	Salvinia cucullata	H8_391
+CYP981AD	4	4	0	0	fern	Azolla filiculoides	H8_475,H8_477,H8_478,H8_484
+CYP981L	2	2	0	0	fern	Cystopteris fragilis	H8_446,H8_447
+CYP981W	1	1	0	0	fern	Pteridium aquilinum	H8_471
+CYP982A	6	6	0	0	fern	Azolla filiculoides,Cryptogramma acrostichoides,Pteridium aquilinum,Salvinia cucullata	H8_496,H8_497,H8_498,H8_499,H8_500,H8_501
+CYP983F	1	1	0	0	fern	Azolla filiculoides	H8_508
+CYP984A	2	2	0	0	fern	Pteridium aquilinum	H8_512,H8_513
+CYP985A	1	1	0	0	fern	Pteridium aquilinum	H8_515
+CYP988A	2	2	0	0	fern	Pteridium aquilinum	H8_522,H8_523
+CYP990B	4	4	0	0	fern	Azolla filiculoides,Pteridium aquilinum,Salvinia cucullata	H8_529,H8_530,H8_531,H8_532
+CYP993A	4	4	0	0	fern	Azolla filiculoides	H8_579,H8_580,H8_581,H8_582
+CYP993B	6	6	0	0	fern	Azolla filiculoides	H8_588,H8_589,H8_591,H8_592,H8_593,H8_594
+CYP995A	1	1	0	0	fern	Danaea nodosa	H8_609
+CYP7003A	5	5	0	0	fern	Azolla filiculoides	H8_622,H8_623,H8_624,H8_625,H8_626
+CYP7003B	1	1	0	0	fern	Salvinia cucullata	H8_630
+CYP7003C	1	1	0	0	fern	Azolla filiculoides	H8_631
+CYP7003D	3	3	0	0	fern	Salvinia cucullata	H8_632,H8_633,H8_634
+CYP7005A	1	1	0	0	fern	Osmunda javanica	H8_637
+CYP7011A	1	1	0	0	fern	Pteridium aquilinum	H8_658
+CYP7020A	5	5	0	0	fern	Brainea insignis,Ceratopteris richardii,Ceratopteris thalictroides,Hypolepis punctata,Lygodium japonicum	H8_676,H8_679,H8_680,H8_681,H8_682
+CYP7330A	3	3	0	0	fern	Salvinia cucullata	H8_685,H8_686,H8_687
+CYP7331A	1	1	0	0	fern	Salvinia cucullata	H8_690
+CYP7331B	1	1	0	0	fern	Salvinia cucullata	H8_692
+CYP7331C	9	9	0	0	fern	Salvinia cucullata	H8_694,H8_695,H8_696,H8_697,H8_698,H8_699,H8_700,H8_701,H8_702
+CYP7331D	5	5	0	0	fern	Azolla filiculoides	H8_703,H8_704,H8_705,H8_706,H8_707
+CYP7331E	1	1	0	0	fern	Azolla filiculoides	H8_708
+CYP7336A	3	3	0	0	fern	Azolla filiculoides	H8_717,H8_718,H8_719
+CYP7337A	2	2	0	0	fern	Azolla filiculoides	H8_720,H8_721
+CYP7339K	1	1	0	0	fern	Pteridium aquilinum	H8_753

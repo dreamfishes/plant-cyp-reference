@@ -1,0 +1,16 @@
+family	records	Hansen	Nelson	other	groups	species	ids
+CYP752	1	0	1	0	moss	Physcomitrella patens	Ppa_CYP752A1
+CYP805	6	6	0	0	gymnosperm	Callitropsis nootkatensis,Ginkgo biloba,Thuja plicata	H9_2000,H9_2001,H9_2002,H9_2003,H9_2004,H9_2005
+CYP974	1	1	0	0	fern	Pteridium aquilinum	H8_357
+CYP982	6	6	0	0	fern	Azolla filiculoides,Cryptogramma acrostichoides,Pteridium aquilinum,Salvinia cucullata	H8_496,H8_497,H8_498,H8_499,H8_500,H8_501
+CYP984	2	2	0	0	fern	Pteridium aquilinum	H8_512,H8_513
+CYP985	1	1	0	0	fern	Pteridium aquilinum	H8_515
+CYP988	2	2	0	0	fern	Pteridium aquilinum	H8_522,H8_523
+CYP993	10	10	0	0	fern	Azolla filiculoides	H8_579,H8_580,H8_581,H8_582,H8_588,H8_589,H8_591,H8_592,H8_593,H8_594
+CYP995	1	1	0	0	fern	Danaea nodosa	H8_609
+CYP7003	10	10	0	0	fern	Azolla filiculoides,Salvinia cucullata	H8_622,H8_623,H8_624,H8_625,H8_626,H8_630,H8_631,H8_632,H8_633,H8_634
+CYP7020	5	5	0	0	fern	Brainea insignis,Ceratopteris richardii,Ceratopteris thalictroides,Hypolepis punctata,Lygodium japonicum	H8_676,H8_679,H8_680,H8_681,H8_682
+CYP7330	3	3	0	0	fern	Salvinia cucullata	H8_685,H8_686,H8_687
+CYP7331	17	17	0	0	fern	Azolla filiculoides,Salvinia cucullata	H8_690,H8_692,H8_694,H8_695,H8_696,H8_697,H8_698,H8_699,H8_700,H8_701,H8_702,H8_703,H8_704,H8_705,H8_706,H8_707,H8_708
+CYP7336	3	3	0	0	fern	Azolla filiculoides	H8_717,H8_718,H8_719
+CYP7337	2	2	0	0	fern	Azolla filiculoides	H8_720,H8_721

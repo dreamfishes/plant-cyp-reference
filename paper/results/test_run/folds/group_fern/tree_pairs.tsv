@@ -1,0 +1,395 @@
+fold	input	query	truth	known	m2_family	m2_right	m4_family	m4_code	m4_right
+group_fern	full	H8_100	CYP86	1	CYP86	1	CYP86	ok	1
+group_fern	full	H8_103	CYP86	1	CYP86	1		low_lwr	0
+group_fern	full	H8_104	CYP86	1	CYP86	1		low_lwr	0
+group_fern	full	H8_105	CYP86	1	CYP86	1		low_lwr	0
+group_fern	full	H8_106	CYP86	1	CYP86	1	CYP86	ok	1
+group_fern	full	H8_107	CYP88	1	CYP88	1	CYP88	ok	1
+group_fern	full	H8_110	CYP90	1	CYP90	1	CYP90	ok	1
+group_fern	full	H8_111	CYP90	1	CYP90	1	CYP90	ok	1
+group_fern	full	H8_113	CYP90	1	CYP90	1	CYP90	ok	1
+group_fern	full	H8_114	CYP90	1	CYP90	1	CYP90	ok	1
+group_fern	full	H8_115	CYP90	1	CYP90	1	CYP90	ok	1
+group_fern	full	H8_116	CYP90	1	CYP90	1	CYP90	ok	1
+group_fern	full	H8_117	CYP90	1	CYP90	1	CYP90	ok	1
+group_fern	full	H8_118	CYP90	1	CYP90	1		low_lwr	0
+group_fern	full	H8_119	CYP90	1	CYP90	1	CYP90	ok	1
+group_fern	full	H8_120	CYP94	1	CYP94	1		low_lwr	0
+group_fern	full	H8_122	CYP94	1	CYP94	1		low_lwr	0
+group_fern	full	H8_123	CYP94	1	CYP94	1		low_lwr	0
+group_fern	full	H8_13	CYP73	1	CYP73	1	CYP73	ok	1
+group_fern	full	H8_138	CYP98	1	CYP98	1	CYP98	ok	1
+group_fern	full	H8_139	CYP98	1	CYP98	1	CYP98	ok	1
+group_fern	full	H8_14	CYP73	1	CYP73	1	CYP73	ok	1
+group_fern	full	H8_140	CYP98	1	CYP98	1	CYP98	ok	1
+group_fern	full	H8_141	CYP98	1	CYP98	1	CYP98	ok	1
+group_fern	full	H8_143	CYP98	1	CYP98	1	CYP98	ok	1
+group_fern	full	H8_144	CYP701	1	CYP701	1	CYP701	ok	1
+group_fern	full	H8_145	CYP701	1	CYP701	1	CYP701	ok	1
+group_fern	full	H8_146	CYP701	1	CYP701	1	CYP701	ok	1
+group_fern	full	H8_147	CYP701	1	CYP701	1	CYP701	ok	1
+group_fern	full	H8_148	CYP703	1	CYP703	1	CYP703	ok	1
+group_fern	full	H8_149	CYP703	1	CYP703	1	CYP703	ok	1
+group_fern	full	H8_15	CYP73	1	CYP73	1	CYP73	ok	1
+group_fern	full	H8_150	CYP703	1	CYP703	1	CYP703	ok	1
+group_fern	full	H8_152	CYP703	1	CYP703	1	CYP703	ok	1
+group_fern	full	H8_153	CYP703	1	CYP703	1	CYP703	ok	1
+group_fern	full	H8_154	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_156	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_158	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_159	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_16	CYP73	1	CYP73	1	CYP73	ok	1
+group_fern	full	H8_163	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_166	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_168	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_17	CYP73	1	CYP73	1	CYP73	ok	1
+group_fern	full	H8_172	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_173	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_174	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_175	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_176	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_177	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_178	CYP704	1	CYP704	1		low_lwr	0
+group_fern	full	H8_179	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_18	CYP73	1	CYP73	1	CYP73	ok	1
+group_fern	full	H8_180	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_184	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_187	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_189	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_19	CYP73	1	CYP73	1	CYP73	ok	1
+group_fern	full	H8_190	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_191	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_192	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_195	CYP704	1	CYP704	1		low_lwr	0
+group_fern	full	H8_196	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_197	CYP704	1	CYP704	1	CYP704	ok	1
+group_fern	full	H8_199	CYP707	1	CYP707	1	CYP707	ok	1
+group_fern	full	H8_20	CYP73	1	CYP73	1	CYP73	ok	1
+group_fern	full	H8_201	CYP707	1	CYP707	1	CYP707	ok	1
+group_fern	full	H8_202	CYP707	1	CYP707	1	CYP707	ok	1
+group_fern	full	H8_203	CYP707	1	CYP707	1	CYP707	ok	1
+group_fern	full	H8_21	CYP73	1	CYP73	1	CYP73	ok	1
+group_fern	full	H8_211	CYP715	1	CYP715	1		low_lwr	0
+group_fern	full	H8_212	CYP715	1	CYP715	1		low_lwr	0
+group_fern	full	H8_213	CYP715	1	CYP715	1		low_lwr	0
+group_fern	full	H8_214	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_215	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_22	CYP73	1	CYP73	1	CYP73	ok	1
+group_fern	full	H8_221	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_224	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_227	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_23	CYP73	1	CYP73	1	CYP73	ok	1
+group_fern	full	H8_232	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_233	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_237	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_241	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_244	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_245	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_246	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_247	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_248	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_249	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_25	CYP73	1	CYP73	1	CYP73	ok	1
+group_fern	full	H8_250	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_251	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_253	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_254	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_26	CYP73	1	CYP73	1	CYP73	ok	1
+group_fern	full	H8_261	CYP716	1	CYP716	1		low_lwr	0
+group_fern	full	H8_262	CYP716	1	CYP716	1		low_lwr	0
+group_fern	full	H8_263	CYP716	1	CYP716	1		low_lwr	0
+group_fern	full	H8_264	CYP716	1	CYP716	1		low_lwr	0
+group_fern	full	H8_265	CYP716	1	CYP716	1		low_lwr	0
+group_fern	full	H8_266	CYP716	1	CYP716	1		low_lwr	0
+group_fern	full	H8_267	CYP716	1	CYP716	1		low_lwr	0
+group_fern	full	H8_268	CYP716	1	CYP716	1		low_lwr	0
+group_fern	full	H8_269	CYP716	1	CYP716	1		low_lwr	0
+group_fern	full	H8_27	CYP73	1	CYP73	1	CYP73	ok	1
+group_fern	full	H8_270	CYP716	1	CYP716	1		low_lwr	0
+group_fern	full	H8_271	CYP716	1	CYP716	1		low_lwr	0
+group_fern	full	H8_272	CYP716	1	CYP716	1		low_lwr	0
+group_fern	full	H8_274	CYP716	1	CYP716	1		low_lwr	0
+group_fern	full	H8_278	CYP716	1	CYP716	1		low_lwr	0
+group_fern	full	H8_279	CYP716	1	CYP716	1		low_lwr	0
+group_fern	full	H8_28	CYP73	1	CYP73	1	CYP73	ok	1
+group_fern	full	H8_281	CYP716	1	CYP716	1		low_lwr	0
+group_fern	full	H8_285	CYP716	1	CYP716	1		low_lwr	0
+group_fern	full	H8_29	CYP73	1	CYP73	1	CYP73	ok	1
+group_fern	full	H8_307	CYP716	1	CYP716	1		low_lwr	0
+group_fern	full	H8_309	CYP716	1	CYP716	1		low_lwr	0
+group_fern	full	H8_310	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_311	CYP716	1	CYP725	0		low_lwr	0
+group_fern	full	H8_312	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_314	CYP716	1	CYP716	1		low_lwr	0
+group_fern	full	H8_317	CYP716	1	CYP716	1		low_lwr	0
+group_fern	full	H8_318	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_319	CYP716	1	CYP716	1	CYP716	ok	1
+group_fern	full	H8_324	CYP729	1	CYP729	1	CYP729	ok	1
+group_fern	full	H8_326	CYP733	1	CYP733	1		low_lwr	0
+group_fern	full	H8_329	CYP735	1	CYP735	1	CYP735	ok	1
+group_fern	full	H8_331	CYP735	1	CYP735	1	CYP735	ok	1
+group_fern	full	H8_332	CYP735	1	CYP735	1	CYP775	ok	0
+group_fern	full	H8_333	CYP735	1	CYP735	1	CYP735	ok	1
+group_fern	full	H8_335	CYP735	1	CYP735	1	CYP735	ok	1
+group_fern	full	H8_337	CYP735	1	CYP735	1	CYP735	ok	1
+group_fern	full	H8_342	CYP765	1	CYP765	1	CYP765	ok	1
+group_fern	full	H8_343	CYP765	1	CYP765	1	CYP765	ok	1
+group_fern	full	H8_344	CYP765	1	CYP765	1	CYP765	ok	1
+group_fern	full	H8_345	CYP765	1	CYP765	1	CYP765	ok	1
+group_fern	full	H8_348	CYP919	1	CYP919	1	CYP919	ok	1
+group_fern	full	H8_349	CYP919	1	CYP919	1	CYP919	ok	1
+group_fern	full	H8_353	CYP947	1	CYP947	1	CYP947	ok	1
+group_fern	full	H8_354	CYP947	1	CYP947	1	CYP947	ok	1
+group_fern	full	H8_357	CYP974	0	CYP87	0	CYP87	ok	0
+group_fern	full	H8_358	CYP975	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_359	CYP975	0	CYP736	0	CYP7035	ok	0
+group_fern	full	H8_360	CYP975	0	CYP736	0	CYP912	ok	0
+group_fern	full	H8_362	CYP976	0	CYP866	0	CYP7025	ok	0
+group_fern	full	H8_363	CYP976	0	CYP866	0		low_lwr	0
+group_fern	full	H8_364	CYP976	0	CYP866	0		low_lwr	0
+group_fern	full	H8_365	CYP976	0	CYP866	0	CYP765	ok	0
+group_fern	full	H8_366	CYP977	0	CYP814	0	CYP778	ok	0
+group_fern	full	H8_369	CYP977	0	CYP866	0	CYP7030	ok	0
+group_fern	full	H8_371	CYP977	0	CYP866	0	CYP778	ok	0
+group_fern	full	H8_372	CYP977	0	CYP866	0	CYP778	ok	0
+group_fern	full	H8_374	CYP977	0	CYP866	0		low_lwr	0
+group_fern	full	H8_375	CYP977	0	CYP866	0		low_lwr	0
+group_fern	full	H8_376	CYP977	0	CYP866	0		low_lwr	0
+group_fern	full	H8_377	CYP977	0	CYP866	0	CYP7030	ok	0
+group_fern	full	H8_382	CYP978	0	CYP750	0	CYP7035	ok	0
+group_fern	full	H8_383	CYP978	0	CYP736	0	CYP7035	ok	0
+group_fern	full	H8_384	CYP978	0	CYP750	0	CYP7035	ok	0
+group_fern	full	H8_385	CYP978	0	CYP736	0	CYP7035	ok	0
+group_fern	full	H8_386	CYP978	0	CYP750	0	CYP910	ok	0
+group_fern	full	H8_387	CYP979	0	CYP90	0	CYP90	ok	0
+group_fern	full	H8_390	CYP979	0	CYP90	0	CYP90	ok	0
+group_fern	full	H8_391	CYP979	0	CYP90	0	CYP90	ok	0
+group_fern	full	H8_393	CYP981	0	CYP93	0	CYP7333	ok	0
+group_fern	full	H8_394	CYP981	0	CYP93	0	CYP7035	ok	0
+group_fern	full	H8_395	CYP981	0	CYP736	0	CYP752	ok	0
+group_fern	full	H8_396	CYP981	0	CYP92	0	CYP7334	ok	0
+group_fern	full	H8_399	CYP981	0	CYP736	0	CYP755	ok	0
+group_fern	full	H8_400	CYP981	0	CYP736	0	CYP7035	ok	0
+group_fern	full	H8_401	CYP981	0	CYP736	0	CYP794	ok	0
+group_fern	full	H8_402	CYP981	0	CYP736	0	CYP7332	ok	0
+group_fern	full	H8_403	CYP981	0	CYP92	0	CYP787	ok	0
+group_fern	full	H8_406	CYP981	0	CYP92	0	CYP7035	ok	0
+group_fern	full	H8_407	CYP981	0	CYP736	0		low_lwr	0
+group_fern	full	H8_408	CYP981	0	CYP92	0		low_lwr	0
+group_fern	full	H8_411	CYP981	0	CYP736	0	CYP752	ok	0
+group_fern	full	H8_416	CYP981	0	CYP736	0	CYP7333	ok	0
+group_fern	full	H8_417	CYP981	0	CYP93	0	CYP7333	ok	0
+group_fern	full	H8_419	CYP981	0	CYP736	0	CYP7035	ok	0
+group_fern	full	H8_420	CYP981	0	CYP736	0	CYP7334	ok	0
+group_fern	full	H8_422	CYP981	0	CYP92	0	CYP901	ok	0
+group_fern	full	H8_423	CYP981	0	CYP92	0	CYP752	ok	0
+group_fern	full	H8_424	CYP981	0	CYP92	0	CYP910	ok	0
+group_fern	full	H8_425	CYP981	0	CYP736	0	CYP752	ok	0
+group_fern	full	H8_426	CYP981	0	CYP92	0	CYP7332	ok	0
+group_fern	full	H8_429	CYP981	0	CYP92	0	CYP794	ok	0
+group_fern	full	H8_431	CYP981	0	CYP93	0	CYP910	ok	0
+group_fern	full	H8_434	CYP981	0	CYP92	0	CYP752	ok	0
+group_fern	full	H8_435	CYP981	0	CYP736	0	CYP752	ok	0
+group_fern	full	H8_436	CYP981	0	CYP92	0	CYP752	ok	0
+group_fern	full	H8_437	CYP981	0	CYP736	0	CYP7035	ok	0
+group_fern	full	H8_439	CYP981	0	CYP736	0	CYP7035	ok	0
+group_fern	full	H8_440	CYP981	0	CYP92	0	CYP794	ok	0
+group_fern	full	H8_441	CYP981	0	CYP92	0	CYP794	ok	0
+group_fern	full	H8_442	CYP981	0	CYP92	0	CYP7035	ok	0
+group_fern	full	H8_444	CYP981	0	CYP736	0	CYP752	ok	0
+group_fern	full	H8_445	CYP981	0	CYP92	0	CYP761	ok	0
+group_fern	full	H8_446	CYP981	0	CYP92	0	CYP7035	ok	0
+group_fern	full	H8_447	CYP981	0	CYP92	0	CYP7035	ok	0
+group_fern	full	H8_449	CYP981	0	CYP828	0	CYP7035	ok	0
+group_fern	full	H8_450	CYP981	0	CYP92	0		low_lwr	0
+group_fern	full	H8_451	CYP981	0	CYP92	0	CYP755	ok	0
+group_fern	full	H8_452	CYP981	0	CYP736	0	CYP7334	ok	0
+group_fern	full	H8_453	CYP981	0	CYP736	0	CYP7334	ok	0
+group_fern	full	H8_454	CYP981	0	CYP92	0	CYP7332	ok	0
+group_fern	full	H8_455	CYP981	0	CYP92	0		low_lwr	0
+group_fern	full	H8_457	CYP981	0	CYP92	0	CYP7035	ok	0
+group_fern	full	H8_458	CYP981	0	CYP92	0	CYP7035	ok	0
+group_fern	full	H8_459	CYP981	0	CYP92	0	CYP752	ok	0
+group_fern	full	H8_461	CYP981	0	CYP736	0	CYP752	ok	0
+group_fern	full	H8_462	CYP981	0	CYP736	0	CYP7035	ok	0
+group_fern	full	H8_464	CYP981	0	CYP736	0	CYP7332	ok	0
+group_fern	full	H8_465	CYP981	0	CYP736	0	CYP7334	ok	0
+group_fern	full	H8_468	CYP981	0	CYP92	0	CYP910	ok	0
+group_fern	full	H8_469	CYP981	0	CYP736	0	CYP752	ok	0
+group_fern	full	H8_470	CYP7333	1	CYP750	0	CYP752	ok	0
+group_fern	full	H8_471	CYP981	0	CYP93	0	CYP7035	ok	0
+group_fern	full	H8_473	CYP981	0	CYP867	0	CYP965	ok	0
+group_fern	full	H8_475	CYP981	0	CYP736	0	CYP752	ok	0
+group_fern	full	H8_477	CYP981	0	CYP736	0	CYP752	ok	0
+group_fern	full	H8_478	CYP981	0	CYP967	0	CYP752	ok	0
+group_fern	full	H8_484	CYP981	0	CYP736	0	CYP752	ok	0
+group_fern	full	H8_496	CYP982	0	CYP735	0	CYP735	ok	0
+group_fern	full	H8_497	CYP982	0	CYP735	0	CYP735	ok	0
+group_fern	full	H8_498	CYP982	0	CYP735	0	CYP778	ok	0
+group_fern	full	H8_499	CYP982	0	CYP735	0	CYP735	ok	0
+group_fern	full	H8_500	CYP982	0	CYP735	0	CYP778	ok	0
+group_fern	full	H8_501	CYP982	0	CYP735	0	CYP735	ok	0
+group_fern	full	H8_504	CYP983	0	CYP77	0	CYP77	ok	0
+group_fern	full	H8_505	CYP983	0	CYP77	0	CYP821	ok	0
+group_fern	full	H8_506	CYP983	0	CYP77	0	CYP77	ok	0
+group_fern	full	H8_508	CYP983	0	CYP77	0	CYP77	ok	0
+group_fern	full	H8_512	CYP984	0	CYP94	0		low_lwr	0
+group_fern	full	H8_513	CYP984	0	CYP94	0		low_lwr	0
+group_fern	full	H8_515	CYP985	0	CYP736	0	CYP912	ok	0
+group_fern	full	H8_519	CYP987	0	CYP893	0		low_lwr	0
+group_fern	full	H8_522	CYP988	0	CYP94	0		low_lwr	0
+group_fern	full	H8_523	CYP988	0	CYP94	0		low_lwr	0
+group_fern	full	H8_526	CYP990	0	CYP866	0	CYP7030	ok	0
+group_fern	full	H8_527	CYP990	0	CYP866	0	CYP866	ok	0
+group_fern	full	H8_529	CYP990	0	CYP866	0	CYP7030	ok	0
+group_fern	full	H8_530	CYP990	0	CYP866	0	CYP7030	ok	0
+group_fern	full	H8_531	CYP990	0	CYP866	0	CYP7030	ok	0
+group_fern	full	H8_532	CYP990	0	CYP866	0	CYP7030	ok	0
+group_fern	full	H8_536	CYP990	0	CYP709	0	CYP7030	ok	0
+group_fern	full	H8_537	CYP990	0	CYP866	0	CYP709	ok	0
+group_fern	full	H8_538	CYP990	0	CYP866	0	CYP7030	ok	0
+group_fern	full	H8_539	CYP990	0	CYP866	0	CYP709	ok	0
+group_fern	full	H8_540	CYP990	0	CYP709	0		low_lwr	0
+group_fern	full	H8_541	CYP990	0	CYP709	0		low_lwr	0
+group_fern	full	H8_542	CYP990	0	CYP709	0	CYP709	ok	0
+group_fern	full	H8_543	CYP990	0	CYP709	0		low_lwr	0
+group_fern	full	H8_544	CYP990	0	CYP866	0	CYP709	ok	0
+group_fern	full	H8_545	CYP990	0	CYP866	0	CYP7030	ok	0
+group_fern	full	H8_546	CYP990	0	CYP866	0		low_lwr	0
+group_fern	full	H8_547	CYP990	0	CYP866	0		low_lwr	0
+group_fern	full	H8_548	CYP990	0	CYP866	0	CYP7030	ok	0
+group_fern	full	H8_549	CYP990	0	CYP709	0	CYP7030	ok	0
+group_fern	full	H8_553	CYP990	0	CYP866	0		low_lwr	0
+group_fern	full	H8_554	CYP990	0	CYP709	0	CYP7030	ok	0
+group_fern	full	H8_555	CYP990	0	CYP866	0		low_lwr	0
+group_fern	full	H8_556	CYP990	0	CYP709	0	CYP7030	ok	0
+group_fern	full	H8_557	CYP990	0	CYP866	0	CYP709	ok	0
+group_fern	full	H8_56	CYP78	1	CYP78	1	CYP78	ok	1
+group_fern	full	H8_57	CYP78	1	CYP78	1	CYP78	ok	1
+group_fern	full	H8_570	CYP991	0	CYP736	0	CYP912	ok	0
+group_fern	full	H8_575	CYP991	0	CYP93	0	CYP792	ok	0
+group_fern	full	H8_576	CYP991	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_579	CYP993	0	CYP736	0	CYP7035	ok	0
+group_fern	full	H8_58	CYP78	1	CYP78	1	CYP78	ok	1
+group_fern	full	H8_580	CYP993	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_581	CYP993	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_582	CYP993	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_588	CYP993	0	CYP736	0	CYP752	ok	0
+group_fern	full	H8_589	CYP993	0	CYP912	0	CYP912	ok	0
+group_fern	full	H8_59	CYP78	1	CYP78	1	CYP78	ok	1
+group_fern	full	H8_591	CYP993	0	CYP736	0	CYP912	ok	0
+group_fern	full	H8_592	CYP993	0	CYP750	0	CYP910	ok	0
+group_fern	full	H8_593	CYP993	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_594	CYP993	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_60	CYP78	1	CYP78	1	CYP78	ok	1
+group_fern	full	H8_601	CYP994	0	CYP736	0	CYP912	ok	0
+group_fern	full	H8_603	CYP994	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_604	CYP994	0	CYP736	0	CYP755	ok	0
+group_fern	full	H8_609	CYP995	0	CYP875	0	CYP7035	ok	0
+group_fern	full	H8_61	CYP78	1	CYP78	1	CYP78	ok	1
+group_fern	full	H8_610	CYP996	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_611	CYP996	0	CYP750	0		low_lwr	0
+group_fern	full	H8_612	CYP999	0	CYP750	0	CYP910	ok	0
+group_fern	full	H8_613	CYP999	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_614	CYP999	0	CYP750	0	CYP910	ok	0
+group_fern	full	H8_615	CYP999	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_618	CYP7001	0	CYP75	0	CYP910	ok	0
+group_fern	full	H8_619	CYP7002	0	CYP77	0	CYP77	ok	0
+group_fern	full	H8_62	CYP78	1	CYP78	1	CYP78	ok	1
+group_fern	full	H8_622	CYP7003	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_623	CYP7003	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_624	CYP7003	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_625	CYP7003	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_626	CYP7003	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_63	CYP78	1	CYP78	1	CYP78	ok	1
+group_fern	full	H8_630	CYP7003	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_631	CYP7003	0	CYP736	0	CYP828	ok	0
+group_fern	full	H8_632	CYP7003	0	CYP736	0	CYP7334	ok	0
+group_fern	full	H8_633	CYP7003	0	CYP736	0	CYP7332	ok	0
+group_fern	full	H8_634	CYP7003	0	CYP736	0	CYP7332	ok	0
+group_fern	full	H8_636	CYP7004	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_637	CYP7005	1	CYP7005	1	CYP7005	ok	1
+group_fern	full	H8_639	CYP7006	0	CYP88	0	CYP88	ok	0
+group_fern	full	H8_642	CYP7008	0	CYP828	0	CYP7031	ok	0
+group_fern	full	H8_643	CYP7008	0	CYP867	0	CYP912	ok	0
+group_fern	full	H8_644	CYP7009	0	CYP724	0	CYP819	ok	0
+group_fern	full	H8_645	CYP7009	0	CYP724	0		low_lwr	0
+group_fern	full	H8_646	CYP7009	0	CYP724	0	CYP7028	ok	0
+group_fern	full	H8_647	CYP7009	0	CYP87	0	CYP7028	ok	0
+group_fern	full	H8_648	CYP7009	0	CYP724	0	CYP7028	ok	0
+group_fern	full	H8_649	CYP7009	0	CYP90	0		low_lwr	0
+group_fern	full	H8_650	CYP7009	0	CYP87	0	CYP7028	ok	0
+group_fern	full	H8_651	CYP7009	0	CYP724	0	CYP7028	ok	0
+group_fern	full	H8_652	CYP7009	0	CYP90	0		low_lwr	0
+group_fern	full	H8_654	CYP7010	0	CYP90	0	CYP7028	ok	0
+group_fern	full	H8_655	CYP7010	0	CYP90	0		low_lwr	0
+group_fern	full	H8_656	CYP7010	0	CYP87	0		low_lwr	0
+group_fern	full	H8_658	CYP7011	0	CYP87	0	CYP87	ok	0
+group_fern	full	H8_659	CYP7011	0	CYP87	0	CYP7028	ok	0
+group_fern	full	H8_66	CYP78	1	CYP78	1	CYP78	ok	1
+group_fern	full	H8_660	CYP7012	0	CYP90	0		low_lwr	0
+group_fern	full	H8_662	CYP7012	0	CYP949	0	CYP90	ok	0
+group_fern	full	H8_663	CYP7012	0	CYP90	0	CYP90	ok	0
+group_fern	full	H8_664	CYP7013	0	CYP75	0	CYP912	ok	0
+group_fern	full	H8_667	CYP7014	0	CYP729	0	CYP729	ok	0
+group_fern	full	H8_668	CYP7014	0	CYP729	0	CYP729	ok	0
+group_fern	full	H8_669	CYP7015	0	CYP736	0	CYP752	ok	0
+group_fern	full	H8_670	CYP7016	0	CYP90	0	CYP90	ok	0
+group_fern	full	H8_673	CYP7019	0	CYP709	0	CYP709	ok	0
+group_fern	full	H8_674	CYP7019	0	CYP709	0	CYP7030	ok	0
+group_fern	full	H8_676	CYP7020	0	CYP709	0		low_lwr	0
+group_fern	full	H8_679	CYP7020	0	CYP7025	0		low_lwr	0
+group_fern	full	H8_682	CYP7020	0	CYP721	0		low_lwr	0
+group_fern	full	H8_685	CYP7330	0	CYP77	0	CYP821	ok	0
+group_fern	full	H8_686	CYP7330	0	CYP77	0	CYP77	ok	0
+group_fern	full	H8_687	CYP7330	0	CYP77	0	CYP7026	ok	0
+group_fern	full	H8_69	CYP78	1	CYP78	1	CYP78	ok	1
+group_fern	full	H8_690	CYP7331	0	CYP736	0	CYP752	ok	0
+group_fern	full	H8_692	CYP7331	0	CYP736	0	CYP752	ok	0
+group_fern	full	H8_694	CYP7331	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_695	CYP7331	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_696	CYP7331	0	CYP736	0	CYP736	ok	0
+group_fern	full	H8_697	CYP7331	0	CYP736	0	CYP736	ok	0
+group_fern	full	H8_698	CYP7331	0	CYP736	0	CYP736	ok	0
+group_fern	full	H8_699	CYP7331	0	CYP736	0	CYP736	ok	0
+group_fern	full	H8_700	CYP7331	0	CYP828	0	CYP7035	ok	0
+group_fern	full	H8_701	CYP7331	0	CYP828	0	CYP7035	ok	0
+group_fern	full	H8_702	CYP7331	0	CYP736	0	CYP752	ok	0
+group_fern	full	H8_703	CYP7331	0	CYP736	0	CYP912	ok	0
+group_fern	full	H8_704	CYP7331	0	CYP736	0	CYP912	ok	0
+group_fern	full	H8_705	CYP7331	0	CYP736	0	CYP912	ok	0
+group_fern	full	H8_706	CYP7331	0	CYP93	0	CYP752	ok	0
+group_fern	full	H8_707	CYP7331	0	CYP736	0	CYP912	ok	0
+group_fern	full	H8_708	CYP7331	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_710	CYP7332	1	CYP75	0	CYP7031	ok	0
+group_fern	full	H8_711	CYP7333	1	CYP92	0	CYP7333	ok	1
+group_fern	full	H8_713	CYP7333	1	CYP92	0	CYP92	ok	0
+group_fern	full	H8_716	CYP7335	0	CYP77	0	CYP77	ok	0
+group_fern	full	H8_717	CYP7336	0	CYP736	0	CYP752	ok	0
+group_fern	full	H8_718	CYP7336	0	CYP736	0	CYP912	ok	0
+group_fern	full	H8_719	CYP7336	0	CYP736	0	CYP752	ok	0
+group_fern	full	H8_720	CYP7337	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_721	CYP7337	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_722	CYP7338	0	CYP736	0	CYP7332	ok	0
+group_fern	full	H8_723	CYP7338	0	CYP736	0	CYP912	ok	0
+group_fern	full	H8_724	CYP7339	0	CYP736	0	CYP7035	ok	0
+group_fern	full	H8_725	CYP7339	0	CYP750	0	CYP792	ok	0
+group_fern	full	H8_726	CYP7339	0	CYP736	0	CYP912	ok	0
+group_fern	full	H8_727	CYP7339	0	CYP750	0	CYP792	ok	0
+group_fern	full	H8_728	CYP7339	0	CYP750	0	CYP910	ok	0
+group_fern	full	H8_734	CYP7339	0	CYP750	0	CYP912	ok	0
+group_fern	full	H8_735	CYP7339	0	CYP92	0	CYP7035	ok	0
+group_fern	full	H8_736	CYP7339	0	CYP736	0		low_lwr	0
+group_fern	full	H8_745	CYP7339	0	CYP92	0	CYP7035	ok	0
+group_fern	full	H8_747	CYP7339	0	CYP736	0	CYP752	ok	0
+group_fern	full	H8_748	CYP7339	0	CYP736	0	CYP910	ok	0
+group_fern	full	H8_750	CYP7339	0	CYP750	0	CYP912	ok	0
+group_fern	full	H8_751	CYP7339	0	CYP750	0	CYP910	ok	0
+group_fern	full	H8_752	CYP7339	0	CYP76	0	CYP752	ok	0
+group_fern	full	H8_753	CYP7339	0	CYP75	0	CYP910	ok	0
+group_fern	full	H8_79	CYP78	1	CYP78	1	CYP78	ok	1
+group_fern	full	H8_82	CYP78	1	CYP78	1	CYP78	ok	1
+group_fern	full	H8_94	CYP86	1	CYP86	1		low_lwr	0
+group_fern	full	H8_96	CYP86	1	CYP86	1	CYP86	ok	1
+group_fern	full	H8_97	CYP86	1	CYP86	1		low_lwr	0
+group_fern	full	H8_98	CYP86	1	CYP86	1	CYP86	ok	1

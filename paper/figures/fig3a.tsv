@@ -1,0 +1,40 @@
+method	order	hits	n	accuracy
+M2	Ginkgoales	257	279	0.921147
+M2	Araucariales	53	53	1
+M2	Cupressales	493	547	0.90128
+M2	Pinales	355	392	0.905612
+M2	Polypodiales	145	146	0.993151
+M2	Salviniales	137	137	1
+M2	Lycopodiales	20	29	0.689655
+M2	Jungermanniales	145	148	0.97973
+M2	Porellales	51	51	1
+M2	Ptilidiales	33	33	1
+M2	Marchantiales	87	89	0.977528
+M2	macro		11	0.942555
+M2	micro	1776	1904	0.932773
+M3	Ginkgoales	255	279	0.913978
+M3	Araucariales	53	53	1
+M3	Cupressales	512	547	0.936015
+M3	Pinales	392	392	1
+M3	Polypodiales	139	146	0.952055
+M3	Salviniales	136	137	0.992701
+M3	Lycopodiales	16	29	0.551724
+M3	Jungermanniales	144	148	0.972973
+M3	Porellales	51	51	1
+M3	Ptilidiales	33	33	1
+M3	Marchantiales	72	89	0.808989
+M3	macro		11	0.920767
+M3	micro	1803	1904	0.946954
+M4	Ginkgoales	243	279	0.870968
+M4	Araucariales	53	53	1
+M4	Cupressales	518	547	0.946984
+M4	Pinales	373	392	0.951531
+M4	Polypodiales	140	146	0.958904
+M4	Salviniales	126	137	0.919708
+M4	Lycopodiales	12	29	0.413793
+M4	Jungermanniales	139	148	0.939189
+M4	Porellales	47	51	0.921569
+M4	Ptilidiales	33	33	1
+M4	Marchantiales	74	89	0.831461
+M4	macro		11	0.886737
+M4	micro	1758	1904	0.923319

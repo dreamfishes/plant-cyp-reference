@@ -1,0 +1,6 @@
+fold	input	method	parent	truth	true_clan	known	own_known	right	clan_right	same_clan	fallback_right	query	family	clan	code	best	score	second	second_score	evalue	identity	gap	tie	mode	unlabelled
+order_Pinales	full	M1	H9_2006	CYP837	71	0	0	0	1	1	0	H9_2006	CYP75	71	ok	Ath_CYP75B1	328.0	CYP76	303.0	2.99e-108	37.37373737373738	0.07621951219512195	0		
+order_Pinales	full	M2	H9_2006	CYP837	71	0	0	0	1	1	0	H9_2006	CYP782	71	ok	H9_1979	665.0	CYP828	362.0	0.0	60.29962546816479	0.4556390977443609	0		
+order_Pinales	full	M2_40	H9_2006	CYP837	71	0	0	0	1	1	0	H9_2006	CYP782	71	ok	H9_1979	665.0	CYP828	362.0	0.0	60.29962546816479	0.4556390977443609	0		
+order_Pinales	full	M3	H9_2006	CYP837	71	0	0	0	1	1	0	H9_2006	CYP782	71	ok	CYP782	750.9	CYP823	482.3	1e-227			0		
+order_Pinales	full	M4	H9_2006	CYP837	71	0	0	0	1	1	0	H9_2006	CYP782	71	ok	CYP782	1.0						0	tree	0

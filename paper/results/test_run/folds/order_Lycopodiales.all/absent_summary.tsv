@@ -1,0 +1,39 @@
+input	fold	method	mode	family	code	n	same	no_clan	scored	minimum	median	maximum
+full	order_Lycopodiales.all	M1		CYP707	ok	6	6	0	6	247.0	257.0	265.0
+full	order_Lycopodiales.all	M1		CYP709	ok	1	1	0	1	351.0	351.0	351.0
+full	order_Lycopodiales.all	M1		CYP72	ok	5	5	0	5	325.0	358.0	367.0
+full	order_Lycopodiales.all	M1		CYP75	ok	10	10	0	10	244.0	274.0	327.0
+full	order_Lycopodiales.all	M1		CYP90	ok	1	1	0	1	402.0	402.0	402.0
+full	order_Lycopodiales.all	M2		CYP72	ok	1	1	0	1	410.0	410.0	410.0
+full	order_Lycopodiales.all	M2		CYP77	ok	1	1	0	1	276.0	276.0	276.0
+full	order_Lycopodiales.all	M2		CYP779	ok	1	1	0	1	387.0	387.0	387.0
+full	order_Lycopodiales.all	M2		CYP782	ok	6	6	0	6	305.0	338.5	353.0
+full	order_Lycopodiales.all	M2		CYP823	ok	1	1	0	1	310.0	310.0	310.0
+full	order_Lycopodiales.all	M2		CYP866	ok	3	3	0	3	371.0	400.0	412.0
+full	order_Lycopodiales.all	M2		CYP90	ok	1	1	0	1	451.0	451.0	451.0
+full	order_Lycopodiales.all	M2		CYP920	ok	6	6	0	6	325.0	344.5	354.0
+full	order_Lycopodiales.all	M2		CYP971	ok	2	2	0	2	368.0	373.0	378.0
+full	order_Lycopodiales.all	M2		CYP990	ok	1	1	0	1	398.0	398.0	398.0
+full	order_Lycopodiales.all	M2_40			below40	16	16	0	16	276.0	343.0	400.0
+full	order_Lycopodiales.all	M2_40		CYP72	ok	1	1	0	1	410.0	410.0	410.0
+full	order_Lycopodiales.all	M2_40		CYP866	ok	2	2	0	2	371.0	391.5	412.0
+full	order_Lycopodiales.all	M2_40		CYP90	ok	1	1	0	1	451.0	451.0	451.0
+full	order_Lycopodiales.all	M2_40		CYP920	ok	2	2	0	2	347.0	347.5	348.0
+full	order_Lycopodiales.all	M2_40		CYP990	ok	1	1	0	1	398.0	398.0	398.0
+full	order_Lycopodiales.all	M3		CYP736	ok	3	3	0	3	394.4	422.5	449.1
+full	order_Lycopodiales.all	M3		CYP77	ok	1	1	0	1	387.4	387.4	387.4
+full	order_Lycopodiales.all	M3		CYP782	ok	2	2	0	2	426.4	433.75	441.1
+full	order_Lycopodiales.all	M3		CYP823	ok	2	2	0	2	427.7	429.7	431.7
+full	order_Lycopodiales.all	M3		CYP828	ok	2	2	0	2	515.5	517.55	519.6
+full	order_Lycopodiales.all	M3		CYP866	ok	3	3	0	3	540.6	544.9	551.7
+full	order_Lycopodiales.all	M3		CYP90	ok	1	1	0	1	578.0	578.0	578.0
+full	order_Lycopodiales.all	M3		CYP920	ok	6	6	0	6	400.7	416.5	438.1
+full	order_Lycopodiales.all	M3		CYP990	ok	3	3	0	3	508.0	528.1	552.6
+full	order_Lycopodiales.all	M4	tree		low_lwr	3	3	0	3	0.0	0.0	0.0077944016
+full	order_Lycopodiales.all	M4	tree	CYP755	ok	1	1	0	1	1.0	1.0	1.0
+full	order_Lycopodiales.all	M4	tree	CYP773	ok	4	4	0	4	0.9999971075	0.9999999834	0.9999999993
+full	order_Lycopodiales.all	M4	tree	CYP782	ok	5	5	0	5	1.0	1.0	1.0
+full	order_Lycopodiales.all	M4	tree	CYP893	ok	1	1	0	1	1.0	1.0	1.0
+full	order_Lycopodiales.all	M4	tree	CYP910	ok	1	1	0	1	0.999970348	0.999970348	0.999970348
+full	order_Lycopodiales.all	M4	tree	CYP920	ok	6	6	0	6	1.0	1.0	1.0
+full	order_Lycopodiales.all	M4	tree	CYP923	ok	2	2	0	2	1.0	1.0	1.0

@@ -1,0 +1,25 @@
+step	n	note
+collected	6221	
+eligible_broad_reference	5547	107 Azolla records rescued by spelling correction
+excluded_duplicate	322	first failing rule
+excluded_unresolved_taxon	144	first failing rule
+excluded_nonstd_gt1pct	58	first failing rule
+excluded_different_names	46	first failing rule
+excluded_internal_stop	45	first failing rule
+excluded_subfamily_absent	40	first failing rule
+excluded_family_absent	8	first failing rule
+excluded_incomplete_name	5	first failing rule
+excluded_clan_conflict	5	first failing rule
+excluded_pfam_fail	1	first failing rule
+strict_reference	4603	
+development	2163	36 of them are not in the strict reference
+development_in_strict_reference	2127	
+strict_not_development	2476	
+of_which_gold_species	35	reference only, never compilation queries
+test_compilation	2441	
+test_compilation_main_11_orders	2034	orders with >=30 queries
+genome_survey_records	2664	6 species
+genome_survey_excluded_short	170	under 400 aa
+genome_survey_excluded_name	48	400 aa or longer, no complete member name
+genome_survey_excluded_isoform	4	gene already represented by a longer protein
+test_genome_wide	2442	

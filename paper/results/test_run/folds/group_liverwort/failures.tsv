@@ -1,0 +1,6 @@
+input	fold	method	ok	empty_ref	no_hit	no_second	below40	outside_tree	low_lwr	no_placement	tool_error	ties
+full	group_liverwort	M1	397	0	0	0	0	0	0	0	0	11
+full	group_liverwort	M2	397	0	0	0	0	0	0	0	0	36
+full	group_liverwort	M2_40	220	0	0	0	177	0	0	0	0	36
+full	group_liverwort	M3	397	0	0	0	0	0	0	0	0	0
+full	group_liverwort	M4	263	0	0	0	0	39	95	0	0	2

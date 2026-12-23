@@ -1,0 +1,6 @@
+input	fold	method	ok	empty_ref	no_hit	no_second	below40	outside_tree	low_lwr	no_placement	tool_error	ties
+full	group_fern	M1	427	0	0	0	0	0	0	0	0	16
+full	group_fern	M2	427	0	0	0	0	0	0	0	0	33
+full	group_fern	M2_40	320	0	0	0	107	0	0	0	0	33
+full	group_fern	M3	427	0	0	0	0	0	0	0	0	0
+full	group_fern	M4	325	0	0	0	0	33	69	0	0	3

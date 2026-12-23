@@ -1,0 +1,150 @@
+input	fold	method	mode	family	code	n	same	no_clan	scored	minimum	median	maximum
+end	gold_marchantia_order	M2		CYP707	ok	1	1	0	1	95.5	95.5	95.5
+end	gold_marchantia_order	M2		CYP716	ok	1	1	0	1	109.0	109.0	109.0
+end	gold_marchantia_order	M2		CYP727	ok	1	1	0	1	125.0	125.0	125.0
+end	gold_marchantia_order	M2		CYP729	ok	1	1	0	1	108.0	108.0	108.0
+end	gold_marchantia_order	M2		CYP77	ok	2	2	0	2	103.0	106.5	110.0
+end	gold_marchantia_order	M2		CYP824	ok	2	2	0	2	130.0	130.0	130.0
+end	gold_marchantia_order	M2		CYP868	ok	1	0	0	1	154.0	154.0	154.0
+end	gold_marchantia_order	M2		CYP875	ok	1	1	0	1	132.0	132.0	132.0
+end	gold_marchantia_order	M2		CYP90	ok	1	1	0	1	107.0	107.0	107.0
+end	gold_marchantia_order	M2		CYP947	ok	1	1	0	1	141.0	141.0	141.0
+end	gold_marchantia_order	M2_40		CYP707	ok	1	1	0	1	95.5	95.5	95.5
+end	gold_marchantia_order	M2_40		CYP716	ok	1	1	0	1	109.0	109.0	109.0
+end	gold_marchantia_order	M2_40		CYP727	ok	1	1	0	1	125.0	125.0	125.0
+end	gold_marchantia_order	M2_40		CYP729	ok	1	1	0	1	108.0	108.0	108.0
+end	gold_marchantia_order	M2_40		CYP77	ok	2	2	0	2	103.0	106.5	110.0
+end	gold_marchantia_order	M2_40		CYP824	ok	2	2	0	2	130.0	130.0	130.0
+end	gold_marchantia_order	M2_40		CYP868	ok	1	0	0	1	154.0	154.0	154.0
+end	gold_marchantia_order	M2_40		CYP875	ok	1	1	0	1	132.0	132.0	132.0
+end	gold_marchantia_order	M2_40		CYP90	ok	1	1	0	1	107.0	107.0	107.0
+end	gold_marchantia_order	M2_40		CYP947	ok	1	1	0	1	141.0	141.0	141.0
+end	gold_marchantia_order	M3		CYP707	ok	1	1	0	1	98.6	98.6	98.6
+end	gold_marchantia_order	M3		CYP716	ok	1	1	0	1	129.6	129.6	129.6
+end	gold_marchantia_order	M3		CYP727	ok	1	1	0	1	142.7	142.7	142.7
+end	gold_marchantia_order	M3		CYP729	ok	1	1	0	1	117.9	117.9	117.9
+end	gold_marchantia_order	M3		CYP77	ok	2	2	0	2	112.6	122.35	132.1
+end	gold_marchantia_order	M3		CYP868	ok	1	0	0	1	164.9	164.9	164.9
+end	gold_marchantia_order	M3		CYP875	ok	2	2	0	2	142.0	146.55	151.1
+end	gold_marchantia_order	M3		CYP90	ok	1	1	0	1	126.8	126.8	126.8
+end	gold_marchantia_order	M3		CYP912	ok	1	1	0	1	141.8	141.8	141.8
+end	gold_marchantia_order	M3		CYP947	ok	1	1	0	1	153.3	153.3	153.3
+end	gold_marchantia_order	M4	tree		low_lwr	6	6	0	6	0.0	0.0	0.0952162998
+end	gold_marchantia_order	M4	tree	CYP7026	ok	1	1	0	1	1.0	1.0	1.0
+end	gold_marchantia_order	M4	tree	CYP716	ok	1	1	0	1	1.0	1.0	1.0
+end	gold_marchantia_order	M4	tree	CYP868	ok	1	0	0	1	1.0	1.0	1.0
+end	gold_marchantia_order	M4	tree	CYP871	ok	1	1	0	1	1.0	1.0	1.0
+end	gold_marchantia_order	M4	tree	CYP901	ok	1	1	0	1	1.0	1.0	1.0
+end	gold_marchantia_order	M4	tree	CYP947	ok	1	1	0	1	1.0	1.0	1.0
+full	gold_marchantia_order	M1		CYP703	ok	1	1	0	1	310.0	310.0	310.0
+full	gold_marchantia_order	M1		CYP707	ok	2	2	0	2	241.0	266.0	291.0
+full	gold_marchantia_order	M1		CYP716	ok	2	2	0	2	243.0	243.5	244.0
+full	gold_marchantia_order	M1		CYP72	ok	1	0	0	1	93.2	93.2	93.2
+full	gold_marchantia_order	M1		CYP734	ok	1	0	0	1	186.0	186.0	186.0
+full	gold_marchantia_order	M1		CYP75	ok	2	2	0	2	304.0	304.5	305.0
+full	gold_marchantia_order	M1		CYP77	ok	2	2	0	2	216.0	238.0	260.0
+full	gold_marchantia_order	M1		CYP90	ok	1	1	0	1	287.0	287.0	287.0
+full	gold_marchantia_order	M2		CYP707	ok	2	2	0	2	251.0	278.0	305.0
+full	gold_marchantia_order	M2		CYP716	ok	1	1	0	1	317.0	317.0	317.0
+full	gold_marchantia_order	M2		CYP727	ok	1	1	0	1	508.0	508.0	508.0
+full	gold_marchantia_order	M2		CYP825	ok	1	1	0	1	406.0	406.0	406.0
+full	gold_marchantia_order	M2		CYP828	ok	1	1	0	1	339.0	339.0	339.0
+full	gold_marchantia_order	M2		CYP868	ok	1	0	0	1	535.0	535.0	535.0
+full	gold_marchantia_order	M2		CYP875	ok	1	1	0	1	354.0	354.0	354.0
+full	gold_marchantia_order	M2		CYP895	ok	2	2	0	2	272.0	285.0	298.0
+full	gold_marchantia_order	M2		CYP90	ok	1	1	0	1	334.0	334.0	334.0
+full	gold_marchantia_order	M2		CYP947	ok	1	1	0	1	348.0	348.0	348.0
+full	gold_marchantia_order	M2_40			below40	9	9	0	9	251.0	317.0	354.0
+full	gold_marchantia_order	M2_40		CYP727	ok	1	1	0	1	508.0	508.0	508.0
+full	gold_marchantia_order	M2_40		CYP825	ok	1	1	0	1	406.0	406.0	406.0
+full	gold_marchantia_order	M2_40		CYP868	ok	1	0	0	1	535.0	535.0	535.0
+full	gold_marchantia_order	M3		CYP707	ok	2	2	0	2	352.7	392.75	432.8
+full	gold_marchantia_order	M3		CYP716	ok	1	1	0	1	447.0	447.0	447.0
+full	gold_marchantia_order	M3		CYP727	ok	1	1	0	1	622.2	622.2	622.2
+full	gold_marchantia_order	M3		CYP761	ok	1	1	0	1	443.5	443.5	443.5
+full	gold_marchantia_order	M3		CYP77	ok	2	2	0	2	389.0	410.8	432.6
+full	gold_marchantia_order	M3		CYP825	ok	1	1	0	1	563.0	563.0	563.0
+full	gold_marchantia_order	M3		CYP828	ok	1	1	0	1	490.9	490.9	490.9
+full	gold_marchantia_order	M3		CYP868	ok	1	0	0	1	673.5	673.5	673.5
+full	gold_marchantia_order	M3		CYP90	ok	1	1	0	1	455.8	455.8	455.8
+full	gold_marchantia_order	M3		CYP947	ok	1	1	0	1	443.7	443.7	443.7
+full	gold_marchantia_order	M4	tree		low_lwr	1	1	0	1	0.0	0.0	0.0
+full	gold_marchantia_order	M4	tree	CYP7026	ok	2	2	0	2	1.0	1.0	1.0
+full	gold_marchantia_order	M4	tree	CYP716	ok	1	1	0	1	1.0	1.0	1.0
+full	gold_marchantia_order	M4	tree	CYP825	ok	2	2	0	2	0.9832070439	0.99160352195	1.0
+full	gold_marchantia_order	M4	tree	CYP868	ok	1	0	0	1	1.0	1.0	1.0
+full	gold_marchantia_order	M4	tree	CYP871	ok	1	1	0	1	1.0	1.0	1.0
+full	gold_marchantia_order	M4	tree	CYP876	ok	2	2	0	2	1.0	1.0	1.0
+full	gold_marchantia_order	M4	tree	CYP947	ok	1	1	0	1	1.0	1.0	1.0
+full	gold_marchantia_order	M4	tree	CYP981	ok	1	1	0	1	1.0	1.0	1.0
+mid	gold_marchantia_order	M2		CYP707	ok	2	2	0	2	68.9	77.80000000000001	86.7
+mid	gold_marchantia_order	M2		CYP727	ok	1	1	0	1	73.2	73.2	73.2
+mid	gold_marchantia_order	M2		CYP728	ok	1	1	0	1	81.3	81.3	81.3
+mid	gold_marchantia_order	M2		CYP825	ok	1	1	0	1	84.0	84.0	84.0
+mid	gold_marchantia_order	M2		CYP85	ok	1	1	0	1	84.7	84.7	84.7
+mid	gold_marchantia_order	M2		CYP868	ok	1	0	0	1	176.0	176.0	176.0
+mid	gold_marchantia_order	M2		CYP895	ok	2	2	0	2	53.5	58.7	63.9
+mid	gold_marchantia_order	M2		CYP912	ok	1	1	0	1	56.6	56.6	56.6
+mid	gold_marchantia_order	M2		CYP947	ok	1	1	0	1	57.0	57.0	57.0
+mid	gold_marchantia_order	M2		CYP981	ok	1	1	0	1	83.6	83.6	83.6
+mid	gold_marchantia_order	M2_40			below40	10	10	0	10	53.5	71.05000000000001	86.7
+mid	gold_marchantia_order	M2_40		CYP868	ok	1	0	0	1	176.0	176.0	176.0
+mid	gold_marchantia_order	M2_40		CYP981	ok	1	1	0	1	83.6	83.6	83.6
+mid	gold_marchantia_order	M3		CYP703	ok	1	1	0	1	51.4	51.4	51.4
+mid	gold_marchantia_order	M3		CYP707	ok	1	1	0	1	79.8	79.8	79.8
+mid	gold_marchantia_order	M3		CYP716	ok	1	1	0	1	87.4	87.4	87.4
+mid	gold_marchantia_order	M3		CYP722	ok	1	1	0	1	96.8	96.8	96.8
+mid	gold_marchantia_order	M3		CYP727	ok	1	1	0	1	72.5	72.5	72.5
+mid	gold_marchantia_order	M3		CYP77	ok	1	1	0	1	49.7	49.7	49.7
+mid	gold_marchantia_order	M3		CYP825	ok	1	1	0	1	91.7	91.7	91.7
+mid	gold_marchantia_order	M3		CYP868	ok	1	0	0	1	193.2	193.2	193.2
+mid	gold_marchantia_order	M3		CYP88	ok	1	1	0	1	85.2	85.2	85.2
+mid	gold_marchantia_order	M3		CYP895	ok	1	1	0	1	64.3	64.3	64.3
+mid	gold_marchantia_order	M3		CYP947	ok	1	1	0	1	50.9	50.9	50.9
+mid	gold_marchantia_order	M3		CYP981	ok	1	1	0	1	83.4	83.4	83.4
+mid	gold_marchantia_order	M4	tree		low_lwr	6	6	0	6	0.0	0.0	0.5980055017
+mid	gold_marchantia_order	M4	tree	CYP7026	ok	1	1	0	1	1.0	1.0	1.0
+mid	gold_marchantia_order	M4	tree	CYP825	ok	1	1	0	1	1.0	1.0	1.0
+mid	gold_marchantia_order	M4	tree	CYP868	ok	1	0	0	1	0.9999999999999999	0.9999999999999999	0.9999999999999999
+mid	gold_marchantia_order	M4	tree	CYP895	ok	2	2	0	2	1.0	1.0	1.0
+mid	gold_marchantia_order	M4	tree	CYP947	ok	1	1	0	1	1.0	1.0	1.0
+start	gold_marchantia_order	M2		CYP707	ok	1	1	0	1	89.7	89.7	89.7
+start	gold_marchantia_order	M2		CYP71	ok	1	1	0	1	97.4	97.4	97.4
+start	gold_marchantia_order	M2		CYP716	ok	1	1	0	1	78.6	78.6	78.6
+start	gold_marchantia_order	M2		CYP725	ok	1	1	0	1	60.8	60.8	60.8
+start	gold_marchantia_order	M2		CYP727	ok	1	1	0	1	120.0	120.0	120.0
+start	gold_marchantia_order	M2		CYP736	ok	1	1	0	1	105.0	105.0	105.0
+start	gold_marchantia_order	M2		CYP750	ok	1	1	0	1	94.4	94.4	94.4
+start	gold_marchantia_order	M2		CYP77	ok	1	1	0	1	92.8	92.8	92.8
+start	gold_marchantia_order	M2		CYP868	ok	1	0	0	1	122.0	122.0	122.0
+start	gold_marchantia_order	M2		CYP895	ok	1	1	0	1	79.0	79.0	79.0
+start	gold_marchantia_order	M2		CYP90	ok	1	1	0	1	113.0	113.0	113.0
+start	gold_marchantia_order	M2		CYP947	ok	1	1	0	1	107.0	107.0	107.0
+start	gold_marchantia_order	M2_40			below40	5	5	0	5	60.8	79.0	107.0
+start	gold_marchantia_order	M2_40		CYP71	ok	1	1	0	1	97.4	97.4	97.4
+start	gold_marchantia_order	M2_40		CYP727	ok	1	1	0	1	120.0	120.0	120.0
+start	gold_marchantia_order	M2_40		CYP736	ok	1	1	0	1	105.0	105.0	105.0
+start	gold_marchantia_order	M2_40		CYP750	ok	1	1	0	1	94.4	94.4	94.4
+start	gold_marchantia_order	M2_40		CYP77	ok	1	1	0	1	92.8	92.8	92.8
+start	gold_marchantia_order	M2_40		CYP868	ok	1	0	0	1	122.0	122.0	122.0
+start	gold_marchantia_order	M2_40		CYP90	ok	1	1	0	1	113.0	113.0	113.0
+start	gold_marchantia_order	M3		CYP707	ok	1	1	0	1	112.4	112.4	112.4
+start	gold_marchantia_order	M3		CYP716	ok	1	1	0	1	75.9	75.9	75.9
+start	gold_marchantia_order	M3		CYP725	ok	1	1	0	1	56.7	56.7	56.7
+start	gold_marchantia_order	M3		CYP727	ok	1	1	0	1	140.4	140.4	140.4
+start	gold_marchantia_order	M3		CYP750	ok	1	1	0	1	92.1	92.1	92.1
+start	gold_marchantia_order	M3		CYP761	ok	1	1	0	1	114.9	114.9	114.9
+start	gold_marchantia_order	M3		CYP77	ok	2	2	0	2	81.6	93.1	104.6
+start	gold_marchantia_order	M3		CYP825	ok	1	1	0	1	106.3	106.3	106.3
+start	gold_marchantia_order	M3		CYP868	ok	1	0	0	1	136.2	136.2	136.2
+start	gold_marchantia_order	M3		CYP90	ok	1	1	0	1	126.2	126.2	126.2
+start	gold_marchantia_order	M3		CYP947	ok	1	1	0	1	111.9	111.9	111.9
+start	gold_marchantia_order	M4	tree		low_lwr	2	2	0	2	0.0	0.13711313415	0.2742262683
+start	gold_marchantia_order	M4	tree	CYP7040	ok	1	1	0	1	1.0	1.0	1.0
+start	gold_marchantia_order	M4	tree	CYP707	ok	1	1	0	1	0.9478341108	0.9478341108	0.9478341108
+start	gold_marchantia_order	M4	tree	CYP716	ok	2	2	0	2	1.0	1.0	1.0
+start	gold_marchantia_order	M4	tree	CYP77	ok	1	1	0	1	1.0	1.0	1.0
+start	gold_marchantia_order	M4	tree	CYP825	ok	2	2	0	2	1.0	1.0	1.0
+start	gold_marchantia_order	M4	tree	CYP868	ok	1	0	0	1	1.0000000000000002	1.0000000000000002	1.0000000000000002
+start	gold_marchantia_order	M4	tree	CYP947	ok	1	1	0	1	1.0	1.0	1.0
+start	gold_marchantia_order	M4	tree	CYP965	ok	1	1	0	1	1.0	1.0	1.0

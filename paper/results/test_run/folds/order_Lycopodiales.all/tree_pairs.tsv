@@ -1,0 +1,53 @@
+fold	input	query	truth	known	m2_family	m2_right	m4_family	m4_code	m4_right
+order_Lycopodiales.all	full	H7_104	CYP781	1	CYP781	1	CYP7035	ok	0
+order_Lycopodiales.all	full	H7_105	CYP781	1	CYP783	0	CYP7035	ok	0
+order_Lycopodiales.all	full	H7_111	CYP782	1	CYP782	1		low_lwr	0
+order_Lycopodiales.all	full	H7_115	CYP782	1	CYP782	1	CYP782	ok	1
+order_Lycopodiales.all	full	H7_138	CYP797	1	CYP797	1	CYP7008	ok	0
+order_Lycopodiales.all	full	H7_141	CYP866	1	CYP990	0	CYP7030	ok	0
+order_Lycopodiales.all	full	H7_142	CYP866	1	CYP990	0	CYP7030	ok	0
+order_Lycopodiales.all	full	H7_143	CYP866	1	CYP709	0	CYP7019	ok	0
+order_Lycopodiales.all	full	H7_151	CYP949	0	CYP90	0		low_lwr	0
+order_Lycopodiales.all	full	H7_153	CYP959	1	CYP959	1	CYP959	ok	1
+order_Lycopodiales.all	full	H7_159	CYP7025	0	CYP779	0		low_lwr	0
+order_Lycopodiales.all	full	H7_160	CYP7025	0	CYP866	0		low_lwr	0
+order_Lycopodiales.all	full	H7_165	CYP7025	0	CYP866	0	CYP773	ok	0
+order_Lycopodiales.all	full	H7_167	CYP7025	0	CYP866	0	CYP773	ok	0
+order_Lycopodiales.all	full	H7_168	CYP7025	0	CYP990	0	CYP773	ok	0
+order_Lycopodiales.all	full	H7_169	CYP7025	0	CYP72	0	CYP773	ok	0
+order_Lycopodiales.all	full	H7_172	CYP7026	0	CYP77	0	CYP893	ok	0
+order_Lycopodiales.all	full	H7_187	CYP7029	0	CYP920	0	CYP920	ok	0
+order_Lycopodiales.all	full	H7_190	CYP7029	0	CYP920	0	CYP920	ok	0
+order_Lycopodiales.all	full	H7_192	CYP7029	0	CYP920	0	CYP920	ok	0
+order_Lycopodiales.all	full	H7_195	CYP7029	0	CYP920	0	CYP920	ok	0
+order_Lycopodiales.all	full	H7_198	CYP7029	0	CYP920	0	CYP920	ok	0
+order_Lycopodiales.all	full	H7_199	CYP7029	0	CYP920	0	CYP920	ok	0
+order_Lycopodiales.all	full	H7_219	CYP7031	0	CYP971	0	CYP910	ok	0
+order_Lycopodiales.all	full	H7_220	CYP7031	0	CYP971	0	CYP755	ok	0
+order_Lycopodiales.all	full	H7_222	CYP7032	0	CYP782	0	CYP782	ok	0
+order_Lycopodiales.all	full	H7_223	CYP7032	0	CYP782	0	CYP782	ok	0
+order_Lycopodiales.all	full	H7_225	CYP7032	0	CYP782	0	CYP782	ok	0
+order_Lycopodiales.all	full	H7_227	CYP7032	0	CYP782	0	CYP923	ok	0
+order_Lycopodiales.all	full	H7_228	CYP7032	0	CYP823	0	CYP923	ok	0
+order_Lycopodiales.all	full	H7_229	CYP7032	0	CYP782	0	CYP782	ok	0
+order_Lycopodiales.all	full	H7_230	CYP7032	0	CYP782	0	CYP782	ok	0
+order_Lycopodiales.all	full	H7_25	CYP88	1	CYP88	1	CYP7006	ok	0
+order_Lycopodiales.all	full	H7_259	CYP7332	1	CYP736	0	CYP7332	ok	1
+order_Lycopodiales.all	full	H7_261	CYP7332	1	CYP7333	0	CYP7332	ok	1
+order_Lycopodiales.all	full	H7_263	CYP7332	1	CYP981	0	CYP910	ok	0
+order_Lycopodiales.all	full	H7_264	CYP7332	1	CYP736	0	CYP7332	ok	1
+order_Lycopodiales.all	full	H7_269	CYP7333	1	CYP7333	1	CYP7332	ok	0
+order_Lycopodiales.all	full	H7_270	CYP7333	1	CYP7333	1	CYP7332	ok	0
+order_Lycopodiales.all	full	H7_271	CYP7333	1	CYP981	0	CYP7332	ok	0
+order_Lycopodiales.all	full	H7_28	CYP88	1	CYP88	1	CYP7006	ok	0
+order_Lycopodiales.all	full	H7_30	CYP90	1	CYP90	1	CYP90	ok	1
+order_Lycopodiales.all	full	H7_37	CYP90	1	CYP90	1	CYP7016	ok	0
+order_Lycopodiales.all	full	H7_40	CYP90	1	CYP90	1	CYP7016	ok	0
+order_Lycopodiales.all	full	H7_56	CYP704	1	CYP704	1	CYP704	ok	1
+order_Lycopodiales.all	full	H7_58	CYP707	1	CYP707	1	CYP707	ok	1
+order_Lycopodiales.all	full	H7_59	CYP707	1	CYP707	1	CYP707	ok	1
+order_Lycopodiales.all	full	H7_66	CYP707	1	CYP707	1	CYP707	ok	1
+order_Lycopodiales.all	full	H7_67	CYP707	1	CYP707	1	CYP707	ok	1
+order_Lycopodiales.all	full	H7_68	CYP707	1	CYP707	1	CYP707	ok	1
+order_Lycopodiales.all	full	H7_74	CYP707	1	CYP707	1	CYP707	ok	1
+order_Lycopodiales.all	full	H7_79	CYP727	1	CYP727	1		low_lwr	0

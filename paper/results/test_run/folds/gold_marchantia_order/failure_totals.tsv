@@ -1,0 +1,10 @@
+method	input	ok	empty_ref	no_hit	no_second	below40	outside_tree	low_lwr	no_placement	tool_error	ties
+M1	full	114	0	0	0	0	0	0	0	0	6
+M2	full	114	0	0	0	0	0	0	0	0	2
+M2	fragments	339	0	0	0	0	0	0	0	0	48
+M2_40	full	91	0	0	0	23	0	0	0	0	2
+M2_40	fragments	285	0	0	0	54	0	0	0	0	48
+M3	full	113	0	1	0	0	0	0	0	0	0
+M3	fragments	337	0	0	2	0	0	0	0	0	3
+M4	full	99	0	0	0	0	8	7	0	0	0
+M4	fragments	267	0	0	0	0	24	48	0	0	6

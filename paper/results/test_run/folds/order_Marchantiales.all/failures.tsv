@@ -1,0 +1,6 @@
+input	fold	method	ok	empty_ref	no_hit	no_second	below40	outside_tree	low_lwr	no_placement	tool_error	ties
+full	order_Marchantiales.all	M1	105	0	0	0	0	0	0	0	0	4
+full	order_Marchantiales.all	M2	105	0	0	0	0	0	0	0	0	2
+full	order_Marchantiales.all	M2_40	89	0	0	0	16	0	0	0	0	2
+full	order_Marchantiales.all	M3	105	0	0	0	0	0	0	0	0	0
+full	order_Marchantiales.all	M4	88	0	0	0	0	12	5	0	0	0

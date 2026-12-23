@@ -1,0 +1,6 @@
+input	fold	method	ok	empty_ref	no_hit	no_second	below40	outside_tree	low_lwr	no_placement	tool_error	ties
+full	gold_conyza_bonariensis	M1	479	0	0	0	0	0	0	0	0	18
+full	gold_conyza_bonariensis	M2	479	0	0	0	0	0	0	0	0	33
+full	gold_conyza_bonariensis	M2_40	478	0	0	0	1	0	0	0	0	33
+full	gold_conyza_bonariensis	M3	479	0	0	0	0	0	0	0	0	0
+full	gold_conyza_bonariensis	M4	455	0	0	0	0	21	3	0	0	0

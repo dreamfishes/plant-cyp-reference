@@ -1,0 +1,6 @@
+fold	input	method	parent	truth	true_clan	known	own_known	right	clan_right	same_clan	fallback_right	query	family	clan	code	best	score	second	second_score	evalue	identity	gap	tie	mode	unlabelled
+order_Cupressales	full	M1	H9_2501	CYP950	85	0	0	0	1	1	0	H9_2501	CYP722	85	ok	Ath_CYP722A1	270.0	CYP707	238.0	8.73e-88	34.38914027149321	0.11851851851851852	0		
+order_Cupressales	full	M2	H9_2501	CYP950	85	0	0	0	1	1	0	H9_2501	CYP733	85	ok	Atr_CYP733A1	395.0	CYP722	317.0	2.75e-135	44.29223744292238	0.19746835443037974	0		
+order_Cupressales	full	M2_40	H9_2501	CYP950	85	0	0	0	1	1	0	H9_2501	CYP733	85	ok	Atr_CYP733A1	395.0	CYP722	317.0	2.75e-135	44.29223744292238	0.19746835443037974	0		
+order_Cupressales	full	M3	H9_2501	CYP950	85	0	0	0	1	1	0	H9_2501	CYP733	85	ok	CYP733	487.5	CYP722	411.3	8.3e-148			0		
+order_Cupressales	full	M4	H9_2501	CYP950	85	0	0	0	1	1	0	H9_2501	CYP733	85	ok	CYP733	1.0						0	tree	0

@@ -1,0 +1,6 @@
+input	fold	method	ok	empty_ref	no_hit	no_second	below40	outside_tree	low_lwr	no_placement	tool_error	ties
+full	order_Pinales.all	M1	393	0	0	0	0	0	0	0	0	11
+full	order_Pinales.all	M2	393	0	0	0	0	0	0	0	0	23
+full	order_Pinales.all	M2_40	393	0	0	0	0	0	0	0	0	23
+full	order_Pinales.all	M3	393	0	0	0	0	0	0	0	0	0
+full	order_Pinales.all	M4	360	0	0	0	0	19	14	0	0	1

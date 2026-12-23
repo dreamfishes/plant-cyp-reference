@@ -1,0 +1,247 @@
+species	taxon_group	records	source	genome_wide	scope	evidence	sample_id_records	source_warnings
+Abies lasiocarpa	gymnosperm	5	Hansen_gymnosperm (5)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	
+Acmopyle pancheri	gymnosperm	5	Hansen_gymnosperm (5)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	
+Acrostichum aureum	fern	1	Hansen_fern (1)	0	scattered	Named entries only, no genome-wide claim established	0	
+Adiantum aleuticum	fern	4	Hansen_fern (4)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	4	
+Adiantum tenerum	fern	5	Hansen_fern (5)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	
+Agathis robusta	gymnosperm	6	Hansen_gymnosperm (6)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	6	
+Amborella trichopoda	angiosperm	147	Nelson_Atr (147)	1	genome	data/raw/nelson/Amborella.FASTA.htm (exp02 Nelson per-species inventory)	0	
+Amentotaxus argotaenia	gymnosperm	6	Hansen_gymnosperm (5) | Luck (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	4	
+Andreaea rupestris	moss	21	Hansen_moss (21)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	21	
+Anemia tomentosa	fern	3	Hansen_fern (3)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	3	
+Angiopteris evecta	fern	2	Hansen_fern (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	ambiguous_1kp_taxon
+Angiopteris fokiensis	fern	1	Hansen_fern (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	1	ambiguous_1kp_taxon
+Anomodon attenuatus	moss	9	Hansen_moss (9)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	9	
+Anomodon rostratus	moss	13	Hansen_moss (13)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	13	
+Arabidopsis thaliana	angiosperm	248	Nelson_Ath (248)	1	genome	data/raw/nelson_arabidopsis.dbs.html (exp02 Nelson per-species inventory)	0	
+Araucaria rulei	gymnosperm	2	Hansen_gymnosperm (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	
+Argyrochosma nivea	fern	1	Hansen_fern (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	1	
+Asplenium platyneuro	fern	1	Hansen_fern (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	1	ambiguous_1kp_taxon
+Asplenium platyneuron	fern	3	Hansen_fern (3)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	3	ambiguous_1kp_taxon
+Athrotaxis cupressoides	gymnosperm	5	Hansen_gymnosperm (5)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	
+Athyrium filix-femina	fern	1	Hansen_fern (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	1	ambiguous_1kp_taxon
+Atrichum angustatum	moss	22	Hansen_moss (22)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	22	
+Aulacomnium heterostichum	moss	18	Hansen_moss (18)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	18	
+Austrocedrus chilensis	gymnosperm	12	Hansen_gymnosperm (12)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	12	
+Austrotaxus spicata	gymnosperm	2	Hansen_gymnosperm (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	ambiguous_1kp_taxon
+Azolla fuliculoides	fern	124	Hansen_fern (124)	1	fern_genome	Hansen3 Overview A17/A31 Azfi, Thodberg 2021 FernBase survey lines 558–561, spelling unresolved	0	source_spelling
+Barbilophozia barbata	liverwort	53	Hansen_liverwort (53)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	53	
+Bazzania trilobata	liverwort	48	Hansen_liverwort (48)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	48	
+Blechnum spicant	fern	13	Hansen_fern (13)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	13	
+Botrychium lunaria	fern	1	Hansen_fern (1)	0	scattered	Named entries only, no genome-wide claim established	0	
+Botrypus virginianus	fern	3	Hansen_fern (3)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	3	
+Brachypodium distachyon	angiosperm	224	Nelson_Bdi (224)	1	genome	data/raw/nelson/Brachypodium.FASTA.doc (exp02 Nelson per-species inventory)	0	
+Brainea insignis	fern	1	Hansen_fern (1)	0	scattered	Named entries only, no genome-wide claim established	0	
+Bryum argenteum	moss	13	Hansen_moss (13)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	13	
+Buxbaumia aphylla	moss	17	Hansen_moss (17)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	17	
+Calliergon cordifolium	moss	12	Hansen_moss (12)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	12	
+Callitris gracilis	gymnosperm	3	Hansen_gymnosperm (3)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	3	
+Callitris macleayana	gymnosperm	4	Hansen_gymnosperm (4)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	4	
+Callitropsis nootkatensis	gymnosperm	231	Hansen_gymnosperm (231)	0	transcriptome	Hansen3 Overview A19	0	
+Calocedrus decurrens	gymnosperm	8	Hansen_gymnosperm (8)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	8	
+Calypogeia fissa	liverwort	41	Hansen_liverwort (41)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	41	
+Carica papaya	angiosperm	125	Nelson_Cpa (125)	1	genome	data/raw/nelson/papaya.doc (exp02 Nelson per-species inventory)	0	
+Cedrus libani	gymnosperm	2	Hansen_gymnosperm (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	
+Cephalotaxus harringtonia	gymnosperm	22	Hansen_gymnosperm (22)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	21	
+Ceratodon purpureus	moss	18	Hansen_moss (18)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	18	
+Ceratopteris richardii	fern	3	Hansen_fern (3)	0	scattered	Named entries only, no genome-wide claim established	0	
+Ceratopteris thalictroides	fern	1	Hansen_fern (1)	0	scattered	Named entries only, no genome-wide claim established	0	
+Chamaecyparis lawsoniana	gymnosperm	12	Hansen_gymnosperm (12)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	12	
+Chamaecyparis nootkatensis	gymnosperm	1	Hansen_gymnosperm (1)	0	scattered	Named entries only, no genome-wide claim established	0	
+Cheilanthes arizonica	fern	4	Hansen_fern (4)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	4	
+Cibotium glaucum	fern	2	Hansen_fern (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	
+Climacium dendroides	moss	8	Hansen_moss (8)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	8	
+Conocephalum conicum	liverwort	58	Hansen_liverwort (58)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	58	
+Cryptogramma acrostichoides	fern	6	Hansen_fern (6)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	6	
+Cryptomeria japonica	gymnosperm	14	Hansen_gymnosperm (14)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	13	
+Culcita macrocarpa	fern	4	Hansen_fern (4)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	4	ambiguous_1kp_taxon
+Cunninghamia lanceolata	gymnosperm	11	Hansen_gymnosperm (11)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	11	
+Cupressus dupreziana	gymnosperm	7	Hansen_gymnosperm (7)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	7	
+Cycas micholitzii	gymnosperm	4	Hansen_gymnosperm (4)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	4	
+Cycas rumphii	gymnosperm	2	Hansen_gymnosperm (2)	0	scattered	Named entries only, no genome-wide claim established	0	
+Cystopteris fragilis	fern	6	Hansen_fern (6)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	6	
+Cystopteris protrusa	fern	1	Hansen_fern (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	1	
+Cystopteris reevesiana	fern	1	Hansen_fern (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	1	
+Cystopteris utahensis	fern	1	Hansen_fern (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	1	
+Dacrycarpus compactus	gymnosperm	6	Hansen_gymnosperm (5) | Luck (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	4	
+Dacrydium balansae	gymnosperm	7	Hansen_gymnosperm (6) | Luck (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	
+Danaea nodosa	fern	1	Hansen_fern (1)	0	scattered	Named entries only, no genome-wide claim established	0	
+Davallia fejeensis	fern	4	Hansen_fern (4)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	4	
+Dendrolycopodium obscurum	lycophyte	7	Hansen_lycophyte (7)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	7	
+Deparia lobato-crenata	fern	2	Hansen_fern (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	
+Dicranum scoparium	moss	18	Hansen_moss (18)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	18	
+Dioon edule	gymnosperm	4	Hansen_gymnosperm (4)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	4	
+Diphasiastrum digitatum	lycophyte	7	Hansen_lycophyte (7)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	7	
+Diphyscium foliosum	moss	21	Hansen_moss (21)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	21	
+Diplazium wichurae	fern	5	Hansen_fern (5)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	
+Dipteris conjugata	fern	7	Hansen_fern (7)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	7	
+Diselma archeri	gymnosperm	5	Hansen_gymnosperm (5)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	ambiguous_1kp_taxon
+Encalypta streptocarpa	moss	19	Hansen_moss (19)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	19	
+Encephalartos barteri	gymnosperm	10	Hansen_gymnosperm (10)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	10	
+Ephedra sinica	gymnosperm	5	Hansen_gymnosperm (5)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	
+Equisetum diffusum	fern	7	Hansen_fern (7)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	7	
+Equisetum hyemale	fern	1	Hansen_fern (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	1	ambiguous_1kp_taxon
+Equisetum hymale	fern	6	Hansen_fern (6)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	6	ambiguous_1kp_taxon
+Falcatifolium taxoides	gymnosperm	15	Hansen_gymnosperm (14) | Luck (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	13	
+Fokienia hodginsi	gymnosperm	1	Hansen_gymnosperm (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	1	ambiguous_1kp_taxon
+Fokienia hodginsii	gymnosperm	7	Hansen_gymnosperm (7)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	7	ambiguous_1kp_taxon
+Fontinalis antipyretica	moss	13	Hansen_moss (13)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	13	
+Ginkgo biloba	gymnosperm	333	CYP716 (1) | Forman (15) | Hansen_gymnosperm (317)	1	mixed_genome	Hansen3 Overview A20, Forman PMC9436924.1 genome + transcriptome CYPome, accession subset	0	
+Glyptostrobus pensilis	gymnosperm	5	Hansen_gymnosperm (5)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	
+Gnetum montanum	gymnosperm	18	Hansen_gymnosperm (18)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	18	
+Gymnocarpium dryopteris	fern	2	Hansen_fern (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	
+Halocarpus bidwillii	gymnosperm	3	Hansen_gymnosperm (3)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	3	ambiguous_1kp_taxon
+Hedwigia ciliata	moss	14	Hansen_moss (14)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	14	
+Homalosorus pycnocarpos	fern	5	Hansen_fern (5)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	
+Huperzia lucidula	lycophyte	8	Hansen_lycophyte (8)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	8	
+Huperzia myrisinites	lycophyte	6	Hansen_lycophyte (6)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	6	
+Huperzia selago	lycophyte	10	Hansen_lycophyte (10)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	10	
+Huperzia squarrosa	lycophyte	6	Hansen_lycophyte (6)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	6	
+Hypnum subimponens	moss	16	Hansen_moss (16)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	16	
+Hypolepis punctata	fern	1	Hansen_fern (1)	0	scattered	Named entries only, no genome-wide claim established	0	
+Isoetes tegetiformans	lycophyte	10	Hansen_lycophyte (10)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	10	
+Juniperus scopulorum	gymnosperm	4	Hansen_gymnosperm (4)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	4	
+Keteleeria evelyniana	gymnosperm	3	Hansen_gymnosperm (3)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	3	
+Lagarostrobos franklinii	gymnosperm	5	Hansen_gymnosperm (5)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	
+Larix speciosa	gymnosperm	6	Hansen_gymnosperm (6)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	6	
+Leucobryum albidum	moss	14	Hansen_moss (14)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	14	
+Leucobryum glaucum	moss	16	Hansen_moss (16)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	16	
+Leucodon sciuroides	moss	14	Hansen_moss (14)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	14	
+Leucostegia immersa	fern	5	Hansen_fern (5)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	
+Lindsaea linearis	fern	8	Hansen_fern (8)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	8	
+Lycopodiella apressa	lycophyte	7	Hansen_lycophyte (7)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	7	
+Lycopodium annotinum	lycophyte	6	Hansen_lycophyte (6)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	6	
+Lycopodium deuterodensum	lycophyte	9	Hansen_lycophyte (9)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	9	
+Lygodium japonicum	fern	6	Hansen_fern (6)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	
+Manoao colensoi	gymnosperm	4	Hansen_gymnosperm (4)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	4	
+Marchantia emarginata	liverwort	19	Hansen_liverwort (19)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	19	
+Marchantia paleacea	liverwort	209	Hansen_liverwort (209)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	209	
+Marchantia polymorpha	liverwort	56	Hansen_liverwort (56)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	56	
+Megaceros vincentianus	hornwort	33	Hansen_hornwort (33)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	33	
+Metasequoia glyptostroboides	gymnosperm	7	Hansen_gymnosperm (6) | Luck (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	
+Metzgeria crassipilis	liverwort	31	Hansen_liverwort (31)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	31	
+Microbiota decussata	gymnosperm	8	Hansen_gymnosperm (8)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	8	
+Microcachrys tetragon	gymnosperm	1	Hansen_gymnosperm (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	1	ambiguous_1kp_taxon
+Microcachrys tetragona	gymnosperm	4	Hansen_gymnosperm (4)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	4	ambiguous_1kp_taxon
+Microstrobos fitzgeraldii	gymnosperm	7	Hansen_gymnosperm (7)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	7	
+Monoclea gottschei	liverwort	1	Hansen_liverwort (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	1	
+Myriopteris eatonii	fern	2	Hansen_fern (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	
+Nageia nagi	gymnosperm	1	Hansen_gymnosperm (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	1	
+Nelumbo nucifera	angiosperm	170	Nelson_Nnu (170)	1	genome	data/raw/nelson/Lotus.P450.set.doc (exp02 Nelson per-species inventory)	0	
+Neocallitropsis pancheri	gymnosperm	9	Hansen_gymnosperm (9)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	9	
+Niphotrichum elongatum	moss	6	Hansen_moss (6)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	6	
+Nothoceros aenigmaticus	hornwort	16	Hansen_hornwort (16)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	16	
+Notholaena montieliae	fern	2	Hansen_fern (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	
+Nothotsuga longibracteata	gymnosperm	5	Hansen_gymnosperm (5)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	
+Odontoschisma prostratum	liverwort	35	Hansen_liverwort (35)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	35	
+Onoclea sensibilis	fern	3	Hansen_fern (3)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	3	
+Ophioglossum vulgatum	fern	7	Hansen_fern (7)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	7	
+Orthotrichum lyellii	moss	15	Hansen_moss (15)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	15	
+Oryza sativa	angiosperm	327	Nelson_Osa (327)	1	genome	data/raw/nelson_rice.dbs.html (exp02 Nelson per-species inventory)	0	
+Osmunda javanica	fern	8	Hansen_fern (8)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	8	
+Pallavicinia lyellii	liverwort	36	Hansen_liverwort (36)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	36	
+Papuacedrus papuana	gymnosperm	7	Hansen_gymnosperm (7)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	7	
+Parasitaxus usta	gymnosperm	2	Hansen_gymnosperm (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	
+Philonotis fontana	moss	19	Hansen_moss (19)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	19	
+Phyllocladus hypohyllu	gymnosperm	1	Hansen_gymnosperm (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	1	ambiguous_1kp_taxon
+Phyllocladus hypohyllus	gymnosperm	4	Hansen_gymnosperm (4)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	4	ambiguous_1kp_taxon
+Phylloglossum drummondii	lycophyte	9	Hansen_lycophyte (9)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	9	
+Physcomitrella patens	moss	137	CYP716 (1) | Fang (34) | Hansen_moss (34) | Nelson_Ppa (68)	1	genome	data/raw/nelson/moss.doc (exp02 Nelson per-species inventory)	0	
+Picea engelmanii	gymnosperm	4	Hansen_gymnosperm (4)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	4	ambiguous_1kp_taxon
+Picea engelmannii	gymnosperm	6	Hansen_gymnosperm (6)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	6	ambiguous_1kp_taxon
+Picea glauca	gymnosperm	412	Fang (124) | Hansen_gymnosperm (288)	1	mixed_genome	Hansen3 Overview A21, Warren 2015 doi:10.1111/tpj.12886 PG29 P450 inventory + transcripts	0	
+Picea sitchensis	gymnosperm	60	CYP716 (3) | Hansen_gymnosperm (57)	0	scattered	Named entries only, no genome-wide claim established	0	
+Pilgerodendron uviferum	gymnosperm	12	Hansen_gymnosperm (12)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	12	
+Pilularia globulifera	fern	2	Hansen_fern (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	
+Pinus armandii	gymnosperm	1	Hansen_gymnosperm (1)	0	scattered	Named entries only, no genome-wide claim established	0	
+Pinus contorta	gymnosperm	2	Hansen_gymnosperm (2)	0	scattered	Named entries only, no genome-wide claim established	0	
+Pinus jeffreyi	gymnosperm	5	Hansen_gymnosperm (5)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	ambiguous_1kp_taxon
+Pinus parviflora	gymnosperm	5	Hansen_gymnosperm (5)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	
+Pinus pinaster	gymnosperm	1	Hansen_gymnosperm (1)	0	scattered	Named entries only, no genome-wide claim established	0	
+Pinus ponderosa	gymnosperm	7	Hansen_gymnosperm (7)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	7	
+Pinus radiata	gymnosperm	6	Hansen_gymnosperm (6)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	ambiguous_1kp_taxon
+Pinus taeda	gymnosperm	23	Hansen_gymnosperm (23)	0	genome_subset	Hansen3 Overview A23–24 genome source only	0	
+Pityrogramma trifoliata	fern	3	Hansen_fern (3)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	3	
+Plagiochila asplenioides	liverwort	48	Hansen_liverwort (48)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	48	
+Plagiogyria japonica	fern	4	Hansen_fern (4)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	4	
+Plagiomnium insigne	moss	9	Hansen_moss (9)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	9	
+Platycladus orientalis	gymnosperm	6	Hansen_gymnosperm (6)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	6	
+Podocarpus coriaceus	gymnosperm	6	Hansen_gymnosperm (6)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	6	
+Podocarpus rubens	gymnosperm	2	Hansen_gymnosperm (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	
+Polypodium amorphum	fern	2	Hansen_fern (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	
+Polypodium aureum	fern	10	Hansen_fern (10)	0	transcriptome	Hansen3 Fern C, TRINITY transcript identifiers	0	
+Polypodium glycyrrhiza	fern	1	Hansen_fern (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	1	
+Polypodium hesperium	fern	5	Hansen_fern (5)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	
+Polytrichum commune	moss	10	Hansen_moss (10)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	10	
+Populus trichocarpa	angiosperm	302	Nelson_Ptr (302)	1	genome	data/raw/nelson/cottonwood566.htm (exp02 Nelson per-species inventory)	0	
+Porella navicularis	liverwort	58	Hansen_liverwort (58)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	58	
+Porella pinnata	liverwort	34	Hansen_liverwort (34)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	34	
+Prumnopitys andina	gymnosperm	3	Hansen_gymnosperm (3)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	3	
+Pseudolarix amabilis	gymnosperm	18	Hansen_gymnosperm (18)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	
+Pseudolycopodiella caroliniana	lycophyte	9	Hansen_lycophyte (9)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	9	
+Pseudotaxiphyllum elegans	moss	16	Hansen_moss (16)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	16	
+Pseudotaxus chienii	gymnosperm	4	Hansen_gymnosperm (4)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	4	ambiguous_1kp_taxon
+Pseudotsuga menziesii	gymnosperm	5	Hansen_gymnosperm (5)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	
+Psilotum nudum	fern	2	Hansen_fern (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	
+Pteridium aquilinum	fern	73	Hansen_fern (73)	0	transcriptome	Hansen3 Overview A18	0	
+Pteris vittata	fern	2	Hansen_fern (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	
+Ptilidium pulcherrimum	liverwort	50	Hansen_liverwort (50)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	50	
+Radula lindenbergia	liverwort	28	Hansen_liverwort (28)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	28	
+Retrophyllum minu	gymnosperm	1	Hansen_gymnosperm (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	1	ambiguous_1kp_taxon
+Retrophyllum minus	gymnosperm	3	Hansen_gymnosperm (3)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	3	ambiguous_1kp_taxon
+Rhynchostegium serrulatum	moss	14	Hansen_moss (14)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	14	
+Rhytidiadelphus loreus	moss	9	Hansen_moss (9)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	9	
+Riccia berychiana	liverwort	36	Hansen_liverwort (36)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	36	
+Salvinia cucullata	fern	82	Hansen_fern (82)	1	fern_genome	Hansen3 Overview A17/A31 Sacu_v1.1, Thodberg 2021 FernBase survey lines 558–561	0	
+Saxegothaea conspicu	gymnosperm	2	Hansen_gymnosperm (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	ambiguous_1kp_taxon
+Saxegothaea conspicua	gymnosperm	3	Hansen_gymnosperm (3)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	3	ambiguous_1kp_taxon
+Scapania nemorosa	liverwort	41	Hansen_liverwort (41)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	41	
+Sceptridium dissectum	fern	9	Hansen_fern (9)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	9	
+Schwetschkeopsis fabronia	moss	18	Hansen_moss (18)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	18	
+Sciadopitys verticillata	gymnosperm	11	Hansen_gymnosperm (11)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	11	
+Selaginella acanthonota	lycophyte	7	Hansen_lycophyte (7)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	7	
+Selaginella kraussiana	lycophyte	5	Hansen_lycophyte (5)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	
+Selaginella lepidophylla	lycophyte	2	Hansen_lycophyte (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	
+Selaginella moellendorffii	lycophyte	224	CYP716 (10) | Hansen_lycophyte (1) | Nelson_Smo (213)	1	genome	data/raw/nelson_selaginella.P450s.doc (exp02 Nelson per-species inventory)	0	
+Selaginella selaginoides	lycophyte	2	Hansen_lycophyte (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	
+Selaginella stauntoniana	lycophyte	5	Hansen_lycophyte (5)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	
+Selaginella wallacei	lycophyte	4	Hansen_lycophyte (4)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	4	
+Selaginella willdenowii	lycophyte	7	Hansen_lycophyte (7)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	7	
+Sequoia sempervirens	gymnosperm	1	Hansen_gymnosperm (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	1	
+Sequoiadendron giganteum	gymnosperm	3	Hansen_gymnosperm (3)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	3	
+Solanum tuberosum	angiosperm	383	Nelson_Stu (383)	1	genome	data/raw/nelson/potato.P450s.doc (exp02 Nelson per-species inventory)	0	
+Sphaerocarpos texanus	liverwort	24	Hansen_liverwort (24)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	24	
+Sphagnum lescurii	moss	17	Hansen_moss (17)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	17	
+Sphagnum palustre	moss	21	Hansen_moss (21)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	21	
+Sphagnum recurvatum	moss	21	Hansen_moss (21)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	21	
+Stangeria eriopu	gymnosperm	1	Hansen_gymnosperm (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	1	ambiguous_1kp_taxon
+Stangeria eriopus	gymnosperm	4	Hansen_gymnosperm (4)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	4	ambiguous_1kp_taxon
+Sundacarpus amarus	gymnosperm	2	Hansen_gymnosperm (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	
+Syntrichia princeps	moss	9	Hansen_moss (9)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	9	
+Taiwania cryptomerioides	gymnosperm	11	Hansen_gymnosperm (11)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	11	
+Takakia lepidozioides	moss	21	Hansen_moss (21)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	21	
+Taxodium distichum	gymnosperm	5	Hansen_gymnosperm (5)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	
+Taxus baccat	gymnosperm	1	Hansen_gymnosperm (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	1	ambiguous_1kp_taxon
+Taxus baccata	gymnosperm	9	Hansen_gymnosperm (8) | Luck (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	7	ambiguous_1kp_taxon
+Taxus canadensis	gymnosperm	1	Hansen_gymnosperm (1)	0	scattered	Named entries only, no genome-wide claim established	0	
+Taxus chinensis	gymnosperm	230	Hansen_gymnosperm (118) | Liao (112)	0	transcriptome	Hansen3 Overview A22 + Liao	0	
+Taxus cuspidata	gymnosperm	10	Hansen_gymnosperm (10)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	4	
+Tetraphis pellucida	moss	35	Hansen_moss (35)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	35	
+Thelypteris acuminata	fern	2	Hansen_fern (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	
+Thuidium delicatulum	moss	11	Hansen_moss (11)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	11	
+Thuja occidentalis	gymnosperm	1	Hansen_gymnosperm (1)	0	scattered	Named entries only, no genome-wide claim established	0	
+Thuja plicata	gymnosperm	17	Hansen_gymnosperm (17)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	6	
+Thujopsis dolabrata	gymnosperm	8	Hansen_gymnosperm (8)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	8	
+Thyrsopteris elegans	fern	5	Hansen_fern (5)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	5	
+Timmia austriaca	moss	11	Hansen_moss (11)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	11	
+Tmesipteris parva	fern	2	Hansen_fern (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	
+Torreya taxifolia	gymnosperm	8	Hansen_gymnosperm (7) | Luck (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	6	
+Tsuga heterophylla	gymnosperm	6	Hansen_gymnosperm (6)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	6	
+Vittaria lineata	fern	2	Hansen_fern (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	
+Welwitschia mirabilis	gymnosperm	9	Hansen_gymnosperm (9)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	9	
+Widdringtonia cedarbergensi	gymnosperm	1	Hansen_gymnosperm (1)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	1	ambiguous_1kp_taxon
+Widdringtonia cedarbergensis	gymnosperm	2	Hansen_gymnosperm (2)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	2	ambiguous_1kp_taxon
+Wollemia nobilis	gymnosperm	7	Hansen_gymnosperm (7)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	7	
+Woodsia ilvensis	fern	4	Hansen_fern (4)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	4	
+Woodsia scopulina	fern	3	Hansen_fern (3)	0	transcriptome/scattered	Hansen3 Overview A12, 1KP-style sample IDs	3	
+Zamia vazquezii	gymnosperm	1	Hansen_gymnosperm (1)	0	scattered	Named entries only, no genome-wide claim established	0	
