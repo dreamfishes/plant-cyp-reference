@@ -1,0 +1,12 @@
+{
+  "title": "Named plant cytochrome P450 sequences, and how well their family names transfer",
+  "upload_type": "dataset",
+  "description": "<p>Named cytochrome P450 (CYP) protein sequences of land plants for assigning P450 genes to families, with the data, code and results of a benchmark of references and methods for this task. The repository holds 3,176 of the 4,603 reference sequences; the others are listed with their source and checksum, and a script fetches most of them.</p><p>Licences: tables, figures, trees and documents made by the authors, CC BY 4.0; code, MIT (file LICENSE). Protein sequences, published names and other material from third parties stay under the terms of their sources (file LICENSE-DATA.txt).</p>",
+  "creators": [
+    {"name": "Zhang, Fangyuan", "affiliation": "Xizang Agriculture and Animal Husbandry University; Southwest University"},
+    {"name": "Liao, Zhihua", "affiliation": "Southwest University"},
+    {"name": "Lan, Xiaozhong", "affiliation": "Xizang Agriculture and Animal Husbandry University"}
+  ],
+  "license": "cc-by-4.0",
+  "keywords": ["cytochrome P450", "CYP", "gene family", "nomenclature", "land plants", "benchmark", "genome annotation"]
+}
