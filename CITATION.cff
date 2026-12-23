@@ -12,6 +12,7 @@ authors:
   - family-names: Lan
     given-names: Xiaozhong
     affiliation: Xizang Agriculture and Animal Husbandry University
+doi: 10.5281/zenodo.25559052
 repository-code: https://github.com/dreamfishes/plant-cyp-reference
 license:
   - MIT
